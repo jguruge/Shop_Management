@@ -1,0 +1,4821 @@
+{
+ "source": "Sakura price list (Serendib International) 25 April 2024",
+ "brand": "Sakura",
+ "items": [
+  {
+   "kind": "Oil",
+   "make": "Toyota",
+   "partNo": "SC-101",
+   "makerNo": "C-1121",
+   "crossRef": null,
+   "applications": "Hiace, Coaster, Hilux, Land Cruiser",
+   "price": 1620
+  },
+  {
+   "kind": "Oil",
+   "make": "Toyota",
+   "partNo": "SC-103",
+   "makerNo": "C-1102",
+   "crossRef": null,
+   "applications": "Liteace (1-C), Hiace (12R), Corona",
+   "price": 2000
+  },
+  {
+   "kind": "Oil",
+   "make": "Toyota",
+   "partNo": "SC-106",
+   "makerNo": "C-1105",
+   "crossRef": null,
+   "applications": "Corolla KE55, 70 (3K, 4K) KE72 (5K), KE74, Corona/Carina AT150 (2AU)",
+   "price": 1890
+  },
+  {
+   "kind": "Oil",
+   "make": "Toyota",
+   "partNo": "SC-107",
+   "makerNo": "C-1108",
+   "crossRef": null,
+   "applications": "Coaster HB30, 36,L/Cruiser Dyna 2M Diesel",
+   "price": 5690
+  },
+  {
+   "kind": "Oil",
+   "make": "Toyota",
+   "partNo": "SC-109",
+   "makerNo": "C-1302",
+   "crossRef": null,
+   "applications": "Dyna WU75, 85, 95 (IW) 4000cc",
+   "price": 2970
+  },
+  {
+   "kind": "Oil",
+   "make": "Toyota",
+   "partNo": "SC-110",
+   "makerNo": "C-1132",
+   "crossRef": null,
+   "applications": "Corolla EE90 (2E) Tercel, Corsa,Corolla II",
+   "price": 1240
+  },
+  {
+   "kind": "Oil",
+   "make": "Toyota",
+   "partNo": "SC-1139",
+   "makerNo": "C-1109",
+   "crossRef": null,
+   "applications": "Corolla EE90 (2E) Tercel, Corsa,Corolla II (C-110)",
+   "price": 1240
+  },
+  {
+   "kind": "Oil",
+   "make": "Toyota",
+   "partNo": "SC-111",
+   "makerNo": "C-1142",
+   "crossRef": null,
+   "applications": "NP70, 80, Tercel, Corsa,NL 30, 40 (IN) , Camry MCV21, Crown JZS",
+   "price": 1500
+  },
+  {
+   "kind": "Oil",
+   "make": "Toyota",
+   "partNo": "SC-112",
+   "makerNo": "C-1111",
+   "crossRef": null,
+   "applications": "Liteace CM, Townace CR, Corolla Diesel",
+   "price": 2500
+  },
+  {
+   "kind": "Oil",
+   "make": "Toyota",
+   "partNo": "SC-113",
+   "makerNo": "C-1113",
+   "crossRef": null,
+   "applications": "Corolla AE91, AE101, 89-5 (5AFE), Caldina ST21SW, Camry ACV 30",
+   "price": 1295
+  },
+  {
+   "kind": "Oil",
+   "make": "Toyota",
+   "partNo": "SC-115",
+   "makerNo": "C-1112",
+   "crossRef": null,
+   "applications": "Hiace (3L), Toyoace, Dyna61-67, 84, 87 (14B)",
+   "price": 2640
+  },
+  {
+   "kind": "Oil",
+   "make": "Toyota",
+   "partNo": "SC-116",
+   "makerNo": "C-1118",
+   "crossRef": null,
+   "applications": "Liteace, Townace, Camry, Vista (3-C)",
+   "price": 3435
+  },
+  {
+   "kind": "Oil",
+   "make": "Toyota",
+   "partNo": "SC-607",
+   "makerNo": "C-1317",
+   "crossRef": null,
+   "applications": "Dyna, Coaster (SO – 56, NO- 4CT)",
+   "price": 4990
+  },
+  {
+   "kind": "Oil",
+   "make": "Toyota",
+   "partNo": "SC-608",
+   "makerNo": "C-1318",
+   "crossRef": null,
+   "applications": "Toyo Ace / Dyna XZU Series",
+   "price": 4990
+  },
+  {
+   "kind": "Oil",
+   "make": "Toyota",
+   "partNo": "SO-108",
+   "makerNo": "O-1103",
+   "crossRef": null,
+   "applications": "Dyna (B), Bu12, 15, Coaster Bu18, 19",
+   "price": 1345
+  },
+  {
+   "kind": "Oil",
+   "make": "Toyota",
+   "partNo": "SO-114",
+   "makerNo": "O-1102",
+   "crossRef": null,
+   "applications": "Toyota Truck & Bus",
+   "price": 1805
+  },
+  {
+   "kind": "Oil",
+   "make": "Toyota",
+   "partNo": "SO-116",
+   "makerNo": "EO-1102",
+   "crossRef": null,
+   "applications": "Hiace (2TRFE) 2700 cc, Hilux N210W, Lexus 15350, LS 460-",
+   "price": 1870
+  },
+  {
+   "kind": "Oil",
+   "make": "Toyota",
+   "partNo": "SO-117",
+   "makerNo": "EO-1103",
+   "crossRef": null,
+   "applications": "New VITZ KSP 90",
+   "price": 1980
+  },
+  {
+   "kind": "Oil",
+   "make": "Nissan",
+   "partNo": "SC-1903",
+   "makerNo": "C-1903",
+   "crossRef": "C-1122",
+   "applications": "NISSAN Navara Cab - Diesel Oil Filter",
+   "price": 2835
+  },
+  {
+   "kind": "Oil",
+   "make": "Nissan",
+   "partNo": "SC-204",
+   "makerNo": "C-1807",
+   "crossRef": null,
+   "applications": "Civilian, Caball, GHYC240 (ED30)",
+   "price": 2900
+  },
+  {
+   "kind": "Oil",
+   "make": "Nissan",
+   "partNo": "SC-205",
+   "makerNo": "C-1806",
+   "crossRef": null,
+   "applications": "Caravan, Pickup SD 22 Homy",
+   "price": 1860
+  },
+  {
+   "kind": "Oil",
+   "make": "Nissan",
+   "partNo": "SC-206",
+   "makerNo": "C-1804",
+   "crossRef": null,
+   "applications": "Sunny Diesel CD17 B11, 12, 13 Pulsar",
+   "price": 2000
+  },
+  {
+   "kind": "Oil",
+   "make": "Nissan",
+   "partNo": "SC-207",
+   "makerNo": "C-1805",
+   "crossRef": null,
+   "applications": "Sunny B210, 310, B11, 12, 14, Presea Rio, Bluebird",
+   "price": 1390
+  },
+  {
+   "kind": "Oil",
+   "make": "Nissan",
+   "partNo": "SC-209",
+   "makerNo": "C-1803",
+   "crossRef": null,
+   "applications": "Vanette, Largo, Pickup, Caravan (LD20, SD23, TD23)",
+   "price": 1805
+  },
+  {
+   "kind": "Oil",
+   "make": "Nissan",
+   "partNo": "SC-212",
+   "makerNo": "C-6102",
+   "crossRef": null,
+   "applications": "UD Nissan RV80 (FE6) Condor Atlas (FE6 – T)",
+   "price": 6025
+  },
+  {
+   "kind": "Oil",
+   "make": "Nissan",
+   "partNo": "SC-216",
+   "makerNo": "C-6103",
+   "crossRef": null,
+   "applications": "Condor CL80 (FE6, FE6T)",
+   "price": 5275
+  },
+  {
+   "kind": "Oil",
+   "make": "Nissan",
+   "partNo": "SC-217",
+   "makerNo": "C-6104",
+   "crossRef": null,
+   "applications": "Condor CL CM CP",
+   "price": 5275
+  },
+  {
+   "kind": "Oil",
+   "make": "Nissan",
+   "partNo": "SC-218",
+   "makerNo": "C-1814",
+   "crossRef": null,
+   "applications": "March K11, K12",
+   "price": 1475
+  },
+  {
+   "kind": "Oil",
+   "make": "Nissan",
+   "partNo": "SC-223/309",
+   "makerNo": "C-6105",
+   "crossRef": null,
+   "applications": "Condor, Fuso",
+   "price": 7170
+  },
+  {
+   "kind": "Oil",
+   "make": "Nissan",
+   "partNo": "SC-224",
+   "makerNo": "C-1823",
+   "crossRef": null,
+   "applications": "Sunny B15, N16",
+   "price": 1240
+  },
+  {
+   "kind": "Oil",
+   "make": "Nissan",
+   "partNo": "SC-225",
+   "makerNo": "C-1821",
+   "crossRef": null,
+   "applications": "Cefiro Pa 32, 33 (Honda Civic, Accord Ek, Eu)",
+   "price": 1240
+  },
+  {
+   "kind": "Oil",
+   "make": "Nissan",
+   "partNo": "SC-226/215",
+   "makerNo": "C-1812",
+   "crossRef": null,
+   "applications": "Caravan, Homy, E24, Vanette, Largo, Serena",
+   "price": 2835
+  },
+  {
+   "kind": "Oil",
+   "make": "Nissan",
+   "partNo": "SO-203",
+   "makerNo": "O-1801",
+   "crossRef": null,
+   "applications": "Nissan Caravan E20, Eng SD 22",
+   "price": 1490
+  },
+  {
+   "kind": "Oil",
+   "make": "Nissan",
+   "partNo": "SO-206",
+   "makerNo": "EO-1801",
+   "crossRef": null,
+   "applications": "Caravan BWE 25 (ZD30D), VWE 25",
+   "price": 2415
+  },
+  {
+   "kind": "Oil",
+   "make": "Nissan",
+   "partNo": "SO-257A",
+   "makerNo": "O-1807",
+   "crossRef": null,
+   "applications": "Nissan ED6, FD6 - Boat",
+   "price": 1805
+  },
+  {
+   "kind": "Oil",
+   "make": "Nissan",
+   "partNo": "SO-258",
+   "makerNo": "O-1805-1",
+   "crossRef": null,
+   "applications": "Nissan Diesel Eng- RE8, RD8, PE6T, CK31, 50, 51",
+   "price": 3230
+  },
+  {
+   "kind": "Oil",
+   "make": "Nissan",
+   "partNo": "SO-259",
+   "makerNo": "O-1808",
+   "crossRef": null,
+   "applications": "Nissan Diesel PE6 PE6T CK31, 46",
+   "price": 2835
+  },
+  {
+   "kind": "Oil",
+   "make": "Nissan",
+   "partNo": "SO-264",
+   "makerNo": "O-1816",
+   "crossRef": null,
+   "applications": "UD Nissan PE6T , CV450",
+   "price": 4990
+  },
+  {
+   "kind": "Oil",
+   "make": "Nissan",
+   "partNo": "SO-265",
+   "makerNo": "O-1817",
+   "crossRef": null,
+   "applications": "Nissan UD Bus Eng RG8/RF10 , UD Truck CG/CF/CW",
+   "price": 5930
+  },
+  {
+   "kind": "Oil",
+   "make": "Nissan",
+   "partNo": "SO-267",
+   "makerNo": "O-6103",
+   "crossRef": null,
+   "applications": "Nissan UD Truck Big Thumb GE13T",
+   "price": 4025
+  },
+  {
+   "kind": "Oil",
+   "make": "Nissan",
+   "partNo": "SEO-18210",
+   "makerNo": "EO-18210",
+   "crossRef": null,
+   "applications": "Navara NV400, NP300, X-Trail, Renalt Turbo",
+   "price": 2415
+  },
+  {
+   "kind": "Oil",
+   "make": "Nissan",
+   "partNo": "SEO-18220",
+   "makerNo": "EO-18220",
+   "crossRef": "O-207",
+   "applications": "Nissan Qashqai, Magnite, Juke, Micra, Almera",
+   "price": 2130
+  },
+  {
+   "kind": "Oil",
+   "make": "Mitsubishi",
+   "partNo": "SC-302",
+   "makerNo": "C-1005",
+   "crossRef": null,
+   "applications": "Delica L300, Pajero (4D55) DieselLancer Diesel C14 (4D65)",
+   "price": 1890
+  },
+  {
+   "kind": "Oil",
+   "make": "Mitsubishi",
+   "partNo": "SC-303",
+   "makerNo": "C-1003",
+   "crossRef": null,
+   "applications": "Lancer A172, C11A, C61A, C12 & 61, C72 Galant, MMC Lancer",
+   "price": 1890
+  },
+  {
+   "kind": "Oil",
+   "make": "Mitsubishi",
+   "partNo": "SC-304",
+   "makerNo": "C-1002",
+   "crossRef": null,
+   "applications": "Minicab, Minica",
+   "price": 1280
+  },
+  {
+   "kind": "Oil",
+   "make": "Mitsubishi",
+   "partNo": "SC-305",
+   "makerNo": "C-1006",
+   "crossRef": null,
+   "applications": "Canter/ Rosa By Pass (4D30, 31)",
+   "price": 2100
+  },
+  {
+   "kind": "Oil",
+   "make": "Mitsubishi",
+   "partNo": "SC-306",
+   "makerNo": "C-1008-1",
+   "crossRef": null,
+   "applications": "Pickup L200, DelicaL300, Pajero (4D56)",
+   "price": 2960
+  },
+  {
+   "kind": "Oil",
+   "make": "Mitsubishi",
+   "partNo": "SC-310",
+   "makerNo": "C-1012",
+   "crossRef": null,
+   "applications": "Pajero (4m40) 2500, 2800 Canter, Rosa4D34T",
+   "price": 5080
+  },
+  {
+   "kind": "Oil",
+   "make": "Mitsubishi",
+   "partNo": "SC-311",
+   "makerNo": "C-5808",
+   "crossRef": null,
+   "applications": "Pajero, Delica L300 (4M40, 4D56)",
+   "price": 6115
+  },
+  {
+   "kind": "Oil",
+   "make": "Mitsubishi",
+   "partNo": "SC-5809",
+   "makerNo": "C-5809",
+   "crossRef": null,
+   "applications": "Mits. Eng (Boat), HOLDWELL",
+   "price": 6950
+  },
+  {
+   "kind": "Oil",
+   "make": "Mitsubishi",
+   "partNo": "SC-313",
+   "makerNo": "C-5816",
+   "crossRef": null,
+   "applications": "Pajero (4M40) 2500, 2800, Canter, Rosa",
+   "price": 4665
+  },
+  {
+   "kind": "Oil",
+   "make": "Mitsubishi",
+   "partNo": "SC-315",
+   "makerNo": "C-5818",
+   "crossRef": null,
+   "applications": "Delica PD800 (4M40T) Canter 50E (4M51)",
+   "price": 6625
+  },
+  {
+   "kind": "Oil",
+   "make": "Mitsubishi",
+   "partNo": "SC-415",
+   "makerNo": "C-1011",
+   "crossRef": null,
+   "applications": "Lancer, Mirage (G 13B, G 15B) CB2A, CK",
+   "price": 1240
+  },
+  {
+   "kind": "Oil",
+   "make": "Mitsubishi",
+   "partNo": "SC-503",
+   "makerNo": "C-1502",
+   "crossRef": null,
+   "applications": "Canter/ Rosa (4D30, 31) FE/BE 211,311,431",
+   "price": 2630
+  },
+  {
+   "kind": "Oil",
+   "make": "Mitsubishi",
+   "partNo": "SO-306",
+   "makerNo": "O-1001",
+   "crossRef": null,
+   "applications": "Jeep J24, 44 (4DR5, 4DR51)",
+   "price": 1345
+  },
+  {
+   "kind": "Oil",
+   "make": "Mitsubishi",
+   "partNo": "SO-308",
+   "makerNo": "O-1002",
+   "crossRef": null,
+   "applications": "Rosa B360 (6DR5), B210 (4DR5), Canter (4D30)",
+   "price": 1345
+  },
+  {
+   "kind": "Oil",
+   "make": "Mitsubishi",
+   "partNo": "SO-355",
+   "makerNo": "O-1005",
+   "crossRef": null,
+   "applications": "Fuso 6D14, 6DS7, 6D15, F1C Series MK Series",
+   "price": 2270
+  },
+  {
+   "kind": "Oil",
+   "make": "Mitsubishi",
+   "partNo": "SO-358",
+   "makerNo": "O-1006",
+   "crossRef": null,
+   "applications": "Fuso (6D14 T) FK/MK Series",
+   "price": 3720
+  },
+  {
+   "kind": "Oil",
+   "make": "Mitsubishi",
+   "partNo": "SO-359",
+   "makerNo": "O-1012-S",
+   "crossRef": null,
+   "applications": "Fuso (6D22), (ME180 514)",
+   "price": 5490
+  },
+  {
+   "kind": "Oil",
+   "make": "Mitsubishi",
+   "partNo": "SO-362",
+   "makerNo": "EO-10060",
+   "crossRef": null,
+   "applications": "Canter FBA,FDA,FEA, Rosa 640",
+   "price": 4460
+  },
+  {
+   "kind": "Oil",
+   "make": "Mitsubishi",
+   "partNo": "SO-1016",
+   "makerNo": "O-1016",
+   "crossRef": null,
+   "applications": "Canter (O-354 / O-618) Hino Eng-Layland",
+   "price": 1750
+  },
+  {
+   "kind": "Oil",
+   "make": "Mazda / Ford",
+   "partNo": "SC-010",
+   "makerNo": "C-1917",
+   "crossRef": null,
+   "applications": "Volkswagen, Mazda Tribute YF Eng, 2000 petrol (C-1915)",
+   "price": 2280
+  },
+  {
+   "kind": "Oil",
+   "make": "Mazda / Ford",
+   "partNo": "SC-307",
+   "makerNo": "C-1605",
+   "crossRef": null,
+   "applications": "Familia 323, Bongo RF",
+   "price": 1660
+  },
+  {
+   "kind": "Oil",
+   "make": "Mazda / Ford",
+   "partNo": "SC-409A",
+   "makerNo": "C-1717",
+   "crossRef": null,
+   "applications": "Titan, XA2500, HA3000, SL3500",
+   "price": 2990
+  },
+  {
+   "kind": "Oil",
+   "make": "Mazda / Ford",
+   "partNo": "SC-411",
+   "makerNo": "C-1704",
+   "crossRef": null,
+   "applications": "Mazda Titan",
+   "price": 2415
+  },
+  {
+   "kind": "Oil",
+   "make": "Mazda / Ford",
+   "partNo": "SC-412",
+   "makerNo": "C-1712",
+   "crossRef": null,
+   "applications": "Bongo, Brawny Diesel (RF, R2)",
+   "price": 2490
+  },
+  {
+   "kind": "Oil",
+   "make": "Mazda / Ford",
+   "partNo": "SC-506",
+   "makerNo": "C-1504",
+   "crossRef": null,
+   "applications": "Mazda Bongo Diesel 323,D Laser D",
+   "price": 2520
+  },
+  {
+   "kind": "Oil",
+   "make": "Mazda / Ford",
+   "partNo": "SC-901",
+   "makerNo": "C-1809",
+   "crossRef": null,
+   "applications": "Familia, Laser, Festiva (E3, E5)",
+   "price": 1295
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SC-1533",
+   "makerNo": "C-1533",
+   "crossRef": null,
+   "applications": "Isuzu Forward / Bus (Single Element)",
+   "price": 5240
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SC-307",
+   "makerNo": "C-1605",
+   "crossRef": null,
+   "applications": "Isuzu Fargo WFR62,4FG",
+   "price": 1660
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SC-502",
+   "makerNo": "C-1503",
+   "crossRef": null,
+   "applications": "Fargo WFR51 (4FC1) WFR53 (4FD1)",
+   "price": 2215
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SC-508A",
+   "makerNo": "C-1512-S",
+   "crossRef": null,
+   "applications": "ELF 250, 350, NHR, NPR (4BAI, BC2, BDIT, BEI)",
+   "price": 4135
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SC-509A",
+   "makerNo": "C-1550",
+   "crossRef": null,
+   "applications": "Forward Trucks FSR12, FSD12 (6BG1, BG1T, GBD1, 7BG1)",
+   "price": 4775
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SC-510A",
+   "makerNo": "C-1506",
+   "crossRef": null,
+   "applications": "Forward Trucks FSR12 FSD12 (6BG1, BG1T, 6BD1, 7 BG1)",
+   "price": 5310
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SC-512",
+   "makerNo": "C-1511",
+   "crossRef": null,
+   "applications": "ELF15D, 4JA1, 4JB1, NHR54, 55, NKR55, TROOPER UBS 55 PICK UP",
+   "price": 2195
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SC-517",
+   "makerNo": "C-1525",
+   "crossRef": null,
+   "applications": "Isuzu Fargo",
+   "price": 3025
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SC-519",
+   "makerNo": "C-1523",
+   "crossRef": null,
+   "applications": "Isuzu ELF 250 NKR58 (4BI, 4HKI, 4HGI)",
+   "price": 5275
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SC-522",
+   "makerNo": "C-1541",
+   "crossRef": null,
+   "applications": "Titan WGJ4T, 4600 (4HF, 4HG1)",
+   "price": 6210
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SC-523",
+   "makerNo": "C-1524",
+   "crossRef": null,
+   "applications": "Isuzu Forward 6BG-IT ESR12, EXR12",
+   "price": 5550
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SC-525/516",
+   "makerNo": "C-1513",
+   "crossRef": null,
+   "applications": "ELF, NKR (GHEI) Forward FRR32, FTR",
+   "price": 6710
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SC-526/518",
+   "makerNo": "C-1515",
+   "crossRef": null,
+   "applications": "ELF NRK, NPR66",
+   "price": 4265
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SC-601A",
+   "makerNo": "C-1309",
+   "crossRef": null,
+   "applications": "(C-1301) Truck/Bus FC170, FC3W, RT174 (HO7C, WO6E)",
+   "price": 4905
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SC-604",
+   "makerNo": "C-1321",
+   "crossRef": null,
+   "applications": "Hino Dutro, XZU, Toyota - ToyoAce, Dyna",
+   "price": 6535
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SC-605",
+   "makerNo": "C-1316",
+   "crossRef": null,
+   "applications": "Kobellco SK200-8 Hino Eng J08C Toyota Dyna",
+   "price": 6670
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SC-602A",
+   "makerNo": "C-1303",
+   "crossRef": null,
+   "applications": "Rainbow (HO6C, HO7D, JO8C) T Selega",
+   "price": 7530
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SC-606",
+   "makerNo": "C-1319",
+   "crossRef": null,
+   "applications": "Rainbow (HR7J)",
+   "price": 8140
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SO-501",
+   "makerNo": "O-1515",
+   "crossRef": null,
+   "applications": "NHR 150",
+   "price": 1390
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SO-502A",
+   "makerNo": "O-1501",
+   "crossRef": null,
+   "applications": "ELF 150 (C 190)",
+   "price": 1085
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SO-503",
+   "makerNo": "O-1502",
+   "crossRef": null,
+   "applications": "ELF 25 TLD, (C190, 240)",
+   "price": 1565
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SO-504",
+   "makerNo": "O-1503",
+   "crossRef": null,
+   "applications": "ELF 350, Journey Wide (4BA1, 4BD1)",
+   "price": 1390
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SO-554",
+   "makerNo": "O-1505",
+   "crossRef": null,
+   "applications": "Truck and Bus DA120, DA640 TXD 50, 70",
+   "price": 2195
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SO-561",
+   "makerNo": "O-1511",
+   "crossRef": null,
+   "applications": "Bus, Journey (6BG1)",
+   "price": 4055
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SO-564",
+   "makerNo": "O-1514",
+   "crossRef": null,
+   "applications": "Truck CV, CX, CXG17, CXM18, CXW17, EXR17",
+   "price": 3665
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SO-566A",
+   "makerNo": "O-1512",
+   "crossRef": null,
+   "applications": "Truck CVR, CXH, EXR",
+   "price": 8965
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SO-577",
+   "makerNo": "O-1516",
+   "crossRef": null,
+   "applications": "Truck CV, CX, GIGA",
+   "price": 5490
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SO-580",
+   "makerNo": "O-1521",
+   "crossRef": null,
+   "applications": "Giga CXZ series",
+   "price": 7375
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SO-581",
+   "makerNo": "O-1522",
+   "crossRef": null,
+   "applications": "Isuzu GIGA CXG, CVR, CXZ",
+   "price": 6930
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SO-582",
+   "makerNo": "O-1524",
+   "crossRef": null,
+   "applications": "Journey, Truck (6BG1) (6HH1) (6HA1)",
+   "price": 3405
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SO-584",
+   "makerNo": "EO-1501",
+   "crossRef": null,
+   "applications": "ELF NHR 85, NHS 85, NKR 85, NKS 85 etc",
+   "price": 3110
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SO-587",
+   "makerNo": "EO-15030",
+   "crossRef": null,
+   "applications": "ELF (NPR) 3.0L 4JZ1-T",
+   "price": 2955
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SO-605",
+   "makerNo": "O-1301",
+   "crossRef": null,
+   "applications": "Hino Truck/ Bus",
+   "price": 2000
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SO-609",
+   "makerNo": "O-13081",
+   "crossRef": null,
+   "applications": "Rainbow (HOTC) RU",
+   "price": 2195
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SO-617",
+   "makerNo": "O-1519",
+   "crossRef": null,
+   "applications": "Rainbow, Blue Ribbon",
+   "price": 2185
+  },
+  {
+   "kind": "Oil",
+   "make": "Isuzu / Hino",
+   "partNo": "SO-621",
+   "makerNo": "O-1310",
+   "crossRef": null,
+   "applications": "Truck/ Bus blue ribbon bus",
+   "price": 4460
+  },
+  {
+   "kind": "Oil",
+   "make": "Honda",
+   "partNo": "SC-225",
+   "makerNo": "C-1821",
+   "crossRef": "C-809",
+   "applications": "Honda Civic, Accord Ek, Eu",
+   "price": 1240
+  },
+  {
+   "kind": "Oil",
+   "make": "Honda",
+   "partNo": "SC-307",
+   "makerNo": "C-1605",
+   "crossRef": null,
+   "applications": "CIVIC D13B, D15B, Accord F18A, F20A",
+   "price": 1660
+  },
+  {
+   "kind": "Oil",
+   "make": "Honda",
+   "partNo": "SC-804",
+   "makerNo": "C-1603",
+   "crossRef": null,
+   "applications": "CIVIC AJ, AH, AG 1300, 1500 (EV, EW)",
+   "price": 1915
+  },
+  {
+   "kind": "Oil",
+   "make": "Honda",
+   "partNo": "SC-805",
+   "makerNo": "C-1701",
+   "crossRef": null,
+   "applications": "Gemini JT600 641 (4EE1, 4EC1)",
+   "price": 1750
+  },
+  {
+   "kind": "Oil",
+   "make": "Honda",
+   "partNo": "SC-809",
+   "makerNo": "C-1614",
+   "crossRef": null,
+   "applications": "Civic EK3, EV1, 2 FDI, Stream, Fit, Jazz 1.5, Fit Aria, CRV, CRX, HRV, Insight, ZE2, Civic FD3",
+   "price": 1240
+  },
+  {
+   "kind": "Oil",
+   "make": "Suzuki / Maruti",
+   "partNo": "SC-932",
+   "makerNo": "C-1204",
+   "crossRef": null,
+   "applications": "Alto SS 80, CR22S, Maruti 800",
+   "price": 1225
+  },
+  {
+   "kind": "Oil",
+   "make": "Suzuki / Maruti",
+   "partNo": "SC-933",
+   "makerNo": "C-1404",
+   "crossRef": null,
+   "applications": "Swift, Aerio, Chevrolet, Cruze",
+   "price": 1225
+  },
+  {
+   "kind": "Oil",
+   "make": "Suzuki / Maruti",
+   "partNo": "SC-934",
+   "makerNo": "C-14090",
+   "crossRef": null,
+   "applications": "Alto,Lapin, Every, Spacia, Mazda Carol, Scrum, NV100",
+   "price": 1175
+  },
+  {
+   "kind": "Oil",
+   "make": "Suzuki / Maruti",
+   "partNo": "SO-9302",
+   "makerNo": "O-9302",
+   "crossRef": null,
+   "applications": "Suzuki Bike GN250, DRZ250,350, Volty",
+   "price": 790
+  },
+  {
+   "kind": "Oil",
+   "make": "Suzuki / Maruti",
+   "partNo": "STE-18680",
+   "makerNo": "TE-18680",
+   "crossRef": null,
+   "applications": "Suzuki Wagon R/ Nissan-Magnite / Cherry (Transmission)",
+   "price": 1250
+  },
+  {
+   "kind": "Oil",
+   "make": "Daewoo / Daihatsu",
+   "partNo": "SC-901D",
+   "makerNo": "C-8013",
+   "crossRef": null,
+   "applications": "Daewoo Espero, Lanos, Lemnas, Nexia",
+   "price": 1805
+  },
+  {
+   "kind": "Oil",
+   "make": "Daewoo / Daihatsu",
+   "partNo": "SC-1931",
+   "makerNo": "C-1931",
+   "crossRef": null,
+   "applications": "Ford Ranger",
+   "price": 3500
+  },
+  {
+   "kind": "Oil",
+   "make": "Hyundai",
+   "partNo": "SC-2807",
+   "makerNo": "C-2807",
+   "crossRef": null,
+   "applications": "SantaFe",
+   "price": 2295
+  },
+  {
+   "kind": "Oil",
+   "make": "Hyundai",
+   "partNo": "SC-2809",
+   "makerNo": "C-2809",
+   "crossRef": null,
+   "applications": "SantaFe (Diesel), Kia Sportage",
+   "price": 3085
+  },
+  {
+   "kind": "Oil",
+   "make": "Hyundai",
+   "partNo": "SC-2906",
+   "makerNo": "C-2906",
+   "crossRef": null,
+   "applications": "H-100",
+   "price": 2295
+  },
+  {
+   "kind": "Oil",
+   "make": "Boat / Machine",
+   "partNo": "SC-1706",
+   "makerNo": "C-1706",
+   "crossRef": null,
+   "applications": "Boat Eng (Same as C-1703)",
+   "price": 3620
+  },
+  {
+   "kind": "Oil",
+   "make": "Boat / Machine",
+   "partNo": "SC-6401",
+   "makerNo": "C-6401",
+   "crossRef": null,
+   "applications": "75110620 Lister Petter",
+   "price": 2045
+  },
+  {
+   "kind": "Oil",
+   "make": "Boat / Machine",
+   "partNo": "SO-1004",
+   "makerNo": "O-1004",
+   "crossRef": null,
+   "applications": "Boat Eng (Same as O-1005)",
+   "price": 2270
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SC-1025",
+   "makerNo": "C-1025",
+   "crossRef": null,
+   "applications": "Maximo Mini Truck",
+   "price": 1890
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SC-1902",
+   "makerNo": "C-1902",
+   "crossRef": null,
+   "applications": "JAC Lorry, Ford",
+   "price": 2835
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SC-2103",
+   "makerNo": "C-2103",
+   "crossRef": null,
+   "applications": "TATA Ace, Mahendra Diesel Jeep, Peugeot Diesel",
+   "price": 1805
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SC-2105",
+   "makerNo": "C-2105",
+   "crossRef": null,
+   "applications": "Citreon / Peugeot 1109-N2/ TATA Telco",
+   "price": 2055
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SC-2107",
+   "makerNo": "C-2107",
+   "crossRef": null,
+   "applications": "Jeep",
+   "price": 2835
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SC-25210",
+   "makerNo": "C-25210",
+   "crossRef": null,
+   "applications": "Renault Kwid 1.0L",
+   "price": 1150
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SC-38010",
+   "makerNo": "C-38010",
+   "crossRef": null,
+   "applications": "Foton Truck 2200 cc",
+   "price": 2970
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SC-5103",
+   "makerNo": "C-5103",
+   "crossRef": null,
+   "applications": "MasseyFerguson Tractor",
+   "price": 1870
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SC-5105",
+   "makerNo": "C-5105",
+   "crossRef": null,
+   "applications": "Perkins Engine",
+   "price": 9300
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SC-5205",
+   "makerNo": "C-5205",
+   "crossRef": null,
+   "applications": "Bajaj 4 Stroke 3 Wheel",
+   "price": 1040
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SC-5302",
+   "makerNo": "C-5302",
+   "crossRef": null,
+   "applications": "TATA Cab",
+   "price": 3600
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SC-7937",
+   "makerNo": "C-7937",
+   "crossRef": null,
+   "applications": "IVECO Truck / FIAT Truck",
+   "price": 5175
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SC-7971",
+   "makerNo": "C-7971",
+   "crossRef": null,
+   "applications": "MG Jeep",
+   "price": 2100
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SC-7976",
+   "makerNo": "C-7976",
+   "crossRef": null,
+   "applications": "TATA - Indigo Car, Lokka",
+   "price": 2415
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SC-7982",
+   "makerNo": "C-7982",
+   "crossRef": null,
+   "applications": "Mahendra Bolero",
+   "price": 1860
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SC-7988",
+   "makerNo": "C-7988",
+   "crossRef": null,
+   "applications": "FOTON FT404/FT504 Tractor (M24x2)",
+   "price": 3230
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SC-8045",
+   "makerNo": "C-8045",
+   "crossRef": null,
+   "applications": "Land Rover",
+   "price": 1980
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SC-85230",
+   "makerNo": "C-85230",
+   "crossRef": null,
+   "applications": "TATA NANO Car",
+   "price": 1685
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SC-98050",
+   "makerNo": "C-98050",
+   "crossRef": null,
+   "applications": "PIAGGIO - 82635R",
+   "price": 1065
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SO-1401",
+   "makerNo": "O-1401",
+   "crossRef": null,
+   "applications": "Bajaj 4 Stroke 3 Wheel Oil Filter",
+   "price": 445
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SO-13280",
+   "makerNo": "O-13280",
+   "crossRef": null,
+   "applications": "SFO-4010 - ASHOK LEYLAND (X4001000)",
+   "price": 2150
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SO-2804-S",
+   "makerNo": "O-2804-S",
+   "crossRef": null,
+   "applications": "Mits. 6D22T, Hyundai Boat Eng",
+   "price": 6710
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SO-7802",
+   "makerNo": "O-7802",
+   "crossRef": null,
+   "applications": "LeyLand Truck & Bus, JCB (F-4000100)",
+   "price": 1805
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SO-7926",
+   "makerNo": "O-7926",
+   "crossRef": null,
+   "applications": "TATA 1210 (OEM-252318130109)",
+   "price": 3350
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SO-79660",
+   "makerNo": "O-79660",
+   "crossRef": null,
+   "applications": "TATA 207 D CaB",
+   "price": 1565
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SEO-2404",
+   "makerNo": "EO-2404",
+   "crossRef": null,
+   "applications": "Indian FUSO (MX939959)",
+   "price": 3240
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SEO-2624",
+   "makerNo": "EO-2624",
+   "crossRef": null,
+   "applications": "SsangYong(Kyron), Mercedes Benz",
+   "price": 2520
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SEO-24070",
+   "makerNo": "EO-24070",
+   "crossRef": null,
+   "applications": "Land Rover Defender",
+   "price": 2380
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SEO-28070",
+   "makerNo": "EO-28070",
+   "crossRef": "O-005",
+   "applications": "KIA, Sorento R2-0/2-2 E-VGT",
+   "price": 2380
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SEO-29050",
+   "makerNo": "EO-29050",
+   "crossRef": null,
+   "applications": "Kia - Korando, Actyon , Rexton",
+   "price": 3665
+  },
+  {
+   "kind": "Oil",
+   "make": "Mahendra / Peugeot / Tata / Leyland / Massey Ferguson / Renault / MG",
+   "partNo": "SEO-68040",
+   "makerNo": "EO-68040",
+   "crossRef": null,
+   "applications": "DAF Lorry",
+   "price": 5690
+  },
+  {
+   "kind": "Fuel",
+   "make": "Toyota",
+   "partNo": "SF-153",
+   "makerNo": "F-1106",
+   "crossRef": null,
+   "applications": "Toyota Dyna / Coaster",
+   "price": 1040
+  },
+  {
+   "kind": "Fuel",
+   "make": "Toyota",
+   "partNo": "SF-1110",
+   "makerNo": "F-1110",
+   "crossRef": null,
+   "applications": "Toyota 78110/L HinO Dutro, HinO 300 Series(Bus)",
+   "price": 3025
+  },
+  {
+   "kind": "Fuel",
+   "make": "Toyota",
+   "partNo": "SF-1111",
+   "makerNo": "F-1111",
+   "crossRef": "F-193",
+   "applications": "Hiace , Hilux",
+   "price": 2150
+  },
+  {
+   "kind": "Fuel",
+   "make": "Toyota",
+   "partNo": "SF-11140",
+   "makerNo": "F-11140",
+   "crossRef": "F-197",
+   "applications": "Fortuner, Vigo, Pickup(1GD-FTV)",
+   "price": 5175
+  },
+  {
+   "kind": "Fuel",
+   "make": "Toyota",
+   "partNo": "SFC-147",
+   "makerNo": "FC-1101",
+   "crossRef": null,
+   "applications": "Hiace LH20, 30 (L)",
+   "price": 1860
+  },
+  {
+   "kind": "Fuel",
+   "make": "Toyota",
+   "partNo": "SFC-158",
+   "makerNo": "FC-1104",
+   "crossRef": null,
+   "applications": "Hiace, Corolla, Corona, Carina, Townace, Liteace",
+   "price": 2110
+  },
+  {
+   "kind": "Fuel",
+   "make": "Toyota",
+   "partNo": "SFC-174",
+   "makerNo": "FC-1107",
+   "crossRef": null,
+   "applications": "Toyo Ace WU, Dyna (FC-1705)",
+   "price": 2215
+  },
+  {
+   "kind": "Fuel",
+   "make": "Toyota",
+   "partNo": "SFC-183",
+   "makerNo": "FS-1112",
+   "crossRef": null,
+   "applications": "Corolla EE101, 102, 103, 104, 111, AE100, 110",
+   "price": 4460
+  },
+  {
+   "kind": "Fuel",
+   "make": "Toyota",
+   "partNo": "SFC-184",
+   "makerNo": "FC-1108",
+   "crossRef": null,
+   "applications": "Liteace CR41, 51 Corona, Caldina Hiace (5-L)",
+   "price": 2900
+  },
+  {
+   "kind": "Fuel",
+   "make": "Toyota",
+   "partNo": "SFC-1109",
+   "makerNo": "FC-1109",
+   "crossRef": null,
+   "applications": "Dyna New",
+   "price": 4250
+  },
+  {
+   "kind": "Fuel",
+   "make": "Toyota",
+   "partNo": "SFS-1108",
+   "makerNo": null,
+   "crossRef": "FC-155",
+   "applications": "FS-1108(S) Corolla Tercel (Injector Type)",
+   "price": 5690
+  },
+  {
+   "kind": "Fuel",
+   "make": "Toyota",
+   "partNo": "SFS-1149",
+   "makerNo": "FS-1149",
+   "crossRef": null,
+   "applications": "Corolla 121, Petrol Filter (Fuel Tank)",
+   "price": 4885
+  },
+  {
+   "kind": "Fuel",
+   "make": "Toyota",
+   "partNo": "SFS-1150",
+   "makerNo": "FS-1150",
+   "crossRef": null,
+   "applications": "Corolla 121, Petrol Filter (Fuel Tank)",
+   "price": 4885
+  },
+  {
+   "kind": "Fuel",
+   "make": "Toyota",
+   "partNo": "SFC-1112",
+   "makerNo": "FC-1112",
+   "crossRef": null,
+   "applications": "Toyota 1-4 D4D Diesel",
+   "price": 3025
+  },
+  {
+   "kind": "Fuel",
+   "make": "Toyota",
+   "partNo": "SFC-1707",
+   "makerNo": "FC-1707",
+   "crossRef": null,
+   "applications": "Dyna, Land Cruiser",
+   "price": 2900
+  },
+  {
+   "kind": "Fuel",
+   "make": "Toyota",
+   "partNo": "SEF-1112",
+   "makerNo": "EF-1112",
+   "crossRef": "F-195",
+   "applications": "Toyota Dyna / Hino",
+   "price": 2750
+  },
+  {
+   "kind": "Fuel",
+   "make": "Nissan",
+   "partNo": "SEF-18050",
+   "makerNo": "EF-18050",
+   "crossRef": "F-244",
+   "applications": "Niss. Navara NP300, Frontier, Civilian Bus",
+   "price": 4935
+  },
+  {
+   "kind": "Fuel",
+   "make": "Nissan",
+   "partNo": "SFS-1804",
+   "makerNo": "FS-1804",
+   "crossRef": "FC-237",
+   "applications": "Crew, Cube 2.0L,AvenAir 2.0L SR20DE",
+   "price": 3600
+  },
+  {
+   "kind": "Fuel",
+   "make": "Nissan",
+   "partNo": "SFS-1812",
+   "makerNo": "FS-1812",
+   "crossRef": null,
+   "applications": "Sunny (Tank)",
+   "price": 6210
+  },
+  {
+   "kind": "Fuel",
+   "make": "Nissan",
+   "partNo": "SFS-18250",
+   "makerNo": "FS-18250",
+   "crossRef": null,
+   "applications": "Serena, Teana, X-Trail, Pulsar",
+   "price": 6210
+  },
+  {
+   "kind": "Fuel",
+   "make": "Nissan",
+   "partNo": "SFS-18270",
+   "makerNo": "FS-18270",
+   "crossRef": null,
+   "applications": "Navara RX,ST-X,ST-D40, Pathfinder R51,ST,ST-L",
+   "price": 13175
+  },
+  {
+   "kind": "Fuel",
+   "make": "Nissan",
+   "partNo": "SFS-18290",
+   "makerNo": "FS-18290",
+   "crossRef": null,
+   "applications": "Navara Diesel",
+   "price": 13675
+  },
+  {
+   "kind": "Fuel",
+   "make": "Nissan",
+   "partNo": "SFS-18291",
+   "makerNo": "FS-18291",
+   "crossRef": null,
+   "applications": "Navara , Renault (With T-Valve)",
+   "price": 9605
+  },
+  {
+   "kind": "Fuel",
+   "make": "Nissan",
+   "partNo": "SFS-18300",
+   "makerNo": "FS-18300",
+   "crossRef": null,
+   "applications": "Navara, Pathfinder, D40 (2.5) NP300",
+   "price": 8140
+  },
+  {
+   "kind": "Fuel",
+   "make": "Nissan",
+   "partNo": "SFS-18301",
+   "makerNo": "FS-18301",
+   "crossRef": null,
+   "applications": "Navara, Pathfinder, D40 (2.5) NP300 (With T-Valve)",
+   "price": 8455
+  },
+  {
+   "kind": "Fuel",
+   "make": "Nissan",
+   "partNo": "SFS-18310",
+   "makerNo": "FS-18310",
+   "crossRef": null,
+   "applications": "Caravan New E25",
+   "price": 8715
+  },
+  {
+   "kind": "Fuel",
+   "make": "Nissan",
+   "partNo": "SFS-18311",
+   "makerNo": "FS-18311",
+   "crossRef": null,
+   "applications": "Caravan New E25 (With T-Valve)",
+   "price": 8965
+  },
+  {
+   "kind": "Fuel",
+   "make": "Nissan",
+   "partNo": "SFC-1814",
+   "makerNo": "FC-1814",
+   "crossRef": null,
+   "applications": "Nissan Cab Diesel Filter",
+   "price": 3405
+  },
+  {
+   "kind": "Fuel",
+   "make": "Nissan",
+   "partNo": "SFC-226",
+   "makerNo": "FC-1803",
+   "crossRef": null,
+   "applications": "Pick up, Caravan (TD23, 27) Vanette C22",
+   "price": 2195
+  },
+  {
+   "kind": "Fuel",
+   "make": "Nissan",
+   "partNo": "SFC-232",
+   "makerNo": "FC-1805",
+   "crossRef": null,
+   "applications": "Atlas, Condor CK, CM, CL, LK, LF (FE6, 6T)",
+   "price": 4045
+  },
+  {
+   "kind": "Fuel",
+   "make": "Nissan",
+   "partNo": "SFC-234",
+   "makerNo": "FC-1806",
+   "crossRef": null,
+   "applications": "Caravan VRG24, Pick up AMD 21",
+   "price": 3545
+  },
+  {
+   "kind": "Fuel",
+   "make": "Nissan",
+   "partNo": "SFC-235",
+   "makerNo": "FC-1807",
+   "crossRef": null,
+   "applications": "Caravan VRG24, Pick up AMD 21 (TD27)",
+   "price": 3885
+  },
+  {
+   "kind": "Fuel",
+   "make": "Nissan",
+   "partNo": "SFC-236",
+   "makerNo": "FS-8001",
+   "crossRef": null,
+   "applications": "March K11, HK11, Pulsar FN14, 15 FB14, 15",
+   "price": 3600
+  },
+  {
+   "kind": "Fuel",
+   "make": "Nissan",
+   "partNo": "SF-1804",
+   "makerNo": "F-1804",
+   "crossRef": null,
+   "applications": "Nissan CMA 86,87 (FE6B)",
+   "price": 1390
+  },
+  {
+   "kind": "Fuel",
+   "make": "Nissan",
+   "partNo": "SF-203",
+   "makerNo": "F-1501",
+   "crossRef": null,
+   "applications": "Caravan, Elf250",
+   "price": 1040
+  },
+  {
+   "kind": "Fuel",
+   "make": "Nissan",
+   "partNo": "SF-206A",
+   "makerNo": "F-1803",
+   "crossRef": null,
+   "applications": "UD Nissan (PE6 T-)",
+   "price": 1685
+  },
+  {
+   "kind": "Fuel",
+   "make": "Nissan",
+   "partNo": "SF-207",
+   "makerNo": "F-1802",
+   "crossRef": null,
+   "applications": "UD Nissan (RD8 RD10)",
+   "price": 2195
+  },
+  {
+   "kind": "Fuel",
+   "make": "Isuzu",
+   "partNo": "SFC-208A",
+   "makerNo": "FC-1821",
+   "crossRef": null,
+   "applications": "ELF250",
+   "price": 1410
+  },
+  {
+   "kind": "Fuel",
+   "make": "Isuzu",
+   "partNo": "SFC-510",
+   "makerNo": "FC-1503",
+   "crossRef": null,
+   "applications": "Fargo",
+   "price": 3340
+  },
+  {
+   "kind": "Fuel",
+   "make": "Isuzu",
+   "partNo": "SFC-511",
+   "makerNo": "FC-1505",
+   "crossRef": null,
+   "applications": "ELF N",
+   "price": 1805
+  },
+  {
+   "kind": "Fuel",
+   "make": "Isuzu",
+   "partNo": "SF-503",
+   "makerNo": "F-1506",
+   "crossRef": null,
+   "applications": "ELF 350, Journey",
+   "price": 955
+  },
+  {
+   "kind": "Fuel",
+   "make": "Isuzu",
+   "partNo": "SF-505",
+   "makerNo": "F-1303",
+   "crossRef": null,
+   "applications": "Truck / Bus",
+   "price": 1040
+  },
+  {
+   "kind": "Fuel",
+   "make": "Isuzu",
+   "partNo": "SF-514",
+   "makerNo": "EF-15010",
+   "crossRef": "F-518",
+   "applications": "Isuzu ELF, NHS85, NJR85, NJS85",
+   "price": 4025
+  },
+  {
+   "kind": "Fuel",
+   "make": "Isuzu",
+   "partNo": "EF-15020",
+   "makerNo": "EF-15020",
+   "crossRef": null,
+   "applications": "Isuzu ELF, Forward (4jj1-T) 3.0L,UD Atlas Condor(F-516)",
+   "price": 5490
+  },
+  {
+   "kind": "Fuel",
+   "make": "Isuzu",
+   "partNo": "SF-1507",
+   "makerNo": "F-1507",
+   "crossRef": "F-614",
+   "applications": "ISUZU TRUCK CX",
+   "price": 1620
+  },
+  {
+   "kind": "Fuel",
+   "make": "Isuzu",
+   "partNo": "SF-1508",
+   "makerNo": "F-1508",
+   "crossRef": "F-515",
+   "applications": "D Max PickUp (Thailand Cab)",
+   "price": 2380
+  },
+  {
+   "kind": "Fuel",
+   "make": "Isuzu",
+   "partNo": "SEF-1509",
+   "makerNo": "EF-1509",
+   "crossRef": "F-513",
+   "applications": "ELF,NNR,NSR,4JJI,4JJI-T,Nissan Atlas",
+   "price": 4525
+  },
+  {
+   "kind": "Fuel",
+   "make": "Isuzu",
+   "partNo": "SEF-15130",
+   "makerNo": "EF-15130",
+   "crossRef": null,
+   "applications": "GXZ 360 - 6UZ1-TCC VGS Turbo",
+   "price": 5545
+  },
+  {
+   "kind": "Fuel",
+   "make": "Benz / Mazda / SsangYong",
+   "partNo": "SF-2601",
+   "makerNo": "F-2601",
+   "crossRef": null,
+   "applications": "Mercedes Benz P707 diesel",
+   "price": 1805
+  },
+  {
+   "kind": "Fuel",
+   "make": "Benz / Mazda / SsangYong",
+   "partNo": "SFC-409A",
+   "makerNo": "FC-1704",
+   "crossRef": null,
+   "applications": "Mazda Cab Same as FC-1203",
+   "price": 2110
+  },
+  {
+   "kind": "Fuel",
+   "make": "Benz / Mazda / SsangYong",
+   "partNo": "SFC-19070",
+   "makerNo": "FC-19070",
+   "crossRef": "FC-016",
+   "applications": "Santa FE, Tucson, Sonata, V NF, Sorento 4Cy",
+   "price": 3665
+  },
+  {
+   "kind": "Fuel",
+   "make": "Benz / Mazda / SsangYong",
+   "partNo": "SFS-1705",
+   "makerNo": "FS-1705",
+   "crossRef": null,
+   "applications": "Mazda Vanatte Familia 323 Petrol",
+   "price": 2990
+  },
+  {
+   "kind": "Fuel",
+   "make": "Benz / Mazda / SsangYong",
+   "partNo": "SFS-1713",
+   "makerNo": null,
+   "crossRef": null,
+   "applications": "FS-1713(S) Mazda 323 (Injector Type)",
+   "price": 4665
+  },
+  {
+   "kind": "Fuel",
+   "make": "Benz / Mazda / SsangYong",
+   "partNo": "SFS-19130",
+   "makerNo": "FS-19130",
+   "crossRef": null,
+   "applications": "S/Yong Micro, Rexton 2.7 , Hyundai Teracan, Jaguar X-type",
+   "price": 4950
+  },
+  {
+   "kind": "Fuel",
+   "make": "Mitsubishi",
+   "partNo": "SF-308",
+   "makerNo": "F-1001",
+   "crossRef": null,
+   "applications": "Jeep J24 44 36",
+   "price": 1040
+  },
+  {
+   "kind": "Fuel",
+   "make": "Mitsubishi",
+   "partNo": "SF-309",
+   "makerNo": "F-1004",
+   "crossRef": "F-1009",
+   "applications": "Canter, Rosa, 4D31T, 6DRS",
+   "price": 1040
+  },
+  {
+   "kind": "Fuel",
+   "make": "Mitsubishi",
+   "partNo": "SF-333",
+   "makerNo": "EF-1001",
+   "crossRef": null,
+   "applications": "Fuso Truck FP,FR,FS,FT,FU,FV,FW,FX, FY, Bus,Tractor",
+   "price": 3435
+  },
+  {
+   "kind": "Fuel",
+   "make": "Mitsubishi",
+   "partNo": "SF-336",
+   "makerNo": "EF-1801",
+   "crossRef": null,
+   "applications": "Fuso Bus 4M 50T, ME17DF, MK26F, MP217-Truck-FK61R, 6M60T",
+   "price": 3250
+  },
+  {
+   "kind": "Fuel",
+   "make": "Mitsubishi",
+   "partNo": "SF-337",
+   "makerNo": "EF-1003",
+   "crossRef": null,
+   "applications": "Canter FB 70B, FE 70",
+   "price": 4535
+  },
+  {
+   "kind": "Fuel",
+   "make": "Mitsubishi",
+   "partNo": "SEF-10050",
+   "makerNo": "EF-10050",
+   "crossRef": "F-338",
+   "applications": "Canter 3.0L 4P10-T",
+   "price": 4250
+  },
+  {
+   "kind": "Fuel",
+   "make": "Mitsubishi",
+   "partNo": "SEF-10080",
+   "makerNo": "EF-10080",
+   "crossRef": null,
+   "applications": "Fuso (Indian)",
+   "price": 4185
+  },
+  {
+   "kind": "Fuel",
+   "make": "Mitsubishi",
+   "partNo": "SFC-317",
+   "makerNo": "FC-1004",
+   "crossRef": null,
+   "applications": "Canter, Rosa (4D30,31)",
+   "price": 1750
+  },
+  {
+   "kind": "Fuel",
+   "make": "Mitsubishi",
+   "partNo": "SFC-318",
+   "makerNo": "FC-1002",
+   "crossRef": null,
+   "applications": "Canter FE, 509, 517, 537, 4D33, 35",
+   "price": 2000
+  },
+  {
+   "kind": "Fuel",
+   "make": "Mitsubishi",
+   "partNo": "SFC-319",
+   "makerNo": "FC-1003",
+   "crossRef": null,
+   "applications": "Fuso (6D15, 41)",
+   "price": 2640
+  },
+  {
+   "kind": "Fuel",
+   "make": "Mitsubishi",
+   "partNo": "SFC-321",
+   "makerNo": "FC-1001",
+   "crossRef": null,
+   "applications": "Pajero, Delica L3100 Gemini Diesel",
+   "price": 2195
+  },
+  {
+   "kind": "Fuel",
+   "make": "Mitsubishi",
+   "partNo": "SFC-322",
+   "makerNo": "FC-1005",
+   "crossRef": null,
+   "applications": "Fuso, 10-Ton (8DC)",
+   "price": 3480
+  },
+  {
+   "kind": "Fuel",
+   "make": "Mitsubishi",
+   "partNo": "SFC-326",
+   "makerNo": "FC-1006",
+   "crossRef": null,
+   "applications": "Lancer Diesel CD 8A, CK8A",
+   "price": 1890
+  },
+  {
+   "kind": "Fuel",
+   "make": "Mitsubishi",
+   "partNo": "SFC-331",
+   "makerNo": "FC-1008",
+   "crossRef": null,
+   "applications": "Fuso Truck/ Bus, (6D40, 8M20)",
+   "price": 5080
+  },
+  {
+   "kind": "Fuel",
+   "make": "Mitsubishi",
+   "partNo": "SFC-332",
+   "makerNo": "FC-1009",
+   "crossRef": null,
+   "applications": "Rosa 4900cc, Canter, Pajero, Pajero IV",
+   "price": 3720
+  },
+  {
+   "kind": "Fuel",
+   "make": "Mitsubishi",
+   "partNo": "SFC-1007",
+   "makerNo": "FC-1007",
+   "crossRef": null,
+   "applications": "Hyundai Mits.Eng P502143, FF5300",
+   "price": 2730
+  },
+  {
+   "kind": "Fuel",
+   "make": "Mitsubishi",
+   "partNo": "SFC-1016",
+   "makerNo": "FC-1016",
+   "crossRef": null,
+   "applications": "Mits. Eng Komatsu",
+   "price": 2415
+  },
+  {
+   "kind": "Fuel",
+   "make": "Mitsubishi",
+   "partNo": "SFC-1018",
+   "makerNo": "FC-1018",
+   "crossRef": null,
+   "applications": "Thai Cab 4M40 Eng",
+   "price": 2915
+  },
+  {
+   "kind": "Fuel",
+   "make": "Mitsubishi",
+   "partNo": "SFC-10290",
+   "makerNo": "FC-10290",
+   "crossRef": null,
+   "applications": "Mits. Indian FUSO",
+   "price": 5145
+  },
+  {
+   "kind": "Fuel",
+   "make": "Mitsubishi",
+   "partNo": "SFS-1025",
+   "makerNo": "FS-1025",
+   "crossRef": "FC-312",
+   "applications": "Lancer 4G13, 4G15 (Injector Type)",
+   "price": 3860
+  },
+  {
+   "kind": "Fuel",
+   "make": "Mitsubishi",
+   "partNo": "SFS-1127",
+   "makerNo": "FS-1127-S",
+   "crossRef": null,
+   "applications": "Lancer (Injector Type)",
+   "price": 5365
+  },
+  {
+   "kind": "Fuel",
+   "make": "Mitsubishi",
+   "partNo": "SFS-1031",
+   "makerNo": "FS-1031",
+   "crossRef": null,
+   "applications": "Pajero V36, V73, 6G72 Petrol Filter",
+   "price": 7170
+  },
+  {
+   "kind": "Fuel",
+   "make": "Yanmar / Dongfeng / Cummins / Komatsu",
+   "partNo": "SF-1003",
+   "makerNo": "F-1003",
+   "crossRef": null,
+   "applications": "YanMar KBE, HotGun, MA 125373.",
+   "price": 705
+  },
+  {
+   "kind": "Fuel",
+   "make": "Yanmar / Dongfeng / Cummins / Komatsu",
+   "partNo": "SF-1016",
+   "makerNo": "F-1016",
+   "crossRef": null,
+   "applications": "Mits. Engine & Machines",
+   "price": 705
+  },
+  {
+   "kind": "Fuel",
+   "make": "Yanmar / Dongfeng / Cummins / Komatsu",
+   "partNo": "SF-5204",
+   "makerNo": "F-5204",
+   "crossRef": null,
+   "applications": "105991-55710 Yanmar",
+   "price": 920
+  },
+  {
+   "kind": "Fuel",
+   "make": "Yanmar / Dongfeng / Cummins / Komatsu",
+   "partNo": "SF-5207",
+   "makerNo": "F-5207",
+   "crossRef": "SFF-3560",
+   "applications": "YM124550-55700 Kubota Eng",
+   "price": 715
+  },
+  {
+   "kind": "Fuel",
+   "make": "Yanmar / Dongfeng / Cummins / Komatsu",
+   "partNo": "SF-5210",
+   "makerNo": "F-5210",
+   "crossRef": null,
+   "applications": "YM129100-55650 Kubota Eng",
+   "price": 1040
+  },
+  {
+   "kind": "Fuel",
+   "make": "Yanmar / Dongfeng / Cummins / Komatsu",
+   "partNo": "SF-5213",
+   "makerNo": "F-5213",
+   "crossRef": null,
+   "applications": "Yanmar 41650-502340",
+   "price": 3025
+  },
+  {
+   "kind": "Fuel",
+   "make": "Yanmar / Dongfeng / Cummins / Komatsu",
+   "partNo": "SF-52150",
+   "makerNo": "SF-52150",
+   "crossRef": null,
+   "applications": "Yanmar / Komatsu 55760",
+   "price": 2295
+  },
+  {
+   "kind": "Fuel",
+   "make": "Yanmar / Dongfeng / Cummins / Komatsu",
+   "partNo": "SFC-45010",
+   "makerNo": "FC-45010",
+   "crossRef": null,
+   "applications": "New Holland, Wechai",
+   "price": 5080
+  },
+  {
+   "kind": "Fuel",
+   "make": "Yanmar / Dongfeng / Cummins / Komatsu",
+   "partNo": "SFC-6205",
+   "makerNo": "SFC-6205",
+   "crossRef": null,
+   "applications": "Foton Lorry CX0706,BF790",
+   "price": 2100
+  },
+  {
+   "kind": "Fuel",
+   "make": "Yanmar / Dongfeng / Cummins / Komatsu",
+   "partNo": "SFC-78010",
+   "makerNo": "SFC-78010",
+   "crossRef": null,
+   "applications": "Leyland New Cummins Engine",
+   "price": 4525
+  },
+  {
+   "kind": "Fuel",
+   "make": "Hino",
+   "partNo": "SF-603",
+   "makerNo": "F-1301",
+   "crossRef": "B",
+   "applications": "Hino EC100,700,DM,DQ100,EH700-Toyota 2H,2J,4P,5R,2JT",
+   "price": 1050
+  },
+  {
+   "kind": "Fuel",
+   "make": "Hino",
+   "partNo": "SF-613",
+   "makerNo": "EF-13100",
+   "crossRef": "F-611",
+   "applications": "Hino Ranger , Isuzu Bus (J05D-T, J07E-",
+   "price": 4185
+  },
+  {
+   "kind": "Fuel",
+   "make": "Hino",
+   "partNo": "SEF-13070",
+   "makerNo": "EF-13070",
+   "crossRef": null,
+   "applications": "Hino 300 (Year 2011 5.0L 4.0L)",
+   "price": 3695
+  },
+  {
+   "kind": "Fuel",
+   "make": "Hino",
+   "partNo": "SFC-13210",
+   "makerNo": "FC-13210",
+   "crossRef": null,
+   "applications": "Hino 300 Series / Dutro (HeavyDuty)",
+   "price": 13690
+  },
+  {
+   "kind": "Fuel",
+   "make": "Hino",
+   "partNo": "SFC-607",
+   "makerNo": "FC-1301",
+   "crossRef": null,
+   "applications": "Truck / Bus",
+   "price": 2280
+  },
+  {
+   "kind": "Fuel",
+   "make": "Daihatsu / Kia / Hyundai / Mahendra",
+   "partNo": "SFC-28030",
+   "makerNo": "FC-28030",
+   "crossRef": null,
+   "applications": "Hyundai Eng (Bt)",
+   "price": 3720
+  },
+  {
+   "kind": "Fuel",
+   "make": "Daihatsu / Kia / Hyundai / Mahendra",
+   "partNo": "SFC-28070",
+   "makerNo": "FC-28070",
+   "crossRef": null,
+   "applications": "Hyundai Eng L500",
+   "price": 7515
+  },
+  {
+   "kind": "Fuel",
+   "make": "Daihatsu / Kia / Hyundai / Mahendra",
+   "partNo": "SFC-28200-S",
+   "makerNo": "FC-28200-S",
+   "crossRef": null,
+   "applications": "FC-28030+FC-28040",
+   "price": 7530
+  },
+  {
+   "kind": "Fuel",
+   "make": "Daihatsu / Kia / Hyundai / Mahendra",
+   "partNo": "SFC-2904",
+   "makerNo": "FC-2904",
+   "crossRef": null,
+   "applications": "Kia sorento31300-3E200, Fiat 46807030 multipila,JAC",
+   "price": 2915
+  },
+  {
+   "kind": "Fuel",
+   "make": "Daihatsu / Kia / Hyundai / Mahendra",
+   "partNo": "SFC-38020",
+   "makerNo": "FC-38020",
+   "crossRef": null,
+   "applications": "Forton Truck 2200cc, CX0708",
+   "price": 2110
+  },
+  {
+   "kind": "Fuel",
+   "make": "Daihatsu / Kia / Hyundai / Mahendra",
+   "partNo": "SFC-38030",
+   "makerNo": "FC-38030",
+   "crossRef": null,
+   "applications": "Forton Truck 3800cc, CX0710",
+   "price": 1975
+  },
+  {
+   "kind": "Fuel",
+   "make": "Daihatsu / Kia / Hyundai / Mahendra",
+   "partNo": "SFC-707A",
+   "makerNo": "FC-1302",
+   "crossRef": null,
+   "applications": "Jeep, Rocky F50, F70 FC-1206",
+   "price": 1975
+  },
+  {
+   "kind": "Fuel",
+   "make": "Daihatsu / Kia / Hyundai / Mahendra",
+   "partNo": "SEF-49010",
+   "makerNo": "EF-49010",
+   "crossRef": null,
+   "applications": "Maximo Diesel",
+   "price": 2295
+  },
+  {
+   "kind": "Fuel",
+   "make": "Honda",
+   "partNo": "SFC-819",
+   "makerNo": "FS-1607",
+   "crossRef": null,
+   "applications": "Civic EK2, CRV- RD1, Accord – CD3,4,5,6, Acty – H H 3, 4",
+   "price": 3600
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-123",
+   "makerNo": "A-1103",
+   "crossRef": null,
+   "applications": "Hiace RH (12R 11, 16",
+   "price": 2630
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-12330",
+   "makerNo": "A-12330",
+   "crossRef": null,
+   "applications": "AXIA, Wigo",
+   "price": 2100
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-12350",
+   "makerNo": "A-12350",
+   "crossRef": null,
+   "applications": "Perodua - Bezza",
+   "price": 2630
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-135",
+   "makerNo": "A-1105",
+   "crossRef": null,
+   "applications": "KE72, 74",
+   "price": 2270
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-136",
+   "makerNo": "A-1119",
+   "crossRef": null,
+   "applications": "Dyna Coaster (3B)",
+   "price": 3925
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-137",
+   "makerNo": "A-1106",
+   "crossRef": null,
+   "applications": "Hiace LH 20, 30, 40, 60, 51, 61",
+   "price": 3700
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-139",
+   "makerNo": "A-1113",
+   "crossRef": null,
+   "applications": "Hi-Lux Surf (Pickup)",
+   "price": 3230
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-143",
+   "makerNo": "A-1117",
+   "crossRef": null,
+   "applications": "Liteace, Townace (1C, 2C), CM 20,30,50,60,CR 26-28",
+   "price": 2630
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-147",
+   "makerNo": "A-1112",
+   "crossRef": null,
+   "applications": "Dyna Coaster, Land Cruiser, BJ40, 70#",
+   "price": 5375
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-149",
+   "makerNo": "A-1118",
+   "crossRef": null,
+   "applications": "Hilux LN80, 85,100,106,130(3L),2L,2L,Turbo",
+   "price": 3935
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-150",
+   "makerNo": "A-3320",
+   "crossRef": null,
+   "applications": "Starlet Diesel (1N) 1970-80",
+   "price": 2055
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-157A",
+   "makerNo": "A-1129",
+   "crossRef": null,
+   "applications": "Corolla EE90, 96, 80",
+   "price": 2000
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-160",
+   "makerNo": "A-1127",
+   "crossRef": null,
+   "applications": "Hiace LH 80, 85",
+   "price": 2650
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-161",
+   "makerNo": "A-1123",
+   "crossRef": null,
+   "applications": "Corolla, Corona, Carina,Corolla Diesel,Corona DSL",
+   "price": 2130
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-163A",
+   "makerNo": "A-1130",
+   "crossRef": null,
+   "applications": "Corolla",
+   "price": 2640
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-170",
+   "makerNo": "A-1128",
+   "crossRef": null,
+   "applications": "Hiace (3L)",
+   "price": 3445
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-171",
+   "makerNo": "A-1139",
+   "crossRef": null,
+   "applications": "Liteace CR 41, 42, 51 (2C, 3C)",
+   "price": 2630
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-172",
+   "makerNo": "A-1144",
+   "crossRef": null,
+   "applications": "Corolla II, Paseo, Soluna, Starlet",
+   "price": 2835
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-176",
+   "makerNo": "A-1138",
+   "crossRef": null,
+   "applications": "Corolla EE101, EE103, EE111",
+   "price": 2585
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-177",
+   "makerNo": "A-1148",
+   "crossRef": null,
+   "applications": "Corolla AE100",
+   "price": 2955
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-179",
+   "makerNo": "A-1165",
+   "crossRef": null,
+   "applications": "Starlet EP91",
+   "price": 2110
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-183",
+   "makerNo": "A-1167",
+   "crossRef": null,
+   "applications": "Liteace (2-C, 3-C) Townace",
+   "price": 3175
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-184",
+   "makerNo": "A-1176",
+   "crossRef": null,
+   "applications": "Liteace (2C, 3C)",
+   "price": 3405
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-185",
+   "makerNo": "A-1166",
+   "crossRef": null,
+   "applications": "Hiace Regius LH 43, SL Eng",
+   "price": 3220
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-188",
+   "makerNo": "A-1158",
+   "crossRef": null,
+   "applications": "Coaster, ToyoAce HDB-51",
+   "price": 7170
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-190",
+   "makerNo": "A-1143",
+   "crossRef": "A-1002",
+   "applications": "Land Cruiser KZJ90, Hilux Toyoace(4B)",
+   "price": 4665
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-191",
+   "makerNo": "A-1157",
+   "crossRef": null,
+   "applications": "Hiace (5-L)",
+   "price": 4885
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-194",
+   "makerNo": "A-1174",
+   "crossRef": null,
+   "applications": "Hilux Surf, Land Cruiser, KDJ Row",
+   "price": 3600
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-196",
+   "makerNo": "A-1181",
+   "crossRef": null,
+   "applications": "Toyota Vitz MCP10, SCP10, 13",
+   "price": 2110
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-197",
+   "makerNo": "A-1178",
+   "crossRef": null,
+   "applications": "Vitz, Platz 1300, 1500",
+   "price": 2110
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-1003",
+   "makerNo": "A-1180",
+   "crossRef": null,
+   "applications": "Corolla, Avensis Allion Allex Wish Willvs",
+   "price": 2085
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-1004",
+   "makerNo": "A-1177",
+   "crossRef": null,
+   "applications": "Coaster BU400, 410",
+   "price": 8495
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-1010",
+   "makerNo": "A-3313",
+   "crossRef": null,
+   "applications": "Prius Hybrid 1500 cc",
+   "price": 2825
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-1013",
+   "makerNo": "A-3301",
+   "crossRef": null,
+   "applications": "Corolla 141, NZE, Vitz, Yaris",
+   "price": 2535
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-1016",
+   "makerNo": "A-3308",
+   "crossRef": null,
+   "applications": "Rush 4WD, J200, J210 4WD, Daihatsu Terios Bego",
+   "price": 3405
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-1023",
+   "makerNo": "A-3311",
+   "crossRef": null,
+   "applications": "Hi-Ace 1KD-FTV 3000",
+   "price": 3935
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-1025",
+   "makerNo": "A-1230",
+   "crossRef": null,
+   "applications": "LiteAce Van, TRUCK 1500 3SZ-VE",
+   "price": 2270
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-1027",
+   "makerNo": "A-33880",
+   "crossRef": null,
+   "applications": "Prius A, Prius PHV, Luxus CT200H",
+   "price": 3935
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-1031",
+   "makerNo": "A-33750",
+   "crossRef": null,
+   "applications": "Toyota AQUA 1NZ-FXE",
+   "price": 2630
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-1039",
+   "makerNo": "A-33430",
+   "crossRef": null,
+   "applications": "CH-R 2016",
+   "price": 3025
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-1126S",
+   "makerNo": "A-1126S",
+   "crossRef": null,
+   "applications": "Toyota Fork Lift (A-013)",
+   "price": 5490
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-1169",
+   "makerNo": "A-1169",
+   "crossRef": null,
+   "applications": "Hilux LN",
+   "price": 5125
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-1196",
+   "makerNo": "A-1196",
+   "crossRef": "A-1018",
+   "applications": "Land Cruiser 100 4200 CC",
+   "price": 5895
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-3312",
+   "makerNo": "A-3312",
+   "crossRef": "A-1035",
+   "applications": "Rush / Daihatsu Terios(New)",
+   "price": 4690
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-3314",
+   "makerNo": "A-3314",
+   "crossRef": null,
+   "applications": "Corolla A141 Diesel, Auris, Avensis",
+   "price": 5615
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-5903",
+   "makerNo": "A-5903",
+   "crossRef": "A-1028",
+   "applications": "Hilux Vigo",
+   "price": 5875
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-13570",
+   "makerNo": "A-13570",
+   "crossRef": null,
+   "applications": "Hino 300 series Euro 4 (17801-78110)",
+   "price": 9190
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-33730",
+   "makerNo": "A-33730",
+   "crossRef": "A-1037",
+   "applications": "Super GL DX KDH",
+   "price": 4450
+  },
+  {
+   "kind": "Air",
+   "make": "Toyota",
+   "partNo": "SA-33740",
+   "makerNo": "A-33740",
+   "crossRef": "A-1032",
+   "applications": "Hi Lux -REVO, Land Cru. Pardo(Petrol",
+   "price": 6245
+  },
+  {
+   "kind": "Air",
+   "make": "Nissan",
+   "partNo": "SA-1831",
+   "makerNo": "A-1831",
+   "crossRef": null,
+   "applications": "Nissan Patrol / Safari (Eng-SD33T)",
+   "price": 4625
+  },
+  {
+   "kind": "Air",
+   "make": "Nissan",
+   "partNo": "SA-1855",
+   "makerNo": "A-1855",
+   "crossRef": null,
+   "applications": "Nissan Patrol (VB300)",
+   "price": 4275
+  },
+  {
+   "kind": "Air",
+   "make": "Nissan",
+   "partNo": "SA-1880",
+   "makerNo": "A-1880",
+   "crossRef": "A-2016",
+   "applications": "Navara (EB70A)",
+   "price": 3565
+  },
+  {
+   "kind": "Air",
+   "make": "Nissan",
+   "partNo": "SA-18990",
+   "makerNo": "A-18990",
+   "crossRef": null,
+   "applications": "Nissan Magnite (HR10Det)",
+   "price": 2500
+  },
+  {
+   "kind": "Air",
+   "make": "Nissan",
+   "partNo": "SA-1952",
+   "makerNo": "A-1952",
+   "crossRef": null,
+   "applications": "Navara D40M (EB300) / Ford",
+   "price": 4990
+  },
+  {
+   "kind": "Air",
+   "make": "Nissan",
+   "partNo": "SA-206A",
+   "makerNo": "A-1501",
+   "crossRef": null,
+   "applications": "Pick up D/Cab",
+   "price": 2295
+  },
+  {
+   "kind": "Air",
+   "make": "Nissan",
+   "partNo": "SA-215",
+   "makerNo": "A-1801",
+   "crossRef": null,
+   "applications": "Sunny B210, 310, B11, B12, HB12, Pulsar AD Van",
+   "price": 2055
+  },
+  {
+   "kind": "Air",
+   "make": "Nissan",
+   "partNo": "SA-226V",
+   "makerNo": "A-1812",
+   "crossRef": null,
+   "applications": "Vanette-Ais Sunny Diesel CD17 Largo",
+   "price": 2055
+  },
+  {
+   "kind": "Air",
+   "make": "Nissan",
+   "partNo": "SA-243",
+   "makerNo": "A-1818",
+   "crossRef": null,
+   "applications": "Sunny Diesel (CD17), Sunny FB15 , HB13, 14, Premera",
+   "price": 1860
+  },
+  {
+   "kind": "Air",
+   "make": "Nissan",
+   "partNo": "SA-249V",
+   "makerNo": "A-1811",
+   "crossRef": null,
+   "applications": "BlueBird E15E",
+   "price": 2250
+  },
+  {
+   "kind": "Air",
+   "make": "Nissan",
+   "partNo": "SA-275",
+   "makerNo": "A-1821",
+   "crossRef": null,
+   "applications": "Atlas, Condor",
+   "price": 4460
+  },
+  {
+   "kind": "Air",
+   "make": "Nissan",
+   "partNo": "SA-276",
+   "makerNo": "A-5539",
+   "crossRef": null,
+   "applications": "Condor (FE6, 6T)",
+   "price": 12860
+  },
+  {
+   "kind": "Air",
+   "make": "Nissan",
+   "partNo": "SA-277V",
+   "makerNo": "A-6123",
+   "crossRef": null,
+   "applications": "Nissan BUS FE6-T UD Truck Big Thumb CD",
+   "price": 14775
+  },
+  {
+   "kind": "Air",
+   "make": "Nissan",
+   "partNo": "SA-278",
+   "makerNo": "A-6114",
+   "crossRef": null,
+   "applications": "Nissan BUS FE6-T UD Truck Big Thumb CD",
+   "price": 8835
+  },
+  {
+   "kind": "Air",
+   "make": "Nissan",
+   "partNo": "SA-2003",
+   "makerNo": "A-1833",
+   "crossRef": null,
+   "applications": "Sunny B/14",
+   "price": 2100
+  },
+  {
+   "kind": "Air",
+   "make": "Nissan",
+   "partNo": "SA-2006",
+   "makerNo": "A-8548",
+   "crossRef": null,
+   "applications": "Pickup, BD22, QD22, TD27Eng",
+   "price": 3240
+  },
+  {
+   "kind": "Air",
+   "make": "Nissan",
+   "partNo": "SA-2008",
+   "makerNo": "A-1861",
+   "crossRef": null,
+   "applications": "Nissan Caravan E25",
+   "price": 4460
+  },
+  {
+   "kind": "Air",
+   "make": "Nissan",
+   "partNo": "SA-2011",
+   "makerNo": "A-1878",
+   "crossRef": null,
+   "applications": "Tiida HR 15 DE",
+   "price": 2520
+  },
+  {
+   "kind": "Air",
+   "make": "Nissan",
+   "partNo": "SA-2020",
+   "makerNo": "A-18960",
+   "crossRef": null,
+   "applications": "Nissan Atlas W41, F24 Engine ZD30, DDTI",
+   "price": 5230
+  },
+  {
+   "kind": "Air",
+   "make": "Nissan",
+   "partNo": "SA-2023V",
+   "makerNo": "A-61480",
+   "crossRef": null,
+   "applications": "Nissan X-Trail 2.0L",
+   "price": 2150
+  },
+  {
+   "kind": "Air",
+   "make": "Nissan",
+   "partNo": "SA-61530",
+   "makerNo": "A-61530",
+   "crossRef": "A-2029",
+   "applications": "Navara 2015 QR25 DE (4kV0A)",
+   "price": 5635
+  },
+  {
+   "kind": "Air",
+   "make": "Nissan",
+   "partNo": "SAN-210",
+   "makerNo": "A-1858",
+   "crossRef": null,
+   "applications": "Vanette (LD 20), Largo LD20",
+   "price": 3665
+  },
+  {
+   "kind": "Air",
+   "make": "Nissan",
+   "partNo": "SAN-212S",
+   "makerNo": "AS-1825",
+   "crossRef": null,
+   "applications": "Caravan E24, TD27",
+   "price": 3700
+  },
+  {
+   "kind": "Air",
+   "make": "Nissan",
+   "partNo": "SAN-216",
+   "makerNo": "A-1836",
+   "crossRef": null,
+   "applications": "Sunny B13 (GA13 DS, GA15 DS) Presea R10",
+   "price": 2785
+  },
+  {
+   "kind": "Air",
+   "make": "Nissan",
+   "partNo": "SAN-221",
+   "makerNo": "A-1832",
+   "crossRef": null,
+   "applications": "March K11 HK11",
+   "price": 2100
+  },
+  {
+   "kind": "Air",
+   "make": "Nissan",
+   "partNo": "SAS-1824",
+   "makerNo": "AS-1824",
+   "crossRef": null,
+   "applications": "Nissan H20, Komatsu2D94 / 3D75.., Yanmar 3TNC78L P-775749",
+   "price": 3340
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-142S",
+   "makerNo": "AS-1133",
+   "crossRef": "AS-1033",
+   "applications": "Double Cab L200",
+   "price": 3720
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-303",
+   "makerNo": "A-1004",
+   "crossRef": null,
+   "applications": "Lancer, A172, Mirage 1-3, 1-5",
+   "price": 2775
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-310",
+   "makerNo": "A-1064",
+   "crossRef": null,
+   "applications": "Jeep J44, 4DR5",
+   "price": 4340
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-320",
+   "makerNo": "A-1007",
+   "crossRef": null,
+   "applications": "Rosa (4D 30), Canter / Rosa 4D30",
+   "price": 2650
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-327",
+   "makerNo": "A-1003",
+   "crossRef": null,
+   "applications": "Delica L300 (Petrol)",
+   "price": 2785
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-328",
+   "makerNo": "A-1032",
+   "crossRef": null,
+   "applications": "Pajero Old Model",
+   "price": 4795
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-330",
+   "makerNo": "A-1008",
+   "crossRef": null,
+   "applications": "Rosa MMC 4D31",
+   "price": 3695
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-331",
+   "makerNo": "A-1015",
+   "crossRef": null,
+   "applications": "Lancer GLX",
+   "price": 3100
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-334S",
+   "makerNo": "AS-1014",
+   "crossRef": null,
+   "applications": "Delica L300 (4D55)",
+   "price": 4135
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-344",
+   "makerNo": "A-1016",
+   "crossRef": null,
+   "applications": "Lancer, Galant 1800, (G37B)",
+   "price": 3545
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-347",
+   "makerNo": "A-1043",
+   "crossRef": null,
+   "applications": "Lancer C61, CB5A",
+   "price": 2110
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-348",
+   "makerNo": "A-1079",
+   "crossRef": null,
+   "applications": "Pajero Mini, HA42, 47",
+   "price": 2110
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-349",
+   "makerNo": "A-1045",
+   "crossRef": null,
+   "applications": "Lancer (4G15) 1500 4G91",
+   "price": 2630
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-350",
+   "makerNo": "A-1009",
+   "crossRef": null,
+   "applications": "Rosa B360 (6DR5), Fuso FK115, (6D14)",
+   "price": 6600
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-352S",
+   "makerNo": "AS-1010",
+   "crossRef": null,
+   "applications": "Fuso MK116 (6D15)",
+   "price": 10185
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-358S",
+   "makerNo": "AS-5707",
+   "crossRef": null,
+   "applications": "Fuso (6D16, 6D22)",
+   "price": 15430
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-361",
+   "makerNo": "A-1013",
+   "crossRef": null,
+   "applications": "Fuso Bus 6D 24",
+   "price": 17160
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-363",
+   "makerNo": "A-5639",
+   "crossRef": null,
+   "applications": "Fuso 6D 14T, FK 515",
+   "price": 15430
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-364",
+   "makerNo": "A-1019",
+   "crossRef": null,
+   "applications": "Rosa (4D34-T)",
+   "price": 10500
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-366",
+   "makerNo": "A-6113",
+   "crossRef": null,
+   "applications": "Fuso Truck / Bus 8DC9, FP",
+   "price": 18280
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-370",
+   "makerNo": "A-5801",
+   "crossRef": "SFA-3821P",
+   "applications": "Fuso FH Series",
+   "price": 14775
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-371",
+   "makerNo": "A-5803M",
+   "crossRef": null,
+   "applications": "Fuso Truck FY Series",
+   "price": 17985
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-3002",
+   "makerNo": "A-1039",
+   "crossRef": null,
+   "applications": "Canter 4D35, 36 (1996) (Metal Cover)",
+   "price": 5690
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-1084",
+   "makerNo": "A-1084",
+   "crossRef": null,
+   "applications": "A-3002 - Canter 4D35, 36 (1996) (Soft PU Cover)",
+   "price": 5015
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-3003",
+   "makerNo": "A-1088",
+   "crossRef": null,
+   "applications": "Canter (4D34T) fe639, 649 (Soft PU End Cap)",
+   "price": 6930
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-3004",
+   "makerNo": "A-38580",
+   "crossRef": null,
+   "applications": "Mits. MiniCar",
+   "price": 2950
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-3006",
+   "makerNo": "A-1061",
+   "crossRef": null,
+   "applications": "Lancer Mirage Diesel HD65, 68",
+   "price": 4265
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-3009",
+   "makerNo": "A-1070",
+   "crossRef": null,
+   "applications": "Delica L400",
+   "price": 11890
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-3011",
+   "makerNo": "A-1092",
+   "crossRef": null,
+   "applications": "Lancer CK1A 2A Pajero",
+   "price": 3315
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-3012",
+   "makerNo": "A-1058",
+   "crossRef": null,
+   "applications": "RVR, Ford Ranger",
+   "price": 3565
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-3015S",
+   "makerNo": "AS-1034",
+   "crossRef": null,
+   "applications": "Pajero (4M40)",
+   "price": 3935
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-3017",
+   "makerNo": "A-1068",
+   "crossRef": null,
+   "applications": "Montero (4M41T)",
+   "price": 4525
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-3026",
+   "makerNo": "A-1517",
+   "crossRef": null,
+   "applications": "Cab (Thai)",
+   "price": 3665
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-427S",
+   "makerNo": "AS-1031",
+   "crossRef": null,
+   "applications": "Canter, Rosa (4D 33, 34, 31T)",
+   "price": 7095
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-58380",
+   "makerNo": "A-58380",
+   "crossRef": "A-3027",
+   "applications": "OutLander PheV 2.0 L - 4B11",
+   "price": 3665
+  },
+  {
+   "kind": "Air",
+   "make": "Mitsubishi",
+   "partNo": "SA-58460",
+   "makerNo": "A-58460",
+   "crossRef": null,
+   "applications": "X-Pander, X-Pander Cross",
+   "price": 2360
+  },
+  {
+   "kind": "Air",
+   "make": "Isuzu",
+   "partNo": "SA-15241",
+   "makerNo": "A-15241",
+   "crossRef": null,
+   "applications": "D-Max 4 CYL. 3.0L 4JJ1 TF DI DOHC 16V",
+   "price": 6060
+  },
+  {
+   "kind": "Air",
+   "make": "Isuzu",
+   "partNo": "SA-413S",
+   "makerNo": "AS-5628",
+   "crossRef": null,
+   "applications": "(With fin) Journey ‘K’ (6BD1)",
+   "price": 6245
+  },
+  {
+   "kind": "Air",
+   "make": "Isuzu",
+   "partNo": "SA-42610",
+   "makerNo": "A-42610",
+   "crossRef": null,
+   "applications": "ELF NMR 71",
+   "price": 11750
+  },
+  {
+   "kind": "Air",
+   "make": "Isuzu",
+   "partNo": "SA-503",
+   "makerNo": "A-1502",
+   "crossRef": null,
+   "applications": "ELF 150, 250 / Caravan",
+   "price": 3720
+  },
+  {
+   "kind": "Air",
+   "make": "Isuzu",
+   "partNo": "SA-504",
+   "makerNo": "A-6013",
+   "crossRef": null,
+   "applications": "ELF 350, 250, KS12/22, 4BD1, Journey",
+   "price": 6210
+  },
+  {
+   "kind": "Air",
+   "make": "Isuzu",
+   "partNo": "SA-509",
+   "makerNo": "A-1505",
+   "crossRef": null,
+   "applications": "ELF 250, TLD 4BC2",
+   "price": 4265
+  },
+  {
+   "kind": "Air",
+   "make": "Isuzu",
+   "partNo": "SA-510",
+   "makerNo": "A-1504",
+   "crossRef": null,
+   "applications": "Fargo WER 51, 62",
+   "price": 4860
+  },
+  {
+   "kind": "Air",
+   "make": "Isuzu",
+   "partNo": "SA-519",
+   "makerNo": "A-1510",
+   "crossRef": null,
+   "applications": "ELF 350, NKR 350, NKR66 (4HF/1)",
+   "price": 5490
+  },
+  {
+   "kind": "Air",
+   "make": "Isuzu",
+   "partNo": "SA-520",
+   "makerNo": "A-1508",
+   "crossRef": null,
+   "applications": "Pickup, (4JB1) UB355, 69 Trooper",
+   "price": 3340
+  },
+  {
+   "kind": "Air",
+   "make": "Isuzu",
+   "partNo": "SA-522",
+   "makerNo": "A-1516",
+   "crossRef": null,
+   "applications": "Truck NHR69 (4JG2)",
+   "price": 6710
+  },
+  {
+   "kind": "Air",
+   "make": "Isuzu",
+   "partNo": "SA-524",
+   "makerNo": "A-6017",
+   "crossRef": null,
+   "applications": "ELF NKR71, NKR69, Nissan Atlas, Condor",
+   "price": 3340
+  },
+  {
+   "kind": "Air",
+   "make": "Isuzu",
+   "partNo": "SA-527",
+   "makerNo": "A-1521",
+   "crossRef": null,
+   "applications": "Atlas Condor, ELF NHR, NJR, NKR, NLR, NMR, NKS, Mazda Titan",
+   "price": 3620
+  },
+  {
+   "kind": "Air",
+   "make": "Isuzu",
+   "partNo": "SA-529",
+   "makerNo": "A-15251",
+   "crossRef": null,
+   "applications": "Isuzu D-Max",
+   "price": 4300
+  },
+  {
+   "kind": "Air",
+   "make": "Isuzu",
+   "partNo": "SA-563",
+   "makerNo": "A-6006",
+   "crossRef": null,
+   "applications": "Truck Forward FTR (6HE1) FRD32, FRR",
+   "price": 12035
+  },
+  {
+   "kind": "Air",
+   "make": "Isuzu",
+   "partNo": "SA-566",
+   "makerNo": "A-1828",
+   "crossRef": null,
+   "applications": "Truck 8PD, 10PD, CX",
+   "price": 20545
+  },
+  {
+   "kind": "Air",
+   "make": "Isuzu",
+   "partNo": "SA-572",
+   "makerNo": "A-6010",
+   "crossRef": null,
+   "applications": "Isuzu CV+CX 12PCI, 12PD, 65D1T",
+   "price": 19555
+  },
+  {
+   "kind": "Air",
+   "make": "Isuzu",
+   "partNo": "SA-576",
+   "makerNo": "A-6012",
+   "crossRef": null,
+   "applications": "ELF 350, NKS 66 (4HF1) NPR 58, NPS 59",
+   "price": 5930
+  },
+  {
+   "kind": "Air",
+   "make": "Isuzu",
+   "partNo": "SA-579",
+   "makerNo": "A-6020M",
+   "crossRef": null,
+   "applications": "ELF NPR 70 93-7 4HE1-T",
+   "price": 13260
+  },
+  {
+   "kind": "Air",
+   "make": "Isuzu",
+   "partNo": "SA-6003",
+   "makerNo": "A-6003",
+   "crossRef": null,
+   "applications": "9-14215026-0/9--14215138-0 , (PAE099, A-204A)",
+   "price": 4625
+  },
+  {
+   "kind": "Air",
+   "make": "Isuzu",
+   "partNo": "SA-6007",
+   "makerNo": "A-6007",
+   "crossRef": null,
+   "applications": "Truck Forward FTR (6HE1) FRD32, FRR (Inner FilterA-563)",
+   "price": 6190
+  },
+  {
+   "kind": "Air",
+   "make": "Isuzu",
+   "partNo": "SA-6202",
+   "makerNo": "A-6202",
+   "crossRef": null,
+   "applications": "DEUTZ C17134 AF4137",
+   "price": 4525
+  },
+  {
+   "kind": "Air",
+   "make": "Mazda / Ford",
+   "partNo": "SA-1742",
+   "makerNo": "A-1742",
+   "crossRef": "A-475",
+   "applications": "Familia, BJ 3 P",
+   "price": 2100
+  },
+  {
+   "kind": "Air",
+   "make": "Mazda / Ford",
+   "partNo": "SA-1776",
+   "makerNo": "A-1776",
+   "crossRef": "A-457",
+   "applications": "Mazda Familia (Plastic)",
+   "price": 2280
+  },
+  {
+   "kind": "Air",
+   "make": "Mazda / Ford",
+   "partNo": "SA-1943",
+   "makerNo": "A-1943",
+   "crossRef": null,
+   "applications": "Mazda Tribute",
+   "price": 3435
+  },
+  {
+   "kind": "Air",
+   "make": "Mazda / Ford",
+   "partNo": "SA-404",
+   "makerNo": "A-1702",
+   "crossRef": null,
+   "applications": "Familia FA4 TV 1300",
+   "price": 2630
+  },
+  {
+   "kind": "Air",
+   "make": "Mazda / Ford",
+   "partNo": "SA-422",
+   "makerNo": "A-1714",
+   "crossRef": null,
+   "applications": "Bongo, Brawny (RF, R2)",
+   "price": 2835
+  },
+  {
+   "kind": "Air",
+   "make": "Mazda / Ford",
+   "partNo": "SA-423V",
+   "makerNo": "A-1703",
+   "crossRef": null,
+   "applications": "Familia BF 3P 5P",
+   "price": 2630
+  },
+  {
+   "kind": "Air",
+   "make": "Mazda / Ford",
+   "partNo": "SA-428V",
+   "makerNo": "A-1728",
+   "crossRef": null,
+   "applications": "Bongo Petrol",
+   "price": 2270
+  },
+  {
+   "kind": "Air",
+   "make": "Mazda / Ford",
+   "partNo": "SA-435S",
+   "makerNo": "AS-1708",
+   "crossRef": null,
+   "applications": "Bongo (R) RF 83-12 87-9",
+   "price": 3885
+  },
+  {
+   "kind": "Air",
+   "make": "Mazda / Ford",
+   "partNo": "SA-439V",
+   "makerNo": "A-1722",
+   "crossRef": null,
+   "applications": "Familia Diesel (PN)",
+   "price": 3435
+  },
+  {
+   "kind": "Air",
+   "make": "Mazda / Ford",
+   "partNo": "SA-444",
+   "makerNo": "A-1711",
+   "crossRef": null,
+   "applications": "Titan (4HF1) 4300",
+   "price": 8245
+  },
+  {
+   "kind": "Air",
+   "make": "Mazda / Ford",
+   "partNo": "SA-451",
+   "makerNo": "A-1709",
+   "crossRef": null,
+   "applications": "Familia BG 3P",
+   "price": 2630
+  },
+  {
+   "kind": "Air",
+   "make": "Mazda / Ford",
+   "partNo": "SA-453S",
+   "makerNo": "AS-1712",
+   "crossRef": null,
+   "applications": "Bongo SE28M SD29M R2",
+   "price": 4265
+  },
+  {
+   "kind": "Air",
+   "make": "Mazda / Ford",
+   "partNo": "SA-457",
+   "makerNo": "A-1734",
+   "crossRef": null,
+   "applications": "Mazda 323 DHALP, 94-3",
+   "price": 2905
+  },
+  {
+   "kind": "Air",
+   "make": "Mazda / Ford",
+   "partNo": "SA-464",
+   "makerNo": "A-1875",
+   "crossRef": null,
+   "applications": "Bongo R2 SK series RFT",
+   "price": 4315
+  },
+  {
+   "kind": "Air",
+   "make": "Mazda / Ford",
+   "partNo": "SA-471",
+   "makerNo": "A-1724",
+   "crossRef": null,
+   "applications": "Titan SY series",
+   "price": 3435
+  },
+  {
+   "kind": "Air",
+   "make": "Mazda / Ford",
+   "partNo": "SA-472",
+   "makerNo": "A-1762",
+   "crossRef": null,
+   "applications": "Mazda 3 / Axcela",
+   "price": 2185
+  },
+  {
+   "kind": "Air",
+   "make": "Mazda / Ford",
+   "partNo": "SA-482",
+   "makerNo": "A-17860",
+   "crossRef": null,
+   "applications": "Mazda BT-50, Ford Ranger",
+   "price": 6245
+  },
+  {
+   "kind": "Air",
+   "make": "Mazda / Ford",
+   "partNo": "SA-744",
+   "makerNo": "A-1225",
+   "crossRef": null,
+   "applications": "Daihatsu Tanto EF-VE / Mira / Gino",
+   "price": 2315
+  },
+  {
+   "kind": "Air",
+   "make": "Honda",
+   "partNo": "SA-852",
+   "makerNo": "A-1621",
+   "crossRef": null,
+   "applications": "Ferio EK3 (D15B) 1500 cc Vi",
+   "price": 2600
+  },
+  {
+   "kind": "Air",
+   "make": "Honda",
+   "partNo": "SA-870V",
+   "makerNo": "A-1641",
+   "crossRef": null,
+   "applications": "Civic ES1, ES2, D15B",
+   "price": 2815
+  },
+  {
+   "kind": "Air",
+   "make": "Honda",
+   "partNo": "SA-880V",
+   "makerNo": "A-1651",
+   "crossRef": null,
+   "applications": "Honda FIT Aria",
+   "price": 2085
+  },
+  {
+   "kind": "Air",
+   "make": "Honda",
+   "partNo": "SA-886V",
+   "makerNo": "A-1665",
+   "crossRef": null,
+   "applications": "Civic FD1 New Civic-FDI Sener 1800,1800",
+   "price": 3150
+  },
+  {
+   "kind": "Air",
+   "make": "Honda",
+   "partNo": "SA-889",
+   "makerNo": "A-16800",
+   "crossRef": null,
+   "applications": "Civic-Hybrid 4 Cyl 1.3L",
+   "price": 4750
+  },
+  {
+   "kind": "Air",
+   "make": "Honda",
+   "partNo": "SA-892V",
+   "makerNo": "A-16930",
+   "crossRef": null,
+   "applications": "Honda Insight",
+   "price": 2520
+  },
+  {
+   "kind": "Air",
+   "make": "Honda",
+   "partNo": "SA-898V",
+   "makerNo": "A-90170",
+   "crossRef": null,
+   "applications": "FIT GK3, 4, 1500 GK 5, 6, GP-5, 1500cc, Vezel RU 1, 2, Vezel Hybrid RU 3, 4",
+   "price": 3435
+  },
+  {
+   "kind": "Air",
+   "make": "Honda",
+   "partNo": "SA-8013",
+   "makerNo": "A-90210",
+   "crossRef": null,
+   "applications": "Honda CIVIC DBA-FC, CR-V (L15B)",
+   "price": 2960
+  },
+  {
+   "kind": "Air",
+   "make": "Suzuki",
+   "partNo": "SA-1428",
+   "makerNo": "A-1428",
+   "crossRef": null,
+   "applications": "Swift New",
+   "price": 2650
+  },
+  {
+   "kind": "Air",
+   "make": "Suzuki",
+   "partNo": "SA-1432",
+   "makerNo": "A-1432",
+   "crossRef": null,
+   "applications": "(13780-52D10) Vitara",
+   "price": 3340
+  },
+  {
+   "kind": "Air",
+   "make": "Suzuki",
+   "partNo": "SA-1437",
+   "makerNo": "A-1437",
+   "crossRef": "A-980",
+   "applications": "Suzuki SX-4 / New Swift",
+   "price": 2650
+  },
+  {
+   "kind": "Air",
+   "make": "Suzuki",
+   "partNo": "SA-14400",
+   "makerNo": "A-14400",
+   "crossRef": null,
+   "applications": "Suzuki Alto 1-0 2009 (13780-M68K00- 3780-83K00)",
+   "price": 2640
+  },
+  {
+   "kind": "Air",
+   "make": "Suzuki",
+   "partNo": "SA-14460",
+   "makerNo": "A-14460",
+   "crossRef": "A-978",
+   "applications": "Suzuki Swift K12B, Splash, Solio",
+   "price": 2380
+  },
+  {
+   "kind": "Air",
+   "make": "Suzuki",
+   "partNo": "SA-14470",
+   "makerNo": "A-14470",
+   "crossRef": null,
+   "applications": "A star",
+   "price": 1845
+  },
+  {
+   "kind": "Air",
+   "make": "Suzuki",
+   "partNo": "SA-14480",
+   "makerNo": "A-14480",
+   "crossRef": null,
+   "applications": "Karimun Estilo",
+   "price": 1845
+  },
+  {
+   "kind": "Air",
+   "make": "Suzuki",
+   "partNo": "SA-14490",
+   "makerNo": "A-14490",
+   "crossRef": null,
+   "applications": "Maruti",
+   "price": 1715
+  },
+  {
+   "kind": "Air",
+   "make": "Suzuki",
+   "partNo": "SA-14540",
+   "makerNo": "A-14540",
+   "crossRef": null,
+   "applications": "Alto (53M00)",
+   "price": 2270
+  },
+  {
+   "kind": "Air",
+   "make": "Suzuki",
+   "partNo": "SA-14560",
+   "makerNo": "A-14560",
+   "crossRef": null,
+   "applications": "Swift IV, Baleno (68P00)",
+   "price": 2350
+  },
+  {
+   "kind": "Air",
+   "make": "Suzuki",
+   "partNo": "SA-14600",
+   "makerNo": "A-14600",
+   "crossRef": null,
+   "applications": "FroNx, XL7, Ertiga, Baleno (K15B)",
+   "price": 2270
+  },
+  {
+   "kind": "Air",
+   "make": "Suzuki",
+   "partNo": "SA-14660",
+   "makerNo": "A-14660",
+   "crossRef": null,
+   "applications": "Alto 2013 (53M30)",
+   "price": 3330
+  },
+  {
+   "kind": "Air",
+   "make": "Suzuki",
+   "partNo": "SA-959",
+   "makerNo": "A-1419",
+   "crossRef": null,
+   "applications": "Marutihi Zen (new Model)",
+   "price": 2730
+  },
+  {
+   "kind": "Air",
+   "make": "Suzuki",
+   "partNo": "SA-961",
+   "makerNo": "A-1422",
+   "crossRef": null,
+   "applications": "Suzuki Alto KE1 98-1",
+   "price": 2415
+  },
+  {
+   "kind": "Air",
+   "make": "Suzuki",
+   "partNo": "SA-963",
+   "makerNo": "A-1426",
+   "crossRef": null,
+   "applications": "Every DA52V",
+   "price": 2490
+  },
+  {
+   "kind": "Air",
+   "make": "Suzuki",
+   "partNo": "SA-964",
+   "makerNo": "A-14440",
+   "crossRef": null,
+   "applications": "Suzuki Alto HA235 Wagon",
+   "price": 2195
+  },
+  {
+   "kind": "Air",
+   "make": "Suzuki",
+   "partNo": "SA-967",
+   "makerNo": "A-1425",
+   "crossRef": null,
+   "applications": "Swift, Chevrolet Cruze",
+   "price": 2270
+  },
+  {
+   "kind": "Air",
+   "make": "Suzuki",
+   "partNo": "SA-969",
+   "makerNo": "A-1421",
+   "crossRef": null,
+   "applications": "Suzuki Aerio RA21S",
+   "price": 2630
+  },
+  {
+   "kind": "Air",
+   "make": "Suzuki",
+   "partNo": "SA-971",
+   "makerNo": "A-1431",
+   "crossRef": null,
+   "applications": "Suzuki Swift ZC, 115",
+   "price": 1975
+  },
+  {
+   "kind": "Air",
+   "make": "Suzuki",
+   "partNo": "SA-976",
+   "makerNo": "A-14550",
+   "crossRef": null,
+   "applications": "MR Wagon 11.1 , Mazda Carol",
+   "price": 2100
+  },
+  {
+   "kind": "Air",
+   "make": "Suzuki",
+   "partNo": "SA-985",
+   "makerNo": "A-14620",
+   "crossRef": null,
+   "applications": "Suzuki Alto,Hustler, Lapin,New Wagon-R,Spacia Mazda CARO",
+   "price": 2110
+  },
+  {
+   "kind": "Air",
+   "make": "Hyundai / Daihatsu / Kia / SsangYong",
+   "partNo": "SA-718",
+   "makerNo": "A-1222",
+   "crossRef": null,
+   "applications": "Charade G101S, G101",
+   "price": 3025
+  },
+  {
+   "kind": "Air",
+   "make": "Hyundai / Daihatsu / Kia / SsangYong",
+   "partNo": "SA-24220",
+   "makerNo": "A-24220",
+   "crossRef": null,
+   "applications": "Micro Panda, Geely",
+   "price": 2900
+  },
+  {
+   "kind": "Air",
+   "make": "Hyundai / Daihatsu / Kia / SsangYong",
+   "partNo": "SA-2816",
+   "makerNo": "A-2816",
+   "crossRef": null,
+   "applications": "Verna, Accent (new)",
+   "price": 2470
+  },
+  {
+   "kind": "Air",
+   "make": "Hyundai / Daihatsu / Kia / SsangYong",
+   "partNo": "SA-2817",
+   "makerNo": "A-2817",
+   "crossRef": null,
+   "applications": "Santa FE, Matrix",
+   "price": 2520
+  },
+  {
+   "kind": "Air",
+   "make": "Hyundai / Daihatsu / Kia / SsangYong",
+   "partNo": "SA-2818",
+   "makerNo": "A-2818",
+   "crossRef": null,
+   "applications": "Hundai Elantra (28113-37101)",
+   "price": 2630
+  },
+  {
+   "kind": "Air",
+   "make": "Hyundai / Daihatsu / Kia / SsangYong",
+   "partNo": "SA-2820",
+   "makerNo": "A-2820",
+   "crossRef": null,
+   "applications": "28113-26000 Accent / SantaFe",
+   "price": 3025
+  },
+  {
+   "kind": "Air",
+   "make": "Hyundai / Daihatsu / Kia / SsangYong",
+   "partNo": "SA-2839",
+   "makerNo": "A-2839",
+   "crossRef": null,
+   "applications": "Tucson 2.0 2.7, Kia Sportage 2.0 2.7",
+   "price": 2835
+  },
+  {
+   "kind": "Air",
+   "make": "Hyundai / Daihatsu / Kia / SsangYong",
+   "partNo": "SA-28510",
+   "makerNo": "A-28510",
+   "crossRef": null,
+   "applications": "Hyundai i-10",
+   "price": 2650
+  },
+  {
+   "kind": "Air",
+   "make": "Hyundai / Daihatsu / Kia / SsangYong",
+   "partNo": "SA-28570",
+   "makerNo": "A-28570",
+   "crossRef": null,
+   "applications": "Hyundai Santa Fe 2.2L D4EB, 2.7L G6EA5",
+   "price": 3025
+  },
+  {
+   "kind": "Air",
+   "make": "Hyundai / Daihatsu / Kia / SsangYong",
+   "partNo": "SA-28590",
+   "makerNo": "A-28590",
+   "crossRef": null,
+   "applications": "Hyundai IX35 2-0 CRDI 4WD,All Wheel Drive",
+   "price": 3655
+  },
+  {
+   "kind": "Air",
+   "make": "Hyundai / Daihatsu / Kia / SsangYong",
+   "partNo": "SA-28600",
+   "makerNo": "A-28600",
+   "crossRef": null,
+   "applications": "Hyundai Sonata 2.4L, Santa Fe 2.4L / 3.5L",
+   "price": 4100
+  },
+  {
+   "kind": "Air",
+   "make": "Hyundai / Daihatsu / Kia / SsangYong",
+   "partNo": "SA-28610",
+   "makerNo": "A-28610",
+   "crossRef": null,
+   "applications": "Santa FE, Sorento",
+   "price": 3340
+  },
+  {
+   "kind": "Air",
+   "make": "Hyundai / Daihatsu / Kia / SsangYong",
+   "partNo": "SA-28640",
+   "makerNo": "A-28640",
+   "crossRef": null,
+   "applications": "Accent, Solaris",
+   "price": 2055
+  },
+  {
+   "kind": "Air",
+   "make": "Hyundai / Daihatsu / Kia / SsangYong",
+   "partNo": "SA-28760",
+   "makerNo": "A-28760",
+   "crossRef": null,
+   "applications": "Santa Fe 4 CYL. 2.2L 2012-09 /Sorento 4 CYL. 2.2L 16V 2009-10",
+   "price": 3500
+  },
+  {
+   "kind": "Air",
+   "make": "Hyundai / Daihatsu / Kia / SsangYong",
+   "partNo": "SA-28690",
+   "makerNo": "A-28690",
+   "crossRef": null,
+   "applications": "KIA Picanto / Renault Latitude",
+   "price": 1845
+  },
+  {
+   "kind": "Air",
+   "make": "Hyundai / Daihatsu / Kia / SsangYong",
+   "partNo": "SA-28790",
+   "makerNo": "A-28790",
+   "crossRef": null,
+   "applications": "Hyundai i-10 (II)",
+   "price": 1990
+  },
+  {
+   "kind": "Air",
+   "make": "Hyundai / Daihatsu / Kia / SsangYong",
+   "partNo": "SA-2924",
+   "makerNo": "A-2924",
+   "crossRef": null,
+   "applications": "OK30C-13-Z40A Rio",
+   "price": 2630
+  },
+  {
+   "kind": "Air",
+   "make": "Hyundai / Daihatsu / Kia / SsangYong",
+   "partNo": "SA-2930",
+   "makerNo": "A-2930",
+   "crossRef": null,
+   "applications": "OK60A-38-603A Kia Bongo Lorry",
+   "price": 5600
+  },
+  {
+   "kind": "Air",
+   "make": "Hyundai / Daihatsu / Kia / SsangYong",
+   "partNo": "SA-2932",
+   "makerNo": "A-2932",
+   "crossRef": null,
+   "applications": "SSANGYONG Kyron 4wD",
+   "price": 5795
+  },
+  {
+   "kind": "Air",
+   "make": "Hyundai / Daihatsu / Kia / SsangYong",
+   "partNo": "SA-2936",
+   "makerNo": "A-2936",
+   "crossRef": null,
+   "applications": "Kyron - Turbo Diesel",
+   "price": 5795
+  },
+  {
+   "kind": "Air",
+   "make": "Hyundai / Daihatsu / Kia / SsangYong",
+   "partNo": "SA-29420",
+   "makerNo": "A-29420",
+   "crossRef": null,
+   "applications": "Ssangyong Korando",
+   "price": 3085
+  },
+  {
+   "kind": "Air",
+   "make": "Renault / Cherry QQ / Tata / Mahendra / Dongfeng / Ford",
+   "partNo": "SA-1948",
+   "makerNo": "A-1948",
+   "crossRef": null,
+   "applications": "TATA Mini Cab (Batta)",
+   "price": 2270
+  },
+  {
+   "kind": "Air",
+   "make": "Renault / Cherry QQ / Tata / Mahendra / Dongfeng / Ford",
+   "partNo": "SA-25480",
+   "makerNo": "A-25480",
+   "crossRef": null,
+   "applications": "Renault Kwid 1.0L",
+   "price": 2630
+  },
+  {
+   "kind": "Air",
+   "make": "Renault / Cherry QQ / Tata / Mahendra / Dongfeng / Ford",
+   "partNo": "SA-4903",
+   "makerNo": "A-4903",
+   "crossRef": null,
+   "applications": "Bolero 4WD",
+   "price": 3620
+  },
+  {
+   "kind": "Air",
+   "make": "Renault / Cherry QQ / Tata / Mahendra / Dongfeng / Ford",
+   "partNo": "SA-4923",
+   "makerNo": "A-4923",
+   "crossRef": null,
+   "applications": "Cherry QQ",
+   "price": 2510
+  },
+  {
+   "kind": "Air",
+   "make": "Renault / Cherry QQ / Tata / Mahendra / Dongfeng / Ford",
+   "partNo": "SA-50320",
+   "makerNo": "A-50320",
+   "crossRef": null,
+   "applications": "Ford Ranger, Everest",
+   "price": 3840
+  },
+  {
+   "kind": "Air",
+   "make": "Renault / Cherry QQ / Tata / Mahendra / Dongfeng / Ford",
+   "partNo": "SA-78150",
+   "makerNo": "A-78150",
+   "crossRef": null,
+   "applications": "TATA 2516, Leyland",
+   "price": 13240
+  },
+  {
+   "kind": "Air",
+   "make": "Renault / Cherry QQ / Tata / Mahendra / Dongfeng / Ford",
+   "partNo": "SA-7978",
+   "makerNo": "A-7978",
+   "crossRef": null,
+   "applications": "TATA PickUp",
+   "price": 4665
+  },
+  {
+   "kind": "Air",
+   "make": "Renault / Cherry QQ / Tata / Mahendra / Dongfeng / Ford",
+   "partNo": "SA-8553",
+   "makerNo": "A-8553",
+   "crossRef": null,
+   "applications": "Kubota, Massey-Ferguson, Yanmar (Outer)",
+   "price": 6245
+  },
+  {
+   "kind": "Air",
+   "make": "Renault / Cherry QQ / Tata / Mahendra / Dongfeng / Ford",
+   "partNo": "SA-8554",
+   "makerNo": "A-8554",
+   "crossRef": null,
+   "applications": "Kubota, Massey-Ferguson, Yanmar (Inner)",
+   "price": 3275
+  },
+  {
+   "kind": "Air",
+   "make": "Renault / Cherry QQ / Tata / Mahendra / Dongfeng / Ford",
+   "partNo": "SA-8688",
+   "makerNo": "A-8688",
+   "crossRef": null,
+   "applications": "Land Rover Discovery",
+   "price": 3480
+  },
+  {
+   "kind": "Air",
+   "make": "Renault / Cherry QQ / Tata / Mahendra / Dongfeng / Ford",
+   "partNo": "SAS-88240",
+   "makerNo": "AS-88240",
+   "crossRef": null,
+   "applications": "KUBOTA 14971-11180",
+   "price": 2350
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCA-10130",
+   "makerNo": "CA-10130",
+   "crossRef": "AC-304E",
+   "applications": "Mitsubishi EK Wagon, Xpander Cross",
+   "price": 1630
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCA-1106",
+   "makerNo": "CA-1106",
+   "crossRef": null,
+   "applications": "Corolla NZE 121, 122, Vitz, Ist, Allion",
+   "price": 2900
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCA-1112",
+   "makerNo": "CA-1112",
+   "crossRef": null,
+   "applications": "Toyota Vitz KSP 90, Corolla A410, Camry",
+   "price": 2100
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCA-1114",
+   "makerNo": "CA-1114",
+   "crossRef": "AC-108E",
+   "applications": "Crown GRS 180-182, New RAV4,Prius 1-8",
+   "price": 2100
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCAV-1114",
+   "makerNo": "CAV-1114",
+   "crossRef": "AC-108EX",
+   "applications": "Hilux Vigo, New RAV4,Prius 1-8, 141",
+   "price": 3435
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCA-11300",
+   "makerNo": "CA-11300",
+   "crossRef": null,
+   "applications": "Toyota Fortuna, Innova, KDH",
+   "price": 2195
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCA-11330",
+   "makerNo": "CA-11330",
+   "crossRef": "AC-938E",
+   "applications": "Suzuki WagoR,Spacia,Alto Eco 0.66L R06A",
+   "price": 1295
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCA-11380",
+   "makerNo": "CA-11380",
+   "crossRef": "AC-111E",
+   "applications": "Toyota Voxy, Noah, DBA,W, DBA-ZRR85G,W,DAA",
+   "price": 2055
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCA-1402",
+   "makerNo": "CA-1402",
+   "crossRef": "AC-933E",
+   "applications": "Alto H24V, Wagon R MH21S, MJ21S, Daihatsu",
+   "price": 2270
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCA-14120",
+   "makerNo": "CA-14120",
+   "crossRef": "AC-939E",
+   "applications": "Suzuki ALTO, Mazdo Carol",
+   "price": 1050
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCA-16130",
+   "makerNo": "CA-16130",
+   "crossRef": "AC-808E",
+   "applications": "Honda Fit 1300,1500,>95 GE5, 6",
+   "price": 2195
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCAV-16130",
+   "makerNo": "CAV-16130",
+   "crossRef": "AC-808EX",
+   "applications": "Honda Fit 1300,1500,>95 GE5, 6",
+   "price": 4665
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCA-1801",
+   "makerNo": "CA-1801",
+   "crossRef": "AC-201E",
+   "applications": "Nis. Sylphy, Sunny AD Van, X Trail",
+   "price": 3435
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCA-1809-S",
+   "makerNo": "CA-1809-S",
+   "crossRef": null,
+   "applications": "Nissan Navara",
+   "price": 2585
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCA-18170",
+   "makerNo": "CA-18170",
+   "crossRef": null,
+   "applications": "Nissan Pixo, Suzuki Alto, Baleno, Swift iv , v",
+   "price": 975
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCA-18270",
+   "makerNo": "CA-18270",
+   "crossRef": "AC-210E",
+   "applications": "Nissan Cube, Juke NOV,2008- HR15DE",
+   "price": 1860
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCA-18320",
+   "makerNo": "CA-18320",
+   "crossRef": null,
+   "applications": "HyUndai Tucson CRDi",
+   "price": null
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCA-18321-S",
+   "makerNo": "CA-18321-S",
+   "crossRef": null,
+   "applications": "Nissan NAVARA 2.5 D40 YD25DDT / QR25DE (SET)",
+   "price": 2250
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCA-18400",
+   "makerNo": "CA-18400",
+   "crossRef": "AC-934E",
+   "applications": "Suzuki Every Wagon",
+   "price": 1215
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCA-2807",
+   "makerNo": "CA-2807",
+   "crossRef": "AC-003",
+   "applications": "HyUndai Tucson, Kia",
+   "price": 1860
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCA-2808",
+   "makerNo": "CA-2808",
+   "crossRef": null,
+   "applications": "Hyundai i10, Picanto",
+   "price": 1950
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCA-28380",
+   "makerNo": "CA-28380",
+   "crossRef": null,
+   "applications": "Hyundai Tucson, Kona (Electric )",
+   "price": 1750
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCA-29040",
+   "makerNo": "CA-29040",
+   "crossRef": null,
+   "applications": "KIA Sorento, Carnival 111 (IPCA-K008)",
+   "price": 2630
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCA-3300",
+   "makerNo": "CA-3300",
+   "crossRef": null,
+   "applications": "Toyota RAV 4, Yaris, Corolla NZE 121, Vitz90",
+   "price": 2970
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCA-3301",
+   "makerNo": "CA-3301",
+   "crossRef": "AC-101E",
+   "applications": "NZE 121, 122, Vitz, Ist, Allion",
+   "price": 2500
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCAV-3301",
+   "makerNo": "CAV-3301",
+   "crossRef": "AC-101EX",
+   "applications": "NZE 121, 122, Vitz, Ist, Allion",
+   "price": 3435
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCAC-10100",
+   "makerNo": "CAC-10100",
+   "crossRef": null,
+   "applications": "Mitsubishi Pajero III , Montero",
+   "price": 3665
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCAC-1006",
+   "makerNo": "CAC-1006",
+   "crossRef": "AC-305",
+   "applications": "Mitsubishi L200 , Montero Sport",
+   "price": 2900
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCAC-11180",
+   "makerNo": "CAC-11180",
+   "crossRef": null,
+   "applications": "Toyota HiAce (New) Carbon Active Filter)",
+   "price": 2970
+  },
+  {
+   "kind": "Cabin",
+   "make": "Various Makes",
+   "partNo": "SCA-89060",
+   "makerNo": "CA-89060",
+   "crossRef": null,
+   "applications": "SsangYong - Rexton (Set)",
+   "price": 2650
+  },
+  {
+   "kind": "Other",
+   "make": "Machinery / Industrial",
+   "partNo": "PO-1801",
+   "makerNo": "SFO-9903PS",
+   "crossRef": null,
+   "applications": "Nissan 48717-99003",
+   "price": 4080
+  },
+  {
+   "kind": "Other",
+   "make": "Machinery / Industrial",
+   "partNo": "PO-1802",
+   "makerNo": "SFO-4808PS",
+   "crossRef": null,
+   "applications": "Nissan 48717-NY00B",
+   "price": 4080
+  },
+  {
+   "kind": "Other",
+   "make": "Machinery / Industrial",
+   "partNo": "EFG-1001",
+   "makerNo": "EFG-1001",
+   "crossRef": null,
+   "applications": "Isuzu / Hino / Mitsubishi",
+   "price": 2500
+  },
+  {
+   "kind": "Other",
+   "make": "Machinery / Industrial",
+   "partNo": "EFG-1002",
+   "makerNo": "EFG-1002",
+   "crossRef": null,
+   "applications": "Isuzu / Hino / Mitsubishi",
+   "price": 3445
+  },
+  {
+   "kind": "Other",
+   "make": "Machinery / Industrial",
+   "partNo": "SA-8630",
+   "makerNo": "SFR-4122AO",
+   "crossRef": null,
+   "applications": "OIL AIR Separator",
+   "price": 28530
+  },
+  {
+   "kind": "Other",
+   "make": "Machinery / Industrial",
+   "partNo": "SA-8631",
+   "makerNo": "SFR-8427AO",
+   "crossRef": null,
+   "applications": "OIL AIR Separator",
+   "price": 33395
+  },
+  {
+   "kind": "Other",
+   "make": "Machinery / Industrial",
+   "partNo": "SA-8632",
+   "makerNo": "SFR-0423AO",
+   "crossRef": null,
+   "applications": "OIL AIR Separator",
+   "price": 25395
+  },
+  {
+   "kind": "Other",
+   "make": "Machinery / Industrial",
+   "partNo": "SA-8654",
+   "makerNo": "SFR-0425AO",
+   "crossRef": null,
+   "applications": "OIL AIR Separator",
+   "price": 30910
+  },
+  {
+   "kind": "Oil",
+   "make": "Machinery / Industrial",
+   "partNo": "SC-1305",
+   "makerNo": "SFO-1431",
+   "crossRef": null,
+   "applications": "Komatsu D505T / Hino W016-E",
+   "price": 6115
+  },
+  {
+   "kind": "Oil",
+   "make": "Machinery / Industrial",
+   "partNo": "SC-1310",
+   "makerNo": "SC-1310",
+   "crossRef": null,
+   "applications": "",
+   "price": 5690
+  },
+  {
+   "kind": "Oil",
+   "make": "Machinery / Industrial",
+   "partNo": "SO-13280",
+   "makerNo": "SFO-4010",
+   "crossRef": null,
+   "applications": "ASHOK LEYLAND (X4001000)",
+   "price": 2150
+  },
+  {
+   "kind": "Oil",
+   "make": "Machinery / Industrial",
+   "partNo": "SC-5701",
+   "makerNo": "SFO-1670",
+   "crossRef": null,
+   "applications": "Cummins / Komatsu 600-211-1230",
+   "price": 8975
+  },
+  {
+   "kind": "Oil",
+   "make": "Machinery / Industrial",
+   "partNo": "SC-5715",
+   "makerNo": "SFO-2670",
+   "crossRef": null,
+   "applications": "Cummins / Komatsu / Jhon Deere LF670",
+   "price": 8575
+  },
+  {
+   "kind": "Oil",
+   "make": "Machinery / Industrial",
+   "partNo": "SC-5718",
+   "makerNo": "SFO-2777",
+   "crossRef": null,
+   "applications": "Isuzu / Hino (By Pass) LF777",
+   "price": 7530
+  },
+  {
+   "kind": "Oil",
+   "make": "Machinery / Industrial",
+   "partNo": "SC-7603",
+   "makerNo": null,
+   "crossRef": null,
+   "applications": "INGERSOLL RAND /JDEERE 4045",
+   "price": 4885
+  },
+  {
+   "kind": "Hydraulic",
+   "make": "Machinery / Industrial",
+   "partNo": "SH-5625",
+   "makerNo": "SFH-3114",
+   "crossRef": null,
+   "applications": "Komatsu 07063-01035",
+   "price": 4055
+  },
+  {
+   "kind": "Hydraulic",
+   "make": "Machinery / Industrial",
+   "partNo": "SHC-5101",
+   "makerNo": null,
+   "crossRef": null,
+   "applications": "Massey Ferguson 3595175M1",
+   "price": 3630
+  },
+  {
+   "kind": "Hydraulic",
+   "make": "Machinery / Industrial",
+   "partNo": "SHC-5803",
+   "makerNo": "SFH-4020",
+   "crossRef": null,
+   "applications": "375402-0000 MITSUBISHI",
+   "price": 5490
+  },
+  {
+   "kind": "Hydraulic",
+   "make": "Machinery / Industrial",
+   "partNo": "SHC-5815",
+   "makerNo": "SFH-3102",
+   "crossRef": null,
+   "applications": "34550-33102 MITSUBISHI",
+   "price": 8125
+  },
+  {
+   "kind": "Hydraulic",
+   "make": "Machinery / Industrial",
+   "partNo": "SHC-5816",
+   "makerNo": "SFH-2631",
+   "crossRef": null,
+   "applications": "KUBOTA",
+   "price": 6950
+  },
+  {
+   "kind": "Fuel",
+   "make": "Machinery / Industrial",
+   "partNo": "SF-5207",
+   "makerNo": "SFF-3560",
+   "crossRef": null,
+   "applications": "YanMar, Kubota",
+   "price": 715
+  },
+  {
+   "kind": "Fuel",
+   "make": "Machinery / Industrial",
+   "partNo": "SF-1805",
+   "makerNo": "SFF-7001",
+   "crossRef": null,
+   "applications": "16444-97001 Nissan / Isuzu",
+   "price": 3025
+  },
+  {
+   "kind": "Fuel",
+   "make": "Machinery / Industrial",
+   "partNo": "SFC-1702",
+   "makerNo": "SFF-0167",
+   "crossRef": null,
+   "applications": "CAV 711/296 MassyF Tractor, TATA Cab, Perkins",
+   "price": 1620
+  },
+  {
+   "kind": "Fuel",
+   "make": "Machinery / Industrial",
+   "partNo": "SFC-5101",
+   "makerNo": "SFF-0796",
+   "crossRef": null,
+   "applications": "CAV 796 MassyF Tractor, Perkins, 26560602",
+   "price": 2215
+  },
+  {
+   "kind": "Fuel",
+   "make": "Machinery / Industrial",
+   "partNo": "SFC-7939-30",
+   "makerNo": "SFC-7939-30",
+   "crossRef": null,
+   "applications": "WeiChai, DAF, MAN, Doosan",
+   "price": 8975
+  },
+  {
+   "kind": "Fuel",
+   "make": "Machinery / Industrial",
+   "partNo": "SFS-1901",
+   "makerNo": "SFS-0118",
+   "crossRef": null,
+   "applications": "C7TZ-9155-A FORD",
+   "price": 1295
+  },
+  {
+   "kind": "FuelWater",
+   "make": "Machinery / Industrial",
+   "partNo": "SF-1911-2",
+   "makerNo": "SF-1911-2",
+   "crossRef": null,
+   "applications": "3917924 VOLVO Boat Eng",
+   "price": 1545
+  },
+  {
+   "kind": "FuelWater",
+   "make": "Machinery / Industrial",
+   "partNo": "SF-1911-30",
+   "makerNo": "SF-1911-30",
+   "crossRef": null,
+   "applications": "3917924 VOLVO Boat Eng",
+   "price": 2100
+  },
+  {
+   "kind": "FuelWater",
+   "make": "Machinery / Industrial",
+   "partNo": "SF-1912-30",
+   "makerNo": "SF-1912-30",
+   "crossRef": null,
+   "applications": "RACOR/PARKER 1000 Series, Hitachi 4448737",
+   "price": 5895
+  },
+  {
+   "kind": "FuelWater",
+   "make": "Machinery / Industrial",
+   "partNo": "SF-1913-30",
+   "makerNo": "SFR-4130FW",
+   "crossRef": null,
+   "applications": "3827507 VOLVO Boat Eng",
+   "price": 4055
+  },
+  {
+   "kind": "FuelWater",
+   "make": "Machinery / Industrial",
+   "partNo": "SFC-5705",
+   "makerNo": "SFR-1212FW",
+   "crossRef": null,
+   "applications": "FS-1212, 3308638 , Boat Eng",
+   "price": 5690
+  },
+  {
+   "kind": "FuelWater",
+   "make": "Machinery / Industrial",
+   "partNo": "SFC-78010",
+   "makerNo": "SFR-9636FW",
+   "crossRef": null,
+   "applications": "TATA 1615, Cummings Eng",
+   "price": 4525
+  },
+  {
+   "kind": "Air",
+   "make": "Machinery / Industrial",
+   "partNo": "SA-1024",
+   "makerNo": "SFA-0434P",
+   "crossRef": null,
+   "applications": "Nissan 16546-96015 Isuzu1-87810067-0 (A-353S)",
+   "price": 13260
+  },
+  {
+   "kind": "Air",
+   "make": "Machinery / Industrial",
+   "partNo": "SA-2707-S",
+   "makerNo": "SFA-6158SET",
+   "crossRef": null,
+   "applications": "HITACHI",
+   "price": 13385
+  },
+  {
+   "kind": "Air",
+   "make": "Machinery / Industrial",
+   "partNo": "SA-52180",
+   "makerNo": "SFA-1259",
+   "crossRef": null,
+   "applications": "YANMAR / KOMATSU",
+   "price": 2085
+  },
+  {
+   "kind": "Air",
+   "make": "Machinery / Industrial",
+   "partNo": "SA-5627",
+   "makerNo": "SFA-3113P",
+   "crossRef": null,
+   "applications": "KOMATSU (SFA-6050SET=A-5663 S)",
+   "price": 13525
+  },
+  {
+   "kind": "Air",
+   "make": "Machinery / Industrial",
+   "partNo": "SA-5662-S",
+   "makerNo": "SFA-8600SET",
+   "crossRef": "A-570",
+   "applications": "KOMATSU",
+   "price": 19105
+  },
+  {
+   "kind": "Air",
+   "make": "Machinery / Industrial",
+   "partNo": "SA-5663-S",
+   "makerNo": "SFA-6050SET",
+   "crossRef": null,
+   "applications": "KOMATSU 600-181-6050",
+   "price": 18205
+  },
+  {
+   "kind": "Air",
+   "make": "Machinery / Industrial",
+   "partNo": "SA-5655-S",
+   "makerNo": "SFA-9300SET",
+   "crossRef": null,
+   "applications": "KOMATSU 600-181-9300/ 1",
+   "price": 14385
+  },
+  {
+   "kind": "Air",
+   "make": "Machinery / Industrial",
+   "partNo": "SA-5667",
+   "makerNo": "SFA-0120S",
+   "crossRef": null,
+   "applications": "KOMATSU Inner of SFA-4110 P",
+   "price": 5255
+  },
+  {
+   "kind": "Air",
+   "make": "Machinery / Industrial",
+   "partNo": "SA-8670",
+   "makerNo": "SFA-0523-S",
+   "crossRef": null,
+   "applications": "187472A1 CASE",
+   "price": 3435
+  }
+ ]
+}

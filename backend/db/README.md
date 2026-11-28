@@ -17,4 +17,4 @@ dotnet ef migrations script <previous-migration> <Name> --idempotent -o db/migra
 dotnet ef migrations script -o db/schema.sql
 ```
 
-Current tables: `Roles`, `Users` (login), `Categories`, `Products`, `Customers`, `Sales`, `SaleItems`.
+Current tables: see `db/schema.sql` (identity, catalog, products, inventory, purchasing + OCR, customers, sales, receivables, notifications, expenses, settings, audit).

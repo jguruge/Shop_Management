@@ -1,0 +1,423 @@
+{
+ "source": "Brake washer list 2026-11-12 (screenshots)",
+ "brand": "Brake washer",
+ "category": "Vehicle-SpareParts",
+ "types": [
+  {
+   "no": 1,
+   "name": "Brake Washer",
+   "items": [
+    {
+     "code": "SC40453R",
+     "name": "Brake washer SC40453R (5/8\")",
+     "applications": "5/8\": CARINA/LITEACE REAR"
+    },
+    {
+     "code": "SC40423R",
+     "name": "Brake washer SC40423R (11/16\")",
+     "applications": "11/16\": LITEACE CM10/20 REAR"
+    },
+    {
+     "code": "SC40513R",
+     "name": "Brake washer SC40513R (11/16\")",
+     "applications": "11/16\": COROLLA AE82/CARINA REAR"
+    },
+    {
+     "code": "SC41473R",
+     "name": "Brake washer SC41473R (11/16\")",
+     "applications": "11/16\": COROLLA AE80/EE90 REAR"
+    },
+    {
+     "code": "SC41513R",
+     "name": "Brake washer SC41513R (3/4\")",
+     "applications": "3/4\": COROLLA AE80/CARINA REAR"
+    },
+    {
+     "code": "SC41573R",
+     "name": "Brake washer SC41573R (3/4\")",
+     "applications": "3/4\": HIACE/COROLLA/DAIHATSU REAR"
+    },
+    {
+     "code": "SC47624R",
+     "name": "Brake washer SC47624R (3/4\")",
+     "applications": "3/4\": COROLLA KE20/30/50 REAR"
+    },
+    {
+     "code": "SC40533R",
+     "name": "Brake washer SC40533R (13/16\")",
+     "applications": "13/16\": COROLLA KE70/72/73 REAR"
+    },
+    {
+     "code": "SC47622R",
+     "name": "Brake washer SC47622R (13/16\")",
+     "applications": "13/16\": HIACE/LITEACE/COROLLA REAR"
+    },
+    {
+     "code": "SC41543R",
+     "name": "Brake washer SC41543R (7/8\")",
+     "applications": "7/8\": LITEACE/TOWNACE CR41 REAR"
+    },
+    {
+     "code": "SC47546R",
+     "name": "Brake washer SC47546R (7/8\")",
+     "applications": "7/8\": HIACE DIESEL LH30/40 REAR"
+    },
+    {
+     "code": "SC47567R",
+     "name": "Brake washer SC47567R (7/8\")",
+     "applications": "7/8\": HILUX LN106/107 FRONT/REAR"
+    },
+    {
+     "code": "SC3536R",
+     "name": "Brake washer SC3536R (15/16\")",
+     "applications": "15/16\": HIACE DOLPIN LH112/113 REAR"
+    },
+    {
+     "code": "SC40973R",
+     "name": "Brake washer SC40973R (15/16\")",
+     "applications": "15/16\": HIACE LH107/109 HILUX"
+    },
+    {
+     "code": "SC20093",
+     "name": "Brake washer SC20093 (15/16\")",
+     "applications": "15/16\": MAZDA CUP WASHER"
+    },
+    {
+     "code": "SC20103R",
+     "name": "Brake washer SC20103R (1\")",
+     "applications": "1\": TITAN TRUCK REAR"
+    },
+    {
+     "code": "SC20123R",
+     "name": "Brake washer SC20123R (1-1/8\")",
+     "applications": "1-1/8\": BONGO DIESEL FRONT/REAR"
+    },
+    {
+     "code": "SC4516R",
+     "name": "Brake washer SC4516R (3/4\")",
+     "applications": "3/4\": LANCER/DELICA L300 T120 REAR"
+    },
+    {
+     "code": "SC30213R",
+     "name": "Brake washer SC30213R (13/16\")",
+     "applications": "13/16\": LANCER A171/172 PAJERO REAR"
+    },
+    {
+     "code": "SC3535",
+     "name": "Brake washer SC3535 (15/16\")",
+     "applications": "15/16\": MITSUBISHI/323 CAR REAR"
+    },
+    {
+     "code": "SC4522R",
+     "name": "Brake washer SC4522R (15/16\")",
+     "applications": "15/16\": L200 4DR5 JEEP REAR"
+    },
+    {
+     "code": "SC30223R",
+     "name": "Brake washer SC30223R (15/16\")",
+     "applications": "15/16\": LANCER A71/A72 FRONT"
+    },
+    {
+     "code": "SC7049R",
+     "name": "Brake washer SC7049R (1\")",
+     "applications": "1\": RING TAPER FRONT/REAR"
+    },
+    {
+     "code": "SC2936",
+     "name": "Brake washer SC2936 (1-1/8\")",
+     "applications": "1-1/8\": ROSA 6DR5/CANTER REAR"
+    },
+    {
+     "code": "SC7044R",
+     "name": "Brake washer SC7044R (1-1/8\")",
+     "applications": "1-1/8\": DELICA T120 FRONT"
+    },
+    {
+     "code": "SC30023",
+     "name": "Brake washer SC30023 (1-1/8\")",
+     "applications": "1-1/8\": ROSA 4D30/4DR5/CANTER REAR"
+    },
+    {
+     "code": "SC30263R",
+     "name": "Brake washer SC30263R (1-1/8\")",
+     "applications": "1-1/8\": CANTER 4D30/4DR5/ROSA REAR"
+    },
+    {
+     "code": "SC30233R",
+     "name": "Brake washer SC30233R (1-1/4\")",
+     "applications": "1-1/4\": ROSA 4DR5/4D30/CANTER FRONT"
+    },
+    {
+     "code": "SC80463R",
+     "name": "Brake washer SC80463R (1-1/16\")",
+     "applications": "1-1/16\": ELF250/350 WIDE REAR"
+    },
+    {
+     "code": "SC80353R",
+     "name": "Brake washer SC80353R (1-1/8\")",
+     "applications": "1-1/8\": ELF150/250/350 FRONT"
+    },
+    {
+     "code": "SC40493R",
+     "name": "Brake washer SC40493R (1-3/16\")",
+     "applications": "1-3/16\": ELF350 NPR39 FRONT/REAR"
+    },
+    {
+     "code": "SC80083R",
+     "name": "Brake washer SC80083R (1-3/8\")",
+     "applications": "1-3/8\": JOURNEY K BUS FRONT"
+    },
+    {
+     "code": "SC80203R",
+     "name": "Brake washer SC80203R (1-1/2\")",
+     "applications": "1-1/2\": TXD LORRY 50/55 FRONT"
+    },
+    {
+     "code": "SC80513R",
+     "name": "Brake washer SC80513R (1-1/2\")",
+     "applications": "1-1/2\": JOURNEY Q BUS REAR"
+    },
+    {
+     "code": "SC80913R",
+     "name": "Brake washer SC80913R (40 mm)",
+     "applications": "40 mm: FORWARD FSR32 REAR"
+    },
+    {
+     "code": "SC80205R",
+     "name": "Brake washer SC80205R (44 mm)",
+     "applications": "44 mm: TXD LORRY REAR"
+    },
+    {
+     "code": "SC1336",
+     "name": "Brake washer SC1336 (1-1/16\")",
+     "applications": "1-1/16\": HINO RAINBOW BUS FRONT/REAR"
+    },
+    {
+     "code": "SC80033R",
+     "name": "Brake washer SC80033R (1-5/16\")",
+     "applications": "1-5/16\": JCR/HINO RING REAR"
+    },
+    {
+     "code": "SC80093R",
+     "name": "Brake washer SC80093R (1-3/8\")",
+     "applications": "1-3/8\": HINO/JOURNEY K BUS FRONT"
+    },
+    {
+     "code": "SC50423R",
+     "name": "Brake washer SC50423R (1-1/2\")",
+     "applications": "1-1/2\": NISSAN UD REAR"
+    },
+    {
+     "code": "SC81183R",
+     "name": "Brake washer SC81183R (1-1/2\")",
+     "applications": "1-1/2\": UD TRUCKS/FORWARD NRR32 REAR"
+    },
+    {
+     "code": "SC4514R",
+     "name": "Brake washer SC4514R (11/16\")",
+     "applications": "11/16\": CARAVAN E23/B210/B12 FRONT/REAR"
+    },
+    {
+     "code": "SC30303R",
+     "name": "Brake washer SC30303R (11/16\")",
+     "applications": "11/16\": NISSAN/LANCER C11 L300 REAR"
+    },
+    {
+     "code": "SC446R",
+     "name": "Brake washer SC446R (13/16\")",
+     "applications": "13/16\": SUNNY B210/B110 FRONT"
+    },
+    {
+     "code": "SC4521R",
+     "name": "Brake washer SC4521R (13/16\")",
+     "applications": "13/16\": SUNNY B210/B310/B12 REAR"
+    },
+    {
+     "code": "SC3023",
+     "name": "Brake washer SC3023 (7/8\")",
+     "applications": "7/8\": NISSAN/MITSUBISHI CUP WITHOUT DOT"
+    },
+    {
+     "code": "SC3023R",
+     "name": "Brake washer SC3023R (7/8\")",
+     "applications": "7/8\": NISSAN CUP WASHER WITH DOT"
+    },
+    {
+     "code": "SC1499R",
+     "name": "Brake washer SC1499R (1\")",
+     "applications": "1\": CARAVAN SD22 FRONT"
+    },
+    {
+     "code": "SC4532R",
+     "name": "Brake washer SC4532R (1-1/16\")",
+     "applications": "1-1/16\": 4DR5 JEEP/CIVILIAN ED30 FRONT"
+    },
+    {
+     "code": "SC4523R",
+     "name": "Brake washer SC4523R (1-1/8\")",
+     "applications": "1-1/8\": CIVILIAN 4DR5 JEEP FRONT"
+    },
+    {
+     "code": "SC277R",
+     "name": "Brake washer SC277R (7/8\")",
+     "applications": "7/8\": ELF150 SINGLE WHEEL REAR"
+    },
+    {
+     "code": "SC80263R",
+     "name": "Brake washer SC80263R (7/8\")",
+     "applications": "7/8\": ELF REAR"
+    },
+    {
+     "code": "SC80413R",
+     "name": "Brake washer SC80413R (7/8\")",
+     "applications": "7/8\": FARGO ELF S/WHEEL REAR"
+    },
+    {
+     "code": "SC4518R",
+     "name": "Brake washer SC4518R (1\")",
+     "applications": "1\": ELF250 4DR5 REAR"
+    },
+    {
+     "code": "SC80423R",
+     "name": "Brake washer SC80423R (1\")",
+     "applications": "1\": ELF150/250/350 JOURNEY REAR"
+    },
+    {
+     "code": "SC30253R",
+     "name": "Brake washer SC30253R (1-1/4\")",
+     "applications": "1-1/4\": BABY ROSA/CANTER 4D32/34 FRONT"
+    },
+    {
+     "code": "SC30053R",
+     "name": "Brake washer SC30053R (1-3/8\")",
+     "applications": "1-3/8\": FUSO BUS/TRUCK FRONT"
+    },
+    {
+     "code": "SC30423R",
+     "name": "Brake washer SC30423R (1-3/8\")",
+     "applications": "1-3/8\": FUSO BUS COLOR TYPE FRONT"
+    },
+    {
+     "code": "SC80523R",
+     "name": "Brake washer SC80523R (1-3/8\")",
+     "applications": "1-3/8\": MITSUBISHI/FORWARD"
+    },
+    {
+     "code": "SC7635R",
+     "name": "Brake washer SC7635R (1-1/2\")",
+     "applications": "1-1/2\": HINO FUSO/TATA 909 REAR"
+    },
+    {
+     "code": "SC30433R",
+     "name": "Brake washer SC30433R (2\")",
+     "applications": "2\": FUSO/FTR FRONT/REAR"
+    },
+    {
+     "code": "SC60083R",
+     "name": "Brake washer SC60083R (5/8\")",
+     "applications": "5/8\": CIVIC FRONT/REAR"
+    },
+    {
+     "code": "SC90033R",
+     "name": "Brake washer SC90033R (5/8\")",
+     "applications": "5/8\": HONDA RING WASHER FRONT/REAR"
+    },
+    {
+     "code": "SC60063R",
+     "name": "Brake washer SC60063R (11/16\")",
+     "applications": "11/16\": CIVIC 1200 1975 REAR"
+    },
+    {
+     "code": "SC60073R",
+     "name": "Brake washer SC60073R (3/4\")",
+     "applications": "3/4\": CIVIC ACCORD REAR"
+    },
+    {
+     "code": "SC60423R",
+     "name": "Brake washer SC60423R (13/16\")",
+     "applications": "13/16\": ACCORD REAR"
+    },
+    {
+     "code": "SC4510R",
+     "name": "Brake washer SC4510R (9/16\")",
+     "applications": "9/16\": MARCH K10/K11 REAR"
+    },
+    {
+     "code": "SC4515R",
+     "name": "Brake washer SC4515R (5/8\")",
+     "applications": "5/8\": CARAVAN E23/ED22/PICKUP FRONT/REAR"
+    },
+    {
+     "code": "SC50983R",
+     "name": "Brake washer SC50983R (5/8\")",
+     "applications": "5/8\": SUNNY/BLUEBIRD/MARCH REAR"
+    },
+    {
+     "code": "SC47601R",
+     "name": "Brake washer SC47601R (1\")",
+     "applications": "1\": DYNA/TOYOACE/DAIHATSU FRONT"
+    },
+    {
+     "code": "SC1500R",
+     "name": "Brake washer SC1500R (1-1/8\")",
+     "applications": "1-1/8\": TOYOTA CUP WASHER"
+    },
+    {
+     "code": "SC40123R",
+     "name": "Brake washer SC40123R (1-1/8\")",
+     "applications": "1-1/8\": HIACE DIESEL LH30/40 FRONT"
+    },
+    {
+     "code": "SC41193R",
+     "name": "Brake washer SC41193R (1-1/8\")",
+     "applications": "1-1/8\": COASTER/DYNA FRONT"
+    },
+    {
+     "code": "SC40093R",
+     "name": "Brake washer SC40093R (1-1/2\")",
+     "applications": "1-1/2\": TOYOTA/TATA LORRY REAR"
+    },
+    {
+     "code": "SC121",
+     "name": "Brake washer SC121 (5/8\")",
+     "applications": "5/8\": MAZDA CUP WASHER REAR"
+    },
+    {
+     "code": "SC20053R",
+     "name": "Brake washer SC20053R (11/16\")",
+     "applications": "11/16\": 323 FAMILIA/FORD LASER REAR"
+    },
+    {
+     "code": "SC20193R",
+     "name": "Brake washer SC20193R (11/16\")",
+     "applications": "11/16\": FAMILIA/FORD LASER REAR"
+    },
+    {
+     "code": "SC20533R",
+     "name": "Brake washer SC20533R (11/16\")",
+     "applications": "11/16\": FAMILIA 323 BD/BF REAR"
+    },
+    {
+     "code": "SC20063R",
+     "name": "Brake washer SC20063R (3/4\")",
+     "applications": "3/4\": FAMILIA/323/626 FRONT/REAR"
+    },
+    {
+     "code": "SC20293R",
+     "name": "Brake washer SC20293R (3/4\")",
+     "applications": "3/4\": TITAN/FAMILIA FRONT/REAR"
+    },
+    {
+     "code": "SC20563R",
+     "name": "Brake washer SC20563R (13/16\")",
+     "applications": "13/16\": BONGO BRAWNY NEW REAR"
+    },
+    {
+     "code": "SC20583R",
+     "name": "Brake washer SC20583R (11/16\")",
+     "applications": "11/16\": MAZDA NEW REAR"
+    }
+   ]
+  }
+ ]
+}

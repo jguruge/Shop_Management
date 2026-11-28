@@ -1,0 +1,338 @@
+{
+ "source": "GMB universal joint price list 2026-06-04",
+ "brand": "GMB",
+ "category": "Vehicle-SpareParts",
+ "types": [
+  {
+   "no": 1,
+   "name": "Vehicle-UniversalJoints",
+   "items": [
+    {
+     "code": "GUT-11",
+     "name": "GMB universal joint GUT-11",
+     "applications": "Toyota: COROLLA KE 20,30,72"
+    },
+    {
+     "code": "GUT-12",
+     "name": "GMB universal joint GUT-12",
+     "applications": "Toyota: HIACE LH 50, 60"
+    },
+    {
+     "code": "GUT-13",
+     "name": "GMB universal joint GUT-13",
+     "applications": "Toyota: COROLLA, CORONA"
+    },
+    {
+     "code": "GUT-17",
+     "name": "GMB universal joint GUT-17",
+     "applications": "Toyota: TOYOTA CROWN, MS60,RS63"
+    },
+    {
+     "code": "GUT-20",
+     "name": "GMB universal joint GUT-20",
+     "applications": "Toyota: LAND CRUISER, DYNA , COASTER"
+    },
+    {
+     "code": "GUT-21",
+     "name": "GMB universal joint GUT-21",
+     "applications": "Toyota: HIACE LH 102,113, HILUX VIGO"
+    },
+    {
+     "code": "GUT-23",
+     "name": "GMB universal joint GUT-23",
+     "applications": "Toyota: HILUX 4WD, LN106,107"
+    },
+    {
+     "code": "GUT-24",
+     "name": "GMB universal joint GUT-24",
+     "applications": "Toyota: LITEACE , TOWNACE ,1C,2C, VANETTE"
+    },
+    {
+     "code": "GUT-27",
+     "name": "GMB universal joint GUT-27",
+     "applications": "Toyota: HILUX 4WD"
+    },
+    {
+     "code": "GUT-28",
+     "name": "GMB universal joint GUT-28",
+     "applications": "Toyota: TOYOACE, DYNA"
+    },
+    {
+     "code": "GUT-29",
+     "name": "GMB universal joint GUT-29",
+     "applications": "Toyota: HILUX VIGO , NAVARA, FORD RANGER"
+    },
+    {
+     "code": "GUT-31",
+     "name": "GMB universal joint GUT-31",
+     "applications": "Toyota: TOYOTA AVANZA"
+    },
+    {
+     "code": "GUN-27",
+     "name": "GMB universal joint GUN-27",
+     "applications": "Nissan: CARAVAN E24, HONDA ACTY"
+    },
+    {
+     "code": "GUN-28",
+     "name": "GMB universal joint GUN-28",
+     "applications": "Nissan: NISSAN SUNNY B210"
+    },
+    {
+     "code": "GUN-29",
+     "name": "GMB universal joint GUN-29",
+     "applications": "Nissan: MAZDA BROWNY, ATLAS"
+    },
+    {
+     "code": "GUN-30",
+     "name": "GMB universal joint GUN-30",
+     "applications": "Nissan: NISSAN PATROL"
+    },
+    {
+     "code": "GUN-31",
+     "name": "GMB universal joint GUN-31",
+     "applications": "Nissan: NISSAN ATLAS"
+    },
+    {
+     "code": "GUN-34",
+     "name": "GMB universal joint GUN-34",
+     "applications": "Nissan: NISSAN CIVILIAN"
+    },
+    {
+     "code": "GUN-45",
+     "name": "GMB universal joint GUN-45",
+     "applications": "Nissan: NISSAN SUNNY B210,B310"
+    },
+    {
+     "code": "GUN-46",
+     "name": "GMB universal joint GUN-46",
+     "applications": "Nissan: CARAVAN E24"
+    },
+    {
+     "code": "GUN-48",
+     "name": "GMB universal joint GUN-48",
+     "applications": "Nissan: NISSAN PICK UP"
+    },
+    {
+     "code": "GUN-50",
+     "name": "GMB universal joint GUN-50",
+     "applications": "Nissan: NISSAN NAVARA"
+    },
+    {
+     "code": "GUN-52",
+     "name": "GMB universal joint GUN-52",
+     "applications": "Nissan: NISSAN NAVARA"
+    },
+    {
+     "code": "GUMZ-1",
+     "name": "GMB universal joint GUMZ-1",
+     "applications": "Mazda: MAZDA FAMILIA, LANCER"
+    },
+    {
+     "code": "GUMZ-3",
+     "name": "GMB universal joint GUMZ-3",
+     "applications": "Mazda: MAZDA TRUCK, KIA FRONTIER"
+    },
+    {
+     "code": "GUMZ-6",
+     "name": "GMB universal joint GUMZ-6",
+     "applications": "Mazda: MAZDA BONGO"
+    },
+    {
+     "code": "GUMZ-9",
+     "name": "GMB universal joint GUMZ-9",
+     "applications": "Mazda: MAZDA BONGO"
+    },
+    {
+     "code": "GUMZ-12",
+     "name": "GMB universal joint GUMZ-12",
+     "applications": "Mazda: MAZDA BONGO R2"
+    },
+    {
+     "code": "GU-7280/4",
+     "name": "GMB universal joint GU-7280/4",
+     "applications": "Mazda: MAZDA BONGO, BROWNY"
+    },
+    {
+     "code": "GUD-84",
+     "name": "GMB universal joint GUD-84",
+     "applications": "Daihatsu: DAIHATSU JEEP"
+    },
+    {
+     "code": "GUD-85",
+     "name": "GMB universal joint GUD-85",
+     "applications": "Daihatsu: DAIHATSU DELTA"
+    },
+    {
+     "code": "GUD-86",
+     "name": "GMB universal joint GUD-86",
+     "applications": "Daihatsu: DAIHATSU HIJET"
+    },
+    {
+     "code": "GUD-88",
+     "name": "GMB universal joint GUD-88",
+     "applications": "Daihatsu: DAIHATSU HIJET"
+    },
+    {
+     "code": "GUK-12",
+     "name": "GMB universal joint GUK-12",
+     "applications": "Hyundai: HYUNDAI H100"
+    },
+    {
+     "code": "GUM-73",
+     "name": "GMB universal joint GUM-73",
+     "applications": "Mitsubishi: MITSUBISHI JEEP"
+    },
+    {
+     "code": "GUM-75",
+     "name": "GMB universal joint GUM-75",
+     "applications": "Mitsubishi: ROSA , CANTER"
+    },
+    {
+     "code": "GUM-79",
+     "name": "GMB universal joint GUM-79",
+     "applications": "Mitsubishi: DELICA T120, L300 PETROL"
+    },
+    {
+     "code": "GUM-81",
+     "name": "GMB universal joint GUM-81",
+     "applications": "Mitsubishi: DELICA L300"
+    },
+    {
+     "code": "GUM-85",
+     "name": "GMB universal joint GUM-85",
+     "applications": "Mitsubishi: MITSUBISHI COLT, LANCER BOX"
+    },
+    {
+     "code": "GUM-87",
+     "name": "GMB universal joint GUM-87",
+     "applications": "Mitsubishi: ROSA, CANTER"
+    },
+    {
+     "code": "GUM-88",
+     "name": "GMB universal joint GUM-88",
+     "applications": "Mitsubishi: PAJERO, L300 DIESEL, L200"
+    },
+    {
+     "code": "GUM-91",
+     "name": "GMB universal joint GUM-91",
+     "applications": "Mitsubishi: PAJERO, L300 DIESEL, L200"
+    },
+    {
+     "code": "GUM-92",
+     "name": "GMB universal joint GUM-92",
+     "applications": "Mitsubishi: MITSUBISHI MINICAB"
+    },
+    {
+     "code": "GUM-93",
+     "name": "GMB universal joint GUM-93",
+     "applications": "Mitsubishi: ROSA, CANTER"
+    },
+    {
+     "code": "GUM-95",
+     "name": "GMB universal joint GUM-95",
+     "applications": "Mitsubishi: MITSUBISHI FORK LIFT"
+    },
+    {
+     "code": "GUM-99",
+     "name": "GMB universal joint GUM-99",
+     "applications": "Mitsubishi: MITSUBHI THAILAND CAB"
+    },
+    {
+     "code": "GU-1000HD",
+     "name": "GMB universal joint GU-1000HD",
+     "applications": "Mitsubishi: MIT.JEEP,UNIMO LOKKA,BOLERO,207"
+    },
+    {
+     "code": "GU-1000",
+     "name": "GMB universal joint GU-1000",
+     "applications": "Mitsubishi: MIT.JEEP,UNIMO LOKKA,BOLERO,207"
+    },
+    {
+     "code": "GUIS-52",
+     "name": "GMB universal joint GUIS-52",
+     "applications": "Isuzu: ELF250, 350, NKR, NPR"
+    },
+    {
+     "code": "GUIS-62",
+     "name": "GMB universal joint GUIS-62",
+     "applications": "Isuzu: ISUZU FORWARD"
+    },
+    {
+     "code": "GUIS-66",
+     "name": "GMB universal joint GUIS-66",
+     "applications": "Isuzu: NKR, NPR"
+    },
+    {
+     "code": "GUIS-72",
+     "name": "GMB universal joint GUIS-72",
+     "applications": "Isuzu: ISUZU ELF, FTR"
+    },
+    {
+     "code": "GUIS-73",
+     "name": "GMB universal joint GUIS-73",
+     "applications": "Isuzu: ISUZU ELF, NKR, NPR, 4HL1"
+    },
+    {
+     "code": "GUIS-76",
+     "name": "GMB universal joint GUIS-76",
+     "applications": "Isuzu: ISUZU GIGA, FORWARD, FVR34, CXZ51"
+    },
+    {
+     "code": "GU-500",
+     "name": "GMB universal joint GU-500",
+     "applications": "Isuzu: ELF 150, FARGO"
+    },
+    {
+     "code": "GU-1100",
+     "name": "GMB universal joint GU-1100",
+     "applications": "Isuzu: BMC LORRY"
+    },
+    {
+     "code": "GU-2000",
+     "name": "GMB universal joint GU-2000",
+     "applications": "Isuzu: JCB, BMC LORRY"
+    },
+    {
+     "code": "GU-2200",
+     "name": "GMB universal joint GU-2200",
+     "applications": "Isuzu: TRUCK"
+    },
+    {
+     "code": "GUKO-4",
+     "name": "GMB universal joint GUKO-4",
+     "applications": "Komatsu: KOMATSU, D30-APD31"
+    },
+    {
+     "code": "GUKO-5",
+     "name": "GMB universal joint GUKO-5",
+     "applications": "Komatsu: KOMATSU, D40,45,50"
+    },
+    {
+     "code": "GUKO-6",
+     "name": "GMB universal joint GUKO-6",
+     "applications": "Komatsu: KOMATSU, D50,D60"
+    },
+    {
+     "code": "GUKO-12",
+     "name": "GMB universal joint GUKO-12",
+     "applications": "Komatsu: KOMATSU, D30"
+    },
+    {
+     "code": "GU-1538",
+     "name": "GMB steering joint kit GU-1538",
+     "applications": "Steering joint kit: MITSUBISHI DELICA"
+    },
+    {
+     "code": "GU-1638",
+     "name": "GMB steering joint kit GU-1638",
+     "applications": "Steering joint kit: TOYOTA HIACE, TATA BATTA"
+    },
+    {
+     "code": "GU-1948",
+     "name": "GMB steering joint kit GU-1948",
+     "applications": "Steering joint kit: ISUZU ELF"
+    }
+   ]
+  }
+ ]
+}

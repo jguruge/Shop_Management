@@ -19,7 +19,7 @@ public static class AuthModule
 
         services.AddSingleton<PasswordHasher>();
         services.AddSingleton<JwtTokenGenerator>();
-        services.AddScoped<IAuthService, AuthService>();
+        services.AddScoped<AuthService>();
         services.AddScoped<DbSeeder>();
 
         services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)

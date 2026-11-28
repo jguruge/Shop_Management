@@ -1,0 +1,1589 @@
+{
+ "source": "Chevron Lubricants Lanka PLC price list (scan 2026-11-12)",
+ "brand": "Caltex",
+ "category": "Lubricant",
+ "types": [
+  {
+   "no": 1,
+   "name": "Caltex - Passenger Car Motor Oils",
+   "items": [
+    {
+     "code": "500002LPL",
+     "name": "CX Havoline ProDS Fully Synthetic LE 5W-40 (4L)",
+     "packSize": 4.0,
+     "packUnit": "L",
+     "wholesalePrice": 20000.0,
+     "retailPrice": 26500.0
+    },
+    {
+     "code": "500291NJL/1",
+     "name": "CX Havoline ProDS Fully Synthetic Eco 0W-16 (1L)",
+     "packSize": 1.0,
+     "packUnit": "L",
+     "wholesalePrice": 3410.0,
+     "retailPrice": 4265.0
+    },
+    {
+     "code": "500291LXL/1",
+     "name": "CX Havoline ProDS Fully Synthetic Eco 0W-16 (3L)",
+     "packSize": 3.0,
+     "packUnit": "L",
+     "wholesalePrice": 9765.0,
+     "retailPrice": 12206.0
+    },
+    {
+     "code": "500291393",
+     "name": "CX Havoline ProDS Fully Synthetic Eco 0W-16 (4L)",
+     "packSize": 4.0,
+     "packUnit": "L",
+     "wholesalePrice": 12400.0,
+     "retailPrice": 15500.0
+    },
+    {
+     "code": "500292NJL/1",
+     "name": "CX Havoline ProDS Fully Synthetic Eco 0W-20 (1L)",
+     "packSize": 1.0,
+     "packUnit": "L",
+     "wholesalePrice": 3410.0,
+     "retailPrice": 4265.0
+    },
+    {
+     "code": "500292LPL",
+     "name": "CX Havoline ProDS Fully Synthetic Eco 0W-20 (4L)",
+     "packSize": 4.0,
+     "packUnit": "L",
+     "wholesalePrice": 12400.0,
+     "retailPrice": 15500.0
+    },
+    {
+     "code": "500295NJL/1",
+     "name": "CX Havoline ProDS Fully Synthetic Eco 5W-30 (1L)",
+     "packSize": 1.0,
+     "packUnit": "L",
+     "wholesalePrice": 3410.0,
+     "retailPrice": 4265.0
+    },
+    {
+     "code": "500295LPL/1",
+     "name": "CX Havoline ProDS Fully Synthetic Eco 5W-30 (4L)",
+     "packSize": 4.0,
+     "packUnit": "L",
+     "wholesalePrice": 12400.0,
+     "retailPrice": 15500.0
+    },
+    {
+     "code": "500009NAE",
+     "name": "CX Havoline Formula 15W-40 (1L)",
+     "packSize": 1.0,
+     "packUnit": "L",
+     "wholesalePrice": 2970.0,
+     "retailPrice": 3715.0
+    },
+    {
+     "code": "500009393",
+     "name": "CX Havoline Formula 15W-40 (4L)",
+     "packSize": 4.0,
+     "packUnit": "L",
+     "wholesalePrice": 10800.0,
+     "retailPrice": 13500.0
+    },
+    {
+     "code": "500009DBE",
+     "name": "CX Havoline Formula 15W-40 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 490000.0,
+     "retailPrice": 588000.0
+    },
+    {
+     "code": "500007NAE",
+     "name": "CX Havoline Formula 10W-30 (1L)",
+     "packSize": 1.0,
+     "packUnit": "L",
+     "wholesalePrice": 2970.0,
+     "retailPrice": 3715.0
+    },
+    {
+     "code": "500007LXL/1",
+     "name": "CX Havoline Formula 10W-30 (3L)",
+     "packSize": 3.0,
+     "packUnit": "L",
+     "wholesalePrice": 8500.0,
+     "retailPrice": 10600.0
+    },
+    {
+     "code": "500007393",
+     "name": "CX Havoline Formula 10W-30 (4L)",
+     "packSize": 4.0,
+     "packUnit": "L",
+     "wholesalePrice": 10800.0,
+     "retailPrice": 13500.0
+    },
+    {
+     "code": "500007DBE",
+     "name": "CX Havoline Formula 10W-30 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 490000.0,
+     "retailPrice": 588000.0
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "name": "Lanka - Petrol Engine Oils",
+   "items": [
+    {
+     "code": "579114NAE",
+     "name": "LK Super Plus 30 (1L)",
+     "packSize": 1.0,
+     "packUnit": "L",
+     "wholesalePrice": 2000.0,
+     "retailPrice": 2410.0
+    },
+    {
+     "code": "579114393",
+     "name": "LK Super Plus 30 (4L)",
+     "packSize": 4.0,
+     "packUnit": "L",
+     "wholesalePrice": 7666.0,
+     "retailPrice": 9300.0
+    },
+    {
+     "code": "579114DBE",
+     "name": "LK Super Plus 30 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 350000.0,
+     "retailPrice": 422000.0
+    },
+    {
+     "code": "579115NAE",
+     "name": "LK Super Plus 40 (1L)",
+     "packSize": 1.0,
+     "packUnit": "L",
+     "wholesalePrice": 2000.0,
+     "retailPrice": 2410.0
+    },
+    {
+     "code": "579115393",
+     "name": "LK Super Plus 40 (4L)",
+     "packSize": 4.0,
+     "packUnit": "L",
+     "wholesalePrice": 7666.0,
+     "retailPrice": 9300.0
+    },
+    {
+     "code": "579115450",
+     "name": "LK Super Plus 40 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 36000.0,
+     "retailPrice": 43375.0
+    },
+    {
+     "code": "579115DBE",
+     "name": "LK Super Plus 40 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 350000.0,
+     "retailPrice": 422000.0
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "name": "Caltex - Heavy Duty Diesel Engine Oils",
+   "items": [
+    {
+     "code": "500574NAE",
+     "name": "CX Delo Gold Ultra 15W-40 (1L)",
+     "packSize": 1.0,
+     "packUnit": "L",
+     "wholesalePrice": 2954.0,
+     "retailPrice": 3475.0
+    },
+    {
+     "code": "500574LXL/1",
+     "name": "CX Delo Gold Ultra 15W-40 (3L)",
+     "packSize": 3.0,
+     "packUnit": "L",
+     "wholesalePrice": 8660.0,
+     "retailPrice": 9950.0
+    },
+    {
+     "code": "500574397",
+     "name": "CX Delo Gold Ultra 15W-40 (5L)",
+     "packSize": 5.0,
+     "packUnit": "L",
+     "wholesalePrice": 16490.0,
+     "retailPrice": 19000.0
+    },
+    {
+     "code": "500574450",
+     "name": "CX Delo Gold Ultra 15W-40 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 45000.0,
+     "retailPrice": 52945.0
+    },
+    {
+     "code": "500574DBE",
+     "name": "CX Delo Gold Ultra 15W-40 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 425000.0,
+     "retailPrice": 499800.0
+    },
+    {
+     "code": "500579NJL",
+     "name": "Delo Sports Synthetic Blend SAE 10W-30 (1L)",
+     "packSize": 1.0,
+     "packUnit": "L",
+     "wholesalePrice": 3200.0,
+     "retailPrice": 4000.0
+    },
+    {
+     "code": "500579MEL",
+     "name": "Delo Sports Synthetic Blend SAE 10W-30 (6L)",
+     "packSize": 6.0,
+     "packUnit": "L",
+     "wholesalePrice": 17467.0,
+     "retailPrice": 21835.0
+    },
+    {
+     "code": "500634LGL",
+     "name": "CX Delo 400 MGX SAE 15W-40 (5L)",
+     "packSize": 5.0,
+     "packUnit": "L",
+     "wholesalePrice": 16600.0,
+     "retailPrice": 20750.0
+    },
+    {
+     "code": "500634DBE",
+     "name": "CX Delo 400 MGX SAE 15W-40 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 525000.0,
+     "retailPrice": 656250.0
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "name": "Lanka - Diesel Engine Oils",
+   "items": [
+    {
+     "code": "504300NAE",
+     "name": "LK Super DS SAE 15W-40 (1L)",
+     "packSize": 1.0,
+     "packUnit": "L",
+     "wholesalePrice": 2318.0,
+     "retailPrice": 2730.0
+    },
+    {
+     "code": "504300397",
+     "name": "LK Super DS SAE 15W-40 (5L)",
+     "packSize": 5.0,
+     "packUnit": "L",
+     "wholesalePrice": 12940.0,
+     "retailPrice": 14940.0
+    },
+    {
+     "code": "504300450",
+     "name": "LK Super DS SAE 15W-40 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 31710.0,
+     "retailPrice": 36450.0
+    },
+    {
+     "code": "504300DBE",
+     "name": "LK Super DS SAE 15W-40 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 296000.0,
+     "retailPrice": 348600.0
+    },
+    {
+     "code": "504301NAE",
+     "name": "LK Super DS SAE 20W-50 (1L)",
+     "packSize": 1.0,
+     "packUnit": "L",
+     "wholesalePrice": 2772.0,
+     "retailPrice": 3265.0
+    },
+    {
+     "code": "504301397",
+     "name": "LK Super DS SAE 20W-50 (5L)",
+     "packSize": 5.0,
+     "packUnit": "L",
+     "wholesalePrice": 13200.0,
+     "retailPrice": 15175.0
+    },
+    {
+     "code": "504301450",
+     "name": "LK Super DS SAE 20W-50 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 33600.0,
+     "retailPrice": 38625.0
+    },
+    {
+     "code": "504301DBE",
+     "name": "LK Super DS SAE 20W-50 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 315000.0,
+     "retailPrice": 365400.0
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "name": "Lanka - Powershift Transmission Fluid",
+   "items": [
+    {
+     "code": "504302397",
+     "name": "LK TorqForce SAE 10W (5L)",
+     "packSize": 5.0,
+     "packUnit": "L",
+     "wholesalePrice": 14000.0,
+     "retailPrice": 16470.0
+    },
+    {
+     "code": "504302450",
+     "name": "LK TorqForce SAE 10W (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 43900.0,
+     "retailPrice": 51650.0
+    },
+    {
+     "code": "504302DBE",
+     "name": "LK TorqForce SAE 10W (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 398000.0,
+     "retailPrice": 468300.0
+    },
+    {
+     "code": "504303NAE",
+     "name": "LK TorqForce SAE 30 (1L)",
+     "packSize": 1.0,
+     "packUnit": "L",
+     "wholesalePrice": 3550.0,
+     "retailPrice": 4180.0
+    },
+    {
+     "code": "504303397",
+     "name": "LK TorqForce SAE 30 (5L)",
+     "packSize": 5.0,
+     "packUnit": "L",
+     "wholesalePrice": 14000.0,
+     "retailPrice": 16470.0
+    },
+    {
+     "code": "504303DBE",
+     "name": "LK TorqForce SAE 30 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 398000.0,
+     "retailPrice": 468300.0
+    },
+    {
+     "code": "504304NAE",
+     "name": "LK TorqForce SAE 40 (1L)",
+     "packSize": 1.0,
+     "packUnit": "L",
+     "wholesalePrice": 3550.0,
+     "retailPrice": 4180.0
+    },
+    {
+     "code": "504304397",
+     "name": "LK TorqForce SAE 40 (5L)",
+     "packSize": 5.0,
+     "packUnit": "L",
+     "wholesalePrice": 14000.0,
+     "retailPrice": 16470.0
+    },
+    {
+     "code": "504304450",
+     "name": "LK TorqForce SAE 40 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 43900.0,
+     "retailPrice": 51650.0
+    },
+    {
+     "code": "504304DBE",
+     "name": "LK TorqForce SAE 40 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 398000.0,
+     "retailPrice": 468300.0
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "name": "Lanka API GL-5 type Automotive Manual Gear Oils",
+   "items": [
+    {
+     "code": "579137NAE",
+     "name": "LK Gear MP 90 (1L)",
+     "packSize": 1.0,
+     "packUnit": "L",
+     "wholesalePrice": 2200.0,
+     "retailPrice": 2590.0
+    },
+    {
+     "code": "579137397",
+     "name": "LK Gear MP 90 (5L)",
+     "packSize": 5.0,
+     "packUnit": "L",
+     "wholesalePrice": 10400.0,
+     "retailPrice": 12250.0
+    },
+    {
+     "code": "579137450",
+     "name": "LK Gear MP 90 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 39500.0,
+     "retailPrice": 46400.0
+    },
+    {
+     "code": "579137DBE",
+     "name": "LK Gear MP 90 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 395000.0,
+     "retailPrice": 462000.0
+    },
+    {
+     "code": "579138NAE",
+     "name": "LK Gear MP 140 (1L)",
+     "packSize": 1.0,
+     "packUnit": "L",
+     "wholesalePrice": 2200.0,
+     "retailPrice": 2590.0
+    },
+    {
+     "code": "579138397",
+     "name": "LK Gear MP 140 (5L)",
+     "packSize": 5.0,
+     "packUnit": "L",
+     "wholesalePrice": 10400.0,
+     "retailPrice": 12250.0
+    },
+    {
+     "code": "579138450",
+     "name": "LK Gear MP 140 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 39500.0,
+     "retailPrice": 46400.0
+    },
+    {
+     "code": "579138DBE",
+     "name": "LK Gear MP 140 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 395000.0,
+     "retailPrice": 462000.0
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "name": "Caltex Extreme Pressure API GL-5/API MT-1 type Automotive Gear Oils",
+   "items": [
+    {
+     "code": "510411NAE",
+     "name": "CX Delo Gear EP5 80W-90 (1L)",
+     "packSize": 1.0,
+     "packUnit": "L",
+     "wholesalePrice": 3150.0,
+     "retailPrice": 3580.0
+    },
+    {
+     "code": "510411397",
+     "name": "CX Delo Gear EP5 80W-90 (5L)",
+     "packSize": 5.0,
+     "packUnit": "L",
+     "wholesalePrice": 14255.0,
+     "retailPrice": 16200.0
+    },
+    {
+     "code": "510411450",
+     "name": "CX Delo Gear EP5 80W-90 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 50370.0,
+     "retailPrice": 57240.0
+    },
+    {
+     "code": "510411DBE",
+     "name": "CX Delo Gear EP5 80W-90 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 503080.0,
+     "retailPrice": 571685.0
+    },
+    {
+     "code": "510412450",
+     "name": "CX Delo Gear EP5 85W-140 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 50370.0,
+     "retailPrice": 57240.0
+    },
+    {
+     "code": "510412DBE",
+     "name": "CX Delo Gear EP5 85W-140 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 503080.0,
+     "retailPrice": 571685.0
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "name": "Caltex API GL-4 type Automotive Manual Gear Oils",
+   "items": [
+    {
+     "code": "510112NAE",
+     "name": "CX Delo MTF SAE 80W-90 (1L)",
+     "packSize": 1.0,
+     "packUnit": "L",
+     "wholesalePrice": 3705.0,
+     "retailPrice": 4215.0
+    },
+    {
+     "code": "510112397",
+     "name": "CX Delo MTF SAE 80W-90 (5L)",
+     "packSize": 5.0,
+     "packUnit": "L",
+     "wholesalePrice": 16500.0,
+     "retailPrice": 18750.0
+    },
+    {
+     "code": "510112450",
+     "name": "CX Delo MTF SAE 80W-90 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 58005.0,
+     "retailPrice": 65915.0
+    },
+    {
+     "code": "510112DBE",
+     "name": "CX Delo MTF SAE 80W-90 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 578565.0,
+     "retailPrice": 657465.0
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "name": "Lanka API GL-4 type Automotive Gear Oils",
+   "items": [
+    {
+     "code": "579941450",
+     "name": "LK Gear EP 90 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 39500.0,
+     "retailPrice": 46400.0
+    },
+    {
+     "code": "579941DBE",
+     "name": "LK Gear EP 90 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 395000.0,
+     "retailPrice": 462000.0
+    },
+    {
+     "code": "579942450",
+     "name": "LK Gear EP 140 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 39500.0,
+     "retailPrice": 46400.0
+    },
+    {
+     "code": "579942DBE",
+     "name": "LK Gear EP 140 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 395000.0,
+     "retailPrice": 462000.0
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "name": "Caltex Two Stroke Engine Oils",
+   "items": [
+    {
+     "code": "500676XGE/20",
+     "name": "CX Havoline Super 2T (40ml)",
+     "packSize": 40.0,
+     "packUnit": "ml",
+     "wholesalePrice": 82.0,
+     "retailPrice": 100.0
+    },
+    {
+     "code": "500676XGE",
+     "name": "CX Havoline Super 2T (200x40ml)",
+     "packSize": 200.0,
+     "packUnit": "Carton",
+     "wholesalePrice": 16400.0,
+     "retailPrice": 20000.0
+    },
+    {
+     "code": "500676PBE",
+     "name": "CX Havoline Super 2T (0.50L)",
+     "packSize": 0.5,
+     "packUnit": "L",
+     "wholesalePrice": 1050.0,
+     "retailPrice": 1265.0
+    },
+    {
+     "code": "500676NAE",
+     "name": "CX Havoline Super 2T (1L)",
+     "packSize": 1.0,
+     "packUnit": "L",
+     "wholesalePrice": 1910.0,
+     "retailPrice": 2300.0
+    },
+    {
+     "code": "500676397",
+     "name": "CX Havoline Super 2T (5L)",
+     "packSize": 5.0,
+     "packUnit": "L",
+     "wholesalePrice": 8680.0,
+     "retailPrice": 10500.0
+    },
+    {
+     "code": "500676450",
+     "name": "CX Havoline Super 2T (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 33075.0,
+     "retailPrice": 39850.0
+    },
+    {
+     "code": "500676DBE",
+     "name": "CX Havoline Super 2T (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 295000.0,
+     "retailPrice": 346500.0
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "name": "Caltex Two Stroke Outboard Engine Oils",
+   "items": [
+    {
+     "code": "560321NAE",
+     "name": "CX Havoline Super Outboard 3 TCW3 (1L)",
+     "packSize": 1.0,
+     "packUnit": "L",
+     "wholesalePrice": 2625.0,
+     "retailPrice": 3160.0
+    },
+    {
+     "code": "560321393",
+     "name": "CX Havoline Super Outboard 3 TCW3 (4L)",
+     "packSize": 4.0,
+     "packUnit": "L",
+     "wholesalePrice": 10000.0,
+     "retailPrice": 12000.0
+    },
+    {
+     "code": "560321450",
+     "name": "CX Havoline Super Outboard 3 TCW3 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 45500.0,
+     "retailPrice": 54000.0
+    },
+    {
+     "code": "560321DBE",
+     "name": "CX Havoline Super Outboard 3 TCW3 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 460000.0,
+     "retailPrice": 541000.0
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "name": "Caltex Four Stroke Motor Cycle Engine Oil",
+   "items": [
+    {
+     "code": "500705NHE",
+     "name": "CX Havoline Super 4T 10W-30 (1L)",
+     "packSize": 1.0,
+     "packUnit": "L",
+     "wholesalePrice": 2450.0,
+     "retailPrice": 2800.0
+    },
+    {
+     "code": "500705DBE",
+     "name": "CX Havoline Super 4T 10W-30 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 304000.0,
+     "retailPrice": 357000.0
+    },
+    {
+     "code": "500701NHE",
+     "name": "CX Havoline Super 4T 20W-40 (1L)",
+     "packSize": 1.0,
+     "packUnit": "L",
+     "wholesalePrice": 2450.0,
+     "retailPrice": 2800.0
+    },
+    {
+     "code": "500701450",
+     "name": "CX Havoline Super 4T 20W-40 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 32640.0,
+     "retailPrice": 38400.0
+    },
+    {
+     "code": "500701DBE",
+     "name": "CX Havoline Super 4T 20W-40 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 325000.0,
+     "retailPrice": 382200.0
+    },
+    {
+     "code": "500702NHE",
+     "name": "CX Havoline Super 4T 20W-50 (1L)",
+     "packSize": 1.0,
+     "packUnit": "L",
+     "wholesalePrice": 2450.0,
+     "retailPrice": 2800.0
+    },
+    {
+     "code": "500702450",
+     "name": "CX Havoline Super 4T 20W-50 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 32640.0,
+     "retailPrice": 38400.0
+    },
+    {
+     "code": "500702DBE",
+     "name": "CX Havoline Super 4T 20W-50 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 325000.0,
+     "retailPrice": 382200.0
+    },
+    {
+     "code": "500696450",
+     "name": "CX Havoline Ezy Plus 4T 20W-40 (20L) - Red",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 30600.0,
+     "retailPrice": 36000.0
+    },
+    {
+     "code": "500696DBE",
+     "name": "CX Havoline Ezy Plus 4T 20W-40 (210L) - Red",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 304000.0,
+     "retailPrice": 357000.0
+    },
+    {
+     "code": "500697450",
+     "name": "CX Havoline Ezy Plus 4T 20W-50 (20L) - Red",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 30600.0,
+     "retailPrice": 36000.0
+    },
+    {
+     "code": "500697DBE",
+     "name": "CX Havoline Ezy Plus 4T 20W-50 (210L) - Red",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 304000.0,
+     "retailPrice": 357000.0
+    },
+    {
+     "code": "500717NAE",
+     "name": "CX Havoline Supermatic 4T Semi Syn SAE 10W-30 (1L)",
+     "packSize": 1.0,
+     "packUnit": "L",
+     "wholesalePrice": 2572.0,
+     "retailPrice": 2950.0
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "name": "Caltex Industrial Gear Lubricants",
+   "items": [
+    {
+     "code": "530401450",
+     "name": "CX Meropa 150 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 60532.0,
+     "retailPrice": 68790.0
+    },
+    {
+     "code": "530401DBE",
+     "name": "CX Meropa 150 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 575000.0,
+     "retailPrice": 653410.0
+    },
+    {
+     "code": "530402450",
+     "name": "CX Meropa 220 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 60532.0,
+     "retailPrice": 68790.0
+    },
+    {
+     "code": "530402DBE",
+     "name": "CX Meropa 220 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 575000.0,
+     "retailPrice": 653410.0
+    },
+    {
+     "code": "530403450",
+     "name": "CX Meropa 320 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 60532.0,
+     "retailPrice": 68790.0
+    },
+    {
+     "code": "530403DBE",
+     "name": "CX Meropa 320 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 575000.0,
+     "retailPrice": 653410.0
+    },
+    {
+     "code": "530404450",
+     "name": "CX Meropa 460 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 60532.0,
+     "retailPrice": 68790.0
+    },
+    {
+     "code": "530404DBE",
+     "name": "CX Meropa 460 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 575000.0,
+     "retailPrice": 653410.0
+    },
+    {
+     "code": "530405450",
+     "name": "CX Meropa 680 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 89920.0,
+     "retailPrice": 102185.0
+    },
+    {
+     "code": "530405DNK",
+     "name": "CX Meropa 680 (200L)",
+     "packSize": 200.0,
+     "packUnit": "L",
+     "wholesalePrice": 817605.0,
+     "retailPrice": 929100.0
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "name": "Caltex Turbine Oils",
+   "items": [
+    {
+     "code": "520010DBE",
+     "name": "CX Regal R&O 32 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 525000.0,
+     "retailPrice": 596000.0
+    },
+    {
+     "code": "520011DBE",
+     "name": "CX Regal R&O 46 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 525000.0,
+     "retailPrice": 596000.0
+    },
+    {
+     "code": "520012DBE",
+     "name": "CX Regal R&O 68 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 525000.0,
+     "retailPrice": 596000.0
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "name": "Caltex Compressor Oils",
+   "items": [
+    {
+     "code": "540585450",
+     "name": "CX Comp Oil EP VDL 32 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 66500.0,
+     "retailPrice": 75500.0
+    },
+    {
+     "code": "540585DBE",
+     "name": "CX Comp Oil EP VDL 32 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 625000.0,
+     "retailPrice": 710200.0
+    },
+    {
+     "code": "540586450",
+     "name": "CX Comp Oil EP VDL 46 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 66500.0,
+     "retailPrice": 75500.0
+    },
+    {
+     "code": "540586DBE",
+     "name": "CX Comp Oil EP VDL 46 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 625000.0,
+     "retailPrice": 710200.0
+    },
+    {
+     "code": "540587450",
+     "name": "CX Comp Oil EP VDL 68 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 66500.0,
+     "retailPrice": 75500.0
+    },
+    {
+     "code": "540587DBE",
+     "name": "CX Comp Oil EP VDL 68 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 625000.0,
+     "retailPrice": 710200.0
+    },
+    {
+     "code": "540588450",
+     "name": "CX Comp Oil EP VDL 100 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 66500.0,
+     "retailPrice": 75500.0
+    },
+    {
+     "code": "540588DBE",
+     "name": "CX Comp Oil EP VDL 100 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 625000.0,
+     "retailPrice": 710200.0
+    },
+    {
+     "code": "540589450",
+     "name": "CX Comp Oil EP VDL 150 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 66500.0,
+     "retailPrice": 75500.0
+    },
+    {
+     "code": "540589DBE",
+     "name": "CX Comp Oil EP VDL 150 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 625000.0,
+     "retailPrice": 710200.0
+    },
+    {
+     "code": "540621450",
+     "name": "CX Cetus VDL 32 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 66500.0,
+     "retailPrice": 75500.0
+    },
+    {
+     "code": "540621DBE",
+     "name": "CX Cetus VDL 32 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 625000.0,
+     "retailPrice": 710200.0
+    },
+    {
+     "code": "540622450",
+     "name": "CX Cetus VDL 46 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 66500.0,
+     "retailPrice": 75500.0
+    },
+    {
+     "code": "540622DBE",
+     "name": "CX Cetus VDL 46 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 625000.0,
+     "retailPrice": 710200.0
+    },
+    {
+     "code": "540623450",
+     "name": "CX Cetus VDL 68 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 66500.0,
+     "retailPrice": 75500.0
+    },
+    {
+     "code": "540623DBE",
+     "name": "CX Cetus VDL 68 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 625000.0,
+     "retailPrice": 710200.0
+    },
+    {
+     "code": "540624450",
+     "name": "CX Cetus VDL 100 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 66500.0,
+     "retailPrice": 75500.0
+    },
+    {
+     "code": "540624DBE",
+     "name": "CX Cetus VDL 100 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 625000.0,
+     "retailPrice": 710200.0
+    },
+    {
+     "code": "540625450",
+     "name": "CX Cetus VDL 150 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 66500.0,
+     "retailPrice": 75500.0
+    },
+    {
+     "code": "540625DBE",
+     "name": "CX Cetus VDL 150 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 625000.0,
+     "retailPrice": 710200.0
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "name": "Caltex Metal Working Fluids (Ready to use)",
+   "items": [
+    {
+     "code": "530731450",
+     "name": "Bright-Cut AH (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 82360.0,
+     "retailPrice": 93595.0
+    },
+    {
+     "code": "530731DEL",
+     "name": "Bright-Cut AH (208L)",
+     "packSize": 208.0,
+     "packUnit": "L",
+     "wholesalePrice": 796005.0,
+     "retailPrice": 904555.0
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "name": "Caltex Metal Working Fluids (Water soluble)",
+   "items": [
+    {
+     "code": "530710450",
+     "name": "CX Aquatex 3180 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 92400.0,
+     "retailPrice": 105000.0
+    },
+    {
+     "code": "530710DEE",
+     "name": "CX Aquatex 3180 (208L)",
+     "packSize": 208.0,
+     "packUnit": "L",
+     "wholesalePrice": 700000.0,
+     "retailPrice": 795450.0
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "name": "Caltex Straight Mineral Circulation System Oil",
+   "items": [
+    {
+     "code": "520098DBE",
+     "name": "CX Regal HH 32 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 525000.0,
+     "retailPrice": 596000.0
+    },
+    {
+     "code": "520093DBE",
+     "name": "CX Regal HH 100 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 525000.0,
+     "retailPrice": 596000.0
+    },
+    {
+     "code": "520089DBE",
+     "name": "CX Regal HH 150 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 525000.0,
+     "retailPrice": 596000.0
+    },
+    {
+     "code": "520092DBE",
+     "name": "CX Regal HH 220 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 525000.0,
+     "retailPrice": 596000.0
+    },
+    {
+     "code": "520097DBE",
+     "name": "CX Regal HH 460 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 525000.0,
+     "retailPrice": 596000.0
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "name": "Way Lubricants",
+   "items": [
+    {
+     "code": "540473450",
+     "name": "CX Way Lubricant X 68 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 89800.0,
+     "retailPrice": 102000.0
+    },
+    {
+     "code": "540473DEE",
+     "name": "CX Way Lubricant X 68 (208L)",
+     "packSize": 208.0,
+     "packUnit": "L",
+     "wholesalePrice": 878888.0,
+     "retailPrice": 998500.0
+    }
+   ]
+  },
+  {
+   "no": 20,
+   "name": "Lanka Pneumatic Tool Lubricants",
+   "items": [
+    {
+     "code": "540555DEL",
+     "name": "CX Aries 150 (208L)",
+     "packSize": 208.0,
+     "packUnit": "L",
+     "wholesalePrice": 762600.0,
+     "retailPrice": 867000.0
+    }
+   ]
+  },
+  {
+   "no": 21,
+   "name": "Caltex Automotive and Industrial Grease",
+   "items": [
+    {
+     "code": "510879SOT",
+     "name": "CX Marfak EP 2 (200g)",
+     "packSize": 200.0,
+     "packUnit": "g",
+     "wholesalePrice": 680.0,
+     "retailPrice": 800.0
+    },
+    {
+     "code": "510879VNE",
+     "name": "CX Marfak EP 2 (500g)",
+     "packSize": 500.0,
+     "packUnit": "g",
+     "wholesalePrice": 1600.0,
+     "retailPrice": 1900.0
+    },
+    {
+     "code": "510879JFL",
+     "name": "CX Marfak EP 2 (16kg)",
+     "packSize": 16.0,
+     "packUnit": "kg",
+     "wholesalePrice": 41000.0,
+     "retailPrice": 51200.0
+    },
+    {
+     "code": "510879FVE",
+     "name": "CX Marfak EP 2 (55kg)",
+     "packSize": 55.0,
+     "packUnit": "kg",
+     "wholesalePrice": 135000.0,
+     "retailPrice": 165000.0
+    },
+    {
+     "code": "510879FOK",
+     "name": "CX Marfak EP 2 (180kg)",
+     "packSize": 180.0,
+     "packUnit": "kg",
+     "wholesalePrice": 420000.0,
+     "retailPrice": 522000.0
+    },
+    {
+     "code": "510880RRF",
+     "name": "CX Marfak EP 3 (1kg)",
+     "packSize": 1.0,
+     "packUnit": "kg",
+     "wholesalePrice": 2800.0,
+     "retailPrice": 3500.0
+    },
+    {
+     "code": "510880JFL",
+     "name": "CX Marfak EP 3 (16kg)",
+     "packSize": 16.0,
+     "packUnit": "kg",
+     "wholesalePrice": 41000.0,
+     "retailPrice": 51200.0
+    },
+    {
+     "code": "510880FVE",
+     "name": "CX Marfak EP 3 (55kg)",
+     "packSize": 55.0,
+     "packUnit": "kg",
+     "wholesalePrice": 135000.0,
+     "retailPrice": 165000.0
+    },
+    {
+     "code": "510880FOK",
+     "name": "CX Marfak EP 3 (180kg)",
+     "packSize": 180.0,
+     "packUnit": "kg",
+     "wholesalePrice": 420000.0,
+     "retailPrice": 522000.0
+    },
+    {
+     "code": "510882VNE",
+     "name": "CX Starplex EP 2 (500g)",
+     "packSize": 500.0,
+     "packUnit": "g",
+     "wholesalePrice": 2000.0,
+     "retailPrice": 2440.0
+    },
+    {
+     "code": "510882JFK",
+     "name": "CX Starplex EP 2 (16kg)",
+     "packSize": 16.0,
+     "packUnit": "kg",
+     "wholesalePrice": 54000.0,
+     "retailPrice": 65850.0
+    },
+    {
+     "code": "510882FOK",
+     "name": "CX Starplex EP 2 (180kg)",
+     "packSize": 180.0,
+     "packUnit": "kg",
+     "wholesalePrice": 550000.0,
+     "retailPrice": 670000.0
+    },
+    {
+     "code": "510807JFK",
+     "name": "CX Starplex EP 3 (16kg)",
+     "packSize": 16.0,
+     "packUnit": "kg",
+     "wholesalePrice": 54000.0,
+     "retailPrice": 65850.0
+    },
+    {
+     "code": "540810JFK",
+     "name": "CX Multifak EP 0 (16kg)",
+     "packSize": 16.0,
+     "packUnit": "kg",
+     "wholesalePrice": 105000.0,
+     "retailPrice": 123000.0
+    },
+    {
+     "code": "540811JFK",
+     "name": "CX Multifak EP 1 (16kg)",
+     "packSize": 16.0,
+     "packUnit": "kg",
+     "wholesalePrice": 90000.0,
+     "retailPrice": 106000.0
+    },
+    {
+     "code": "540812JFK",
+     "name": "CX Multifak EP 2 (16kg)",
+     "packSize": 16.0,
+     "packUnit": "kg",
+     "wholesalePrice": 45510.0,
+     "retailPrice": 56000.0
+    },
+    {
+     "code": "540812FOK",
+     "name": "CX Multifak EP 2 (180kg)",
+     "packSize": 180.0,
+     "packUnit": "kg",
+     "wholesalePrice": 465000.0,
+     "retailPrice": 576000.0
+    },
+    {
+     "code": "540813JFK",
+     "name": "CX Multifak EP 3 (16kg)",
+     "packSize": 16.0,
+     "packUnit": "kg",
+     "wholesalePrice": 45510.0,
+     "retailPrice": 56000.0
+    },
+    {
+     "code": "540813FOK",
+     "name": "CX Multifak EP 3 (180kg)",
+     "packSize": 180.0,
+     "packUnit": "kg",
+     "wholesalePrice": 465000.0,
+     "retailPrice": 576000.0
+    },
+    {
+     "code": "540842VNE",
+     "name": "CH SRI Grs 2 (500g)",
+     "packSize": 500.0,
+     "packUnit": "g",
+     "wholesalePrice": 2580.0,
+     "retailPrice": 3100.0
+    },
+    {
+     "code": "540842JFK",
+     "name": "CH SRI Grs 2 (16kg)",
+     "packSize": 16.0,
+     "packUnit": "kg",
+     "wholesalePrice": 75000.0,
+     "retailPrice": 90000.0
+    },
+    {
+     "code": "510884JFK",
+     "name": "CX Multifak EP 2 M3 (Moly) (16kg)",
+     "packSize": 16.0,
+     "packUnit": "kg",
+     "wholesalePrice": 75000.0,
+     "retailPrice": 112000.0
+    },
+    {
+     "code": "540818JFK",
+     "name": "CX Thermatex EP2 (16kg)",
+     "packSize": 16.0,
+     "packUnit": "kg",
+     "wholesalePrice": 75000.0,
+     "retailPrice": 85000.0
+    },
+    {
+     "code": "540818FOK",
+     "name": "CX Thermatex EP2 (180kg)",
+     "packSize": 180.0,
+     "packUnit": "kg",
+     "wholesalePrice": 750000.0,
+     "retailPrice": 852000.0
+    }
+   ]
+  },
+  {
+   "no": 22,
+   "name": "Caltex Heat Transfer Oils",
+   "items": [
+    {
+     "code": "520086DBE",
+     "name": "CX Regal HTO 32 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 525000.0,
+     "retailPrice": 596000.0
+    },
+    {
+     "code": "520091DBE",
+     "name": "CX Regal HTO 46 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 525000.0,
+     "retailPrice": 596000.0
+    }
+   ]
+  },
+  {
+   "no": 23,
+   "name": "Caltex Open Gears",
+   "items": [
+    {
+     "code": "530437XFE",
+     "name": "CX Crater 5H (40x0.5kg)",
+     "packSize": 20.0,
+     "packUnit": "kg",
+     "wholesalePrice": 85120.0,
+     "retailPrice": 96800.0
+    },
+    {
+     "code": "530433IEE",
+     "name": "CX Crater M (15.9kg)",
+     "packSize": 15.9,
+     "packUnit": "kg",
+     "wholesalePrice": 189940.0,
+     "retailPrice": 215845.0
+    },
+    {
+     "code": "530434IEE",
+     "name": "CX Crater H (15.9kg)",
+     "packSize": 15.9,
+     "packUnit": "kg",
+     "wholesalePrice": 194665.0,
+     "retailPrice": 221215.0
+    }
+   ]
+  },
+  {
+   "no": 24,
+   "name": "Brake & Clutch Fluids",
+   "items": [
+    {
+     "code": "510662UIE",
+     "name": "CX Brake/Clutch Fluid DOT3 (250ml)",
+     "packSize": 250.0,
+     "packUnit": "ml",
+     "wholesalePrice": 1000.0,
+     "retailPrice": 1250.0
+    },
+    {
+     "code": "510662PBE",
+     "name": "CX Brake/Clutch Fluid DOT3 (0.50L)",
+     "packSize": 500.0,
+     "packUnit": "ml",
+     "wholesalePrice": 1800.0,
+     "retailPrice": 2250.0
+    },
+    {
+     "code": "510663UIE",
+     "name": "CX Brake/Clutch Fluid DOT4 (250ml)",
+     "packSize": 250.0,
+     "packUnit": "ml",
+     "wholesalePrice": 1120.0,
+     "retailPrice": 1400.0
+    },
+    {
+     "code": "510663PBE",
+     "name": "CX Brake/Clutch Fluid DOT4 (0.50L)",
+     "packSize": 500.0,
+     "packUnit": "ml",
+     "wholesalePrice": 1975.0,
+     "retailPrice": 2470.0
+    }
+   ]
+  },
+  {
+   "no": 25,
+   "name": "Caltex Automatic Transmission / Power Steering / Fork Lubricant",
+   "items": [
+    {
+     "code": "510134UIE",
+     "name": "CX Texamatic 1888 (250ml)",
+     "packSize": 250.0,
+     "packUnit": "ml",
+     "wholesalePrice": 1260.0,
+     "retailPrice": 1575.0
+    },
+    {
+     "code": "510134PBE",
+     "name": "CX Texamatic 1888 (0.50L)",
+     "packSize": 500.0,
+     "packUnit": "ml",
+     "wholesalePrice": 2168.0,
+     "retailPrice": 2710.0
+    },
+    {
+     "code": "510134NAE",
+     "name": "CX Texamatic 1888 (1L)",
+     "packSize": 1.0,
+     "packUnit": "L",
+     "wholesalePrice": 3707.0,
+     "retailPrice": 4635.0
+    },
+    {
+     "code": "510134393",
+     "name": "CX Texamatic 1888 (4L)",
+     "packSize": 4.0,
+     "packUnit": "L",
+     "wholesalePrice": 13480.0,
+     "retailPrice": 16850.0
+    },
+    {
+     "code": "510134450",
+     "name": "CX Texamatic 1888 (20L)",
+     "packSize": 20.0,
+     "packUnit": "L",
+     "wholesalePrice": 66052.0,
+     "retailPrice": 82565.0
+    },
+    {
+     "code": "510134DBE",
+     "name": "CX Texamatic 1888 (210L)",
+     "packSize": 210.0,
+     "packUnit": "L",
+     "wholesalePrice": 672740.0,
+     "retailPrice": 840925.0
+    }
+   ]
+  }
+ ]
+}

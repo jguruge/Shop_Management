@@ -27,6 +27,7 @@ secrets.json
 .DS_Store
 
 # ─── Runtime artefacts ──────────────────────────────────────────────────────
+storage/
 logs/
 *.log
 TestResults/

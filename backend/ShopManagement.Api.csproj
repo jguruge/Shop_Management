@@ -10,6 +10,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="Anthropic" Version="13.8.0" />
     <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.14" />
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.10" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.14">
@@ -19,7 +20,17 @@
     <PackageReference Include="Microsoft.IdentityModel.JsonWebTokens" Version="8.23.0" />
     <PackageReference Include="Microsoft.OpenApi" Version="2.13.0" />
     <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.3" />
+    <PackageReference Include="PdfPig" Version="0.1.16" />
+    <PackageReference Include="QRCoder" Version="1.8.1" />
+    <PackageReference Include="QuestPDF" Version="2026.9.1" />
     <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.14" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Shop logo used on bills, receipts and report PDFs -->
+    <EmbeddedResource Include="Assets\Branding\*.png" LogicalName="Branding.%(Filename)%(Extension)" />
+    <!-- Filter makers' price lists (vehicle applications), loaded into FilterCatalog on start-up -->
+    <EmbeddedResource Include="Data\Seed\*-filters-*.json;Data\Seed\*.sql" LogicalName="Seed.%(Filename)%(Extension)" />
   </ItemGroup>
 
 </Project>

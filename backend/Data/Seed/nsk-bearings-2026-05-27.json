@@ -1,0 +1,3083 @@
+{
+ "source": "NSK bearing price list 2026-05-27",
+ "brand": "NSK",
+ "category": "Vehicle-SpareParts",
+ "types": [
+  {
+   "no": 1,
+   "name": "Vehicle-Bearings",
+   "items": [
+    {
+     "code": "30BD40T12DDUCG21",
+     "name": "NSK 30BD40T12DDUCG21 A/C bearing",
+     "applications": "NISSAN VANNET, SERINA A/C"
+    },
+    {
+     "code": "30BD5222T1XDDUM6CG",
+     "name": "NSK 30BD5222T1XDDUM6CG A/C bearing",
+     "applications": "113 A/C 2C/CR42 CLUTCH A/C"
+    },
+    {
+     "code": "32BD45-A-1T12DDUFCG21",
+     "name": "NSK 32BD45-A-1T12DDUFCG21 A/C bearing",
+     "applications": null
+    },
+    {
+     "code": "32BD4718T1XDDUM02",
+     "name": "NSK 32BD4718T1XDDUM02 A/C bearing",
+     "applications": null
+    },
+    {
+     "code": "35BD219 A T12DDUKC01/DDUCG01",
+     "name": "NSK 35BD219 A T12DDUKC01/DDUCG01 A/C bearing",
+     "applications": "TOYOTA HIACE AC"
+    },
+    {
+     "code": "35BD219T12VVCG21/DDUCG21",
+     "name": "NSK 35BD219T12VVCG21/DDUCG21 A/C bearing",
+     "applications": "TOYOTA HIACE 113 AC"
+    },
+    {
+     "code": "35BD219T1XDDUK-01",
+     "name": "NSK 35BD219T1XDDUK-01 A/C bearing",
+     "applications": "NISSAN E24 AC"
+    },
+    {
+     "code": "35BD5020T12DDUCG/T1XDDUCM01",
+     "name": "NSK 35BD5020T12DDUCG/T1XDDUCM01 A/C bearing",
+     "applications": "NISSAN-AC E24"
+    },
+    {
+     "code": "35BD5220AT1XDDUM3C01",
+     "name": "NSK 35BD5220AT1XDDUM3C01 A/C bearing",
+     "applications": "A/C BEARING"
+    },
+    {
+     "code": "35BD5222T1XDDUM2CG01//M01",
+     "name": "NSK 35BD5222T1XDDUM2CG01//M01 A/C bearing",
+     "applications": "TOYOTA STARLET, AC"
+    },
+    {
+     "code": "35BD6224-A-T12DDUC01",
+     "name": "NSK 35BD6224-A-T12DDUC01 A/C bearing",
+     "applications": null
+    },
+    {
+     "code": "38BD5417T12DDU28AC01/AT12DDUM6-01",
+     "name": "NSK 38BD5417T12DDU28AC01/AT12DDUM6-01 A/C bearing",
+     "applications": null
+    },
+    {
+     "code": "40BD219T12DDUCG47/VVCG21",
+     "name": "NSK 40BD219T12DDUCG47/VVCG21 A/C bearing",
+     "applications": "TOYOTA COROLLA AC"
+    },
+    {
+     "code": "40BD45T12DDUCG21",
+     "name": "NSK 40BD45T12DDUCG21 A/C bearing",
+     "applications": "A/C BEARING 3L, E24"
+    },
+    {
+     "code": "40BD49T12DDUKCG48S01",
+     "name": "NSK 40BD49T12DDUKCG48S01 A/C bearing",
+     "applications": "CARINA AC"
+    },
+    {
+     "code": "40BD6830T12DDUKCG21",
+     "name": "NSK 40BD6830T12DDUKCG21 A/C bearing",
+     "applications": "JOURNEY A/C"
+    },
+    {
+     "code": "1209K/KC3",
+     "name": "NSK 1209K/KC3 Ball bearing",
+     "applications": "1 1/2\"RAC/CONE"
+    },
+    {
+     "code": "1211KC3/K",
+     "name": "NSK 1211KC3/K Ball bearing",
+     "applications": "2\" RAC & CONE HULLER BEARING"
+    },
+    {
+     "code": "1213K/1213KC3",
+     "name": "NSK 1213K/1213KC3 Ball bearing",
+     "applications": "2.1/4\" RAC&CONE"
+    },
+    {
+     "code": "1215KC3/K",
+     "name": "NSK 1215KC3/K Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "60/22DDUCM",
+     "name": "NSK 60/22DDUCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6000CM/C3E",
+     "name": "NSK 6000CM/C3E Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6000DDUCM/DDUC3E",
+     "name": "NSK 6000DDUCM/DDUC3E Ball bearing",
+     "applications": "MOTOR CYCLE DYNAMO"
+    },
+    {
+     "code": "6000DDUCM/VVCM",
+     "name": "NSK 6000DDUCM/VVCM Ball bearing",
+     "applications": "MOTOR CYCLE DYNAMO"
+    },
+    {
+     "code": "6000CM",
+     "name": "NSK 6000CM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6000ZZ2CM (Poland)",
+     "name": "NSK 6000ZZ2CM Ball bearing (Poland)",
+     "applications": null
+    },
+    {
+     "code": "6000ZZ2CM (Indonesia)",
+     "name": "NSK 6000ZZ2CM Ball bearing (Indonesia)",
+     "applications": null
+    },
+    {
+     "code": "6001CM (Japan)",
+     "name": "NSK 6001CM Ball bearing (Japan)",
+     "applications": "MOTOR CYCLE DYNAMO"
+    },
+    {
+     "code": "6001CM (Poland)",
+     "name": "NSK 6001CM Ball bearing (Poland)",
+     "applications": null
+    },
+    {
+     "code": "6001DDUCM",
+     "name": "NSK 6001DDUCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6001DDUCM/DDUC3E",
+     "name": "NSK 6001DDUCM/DDUC3E Ball bearing",
+     "applications": "MOTOR CYCLE DYNAMO"
+    },
+    {
+     "code": "6001ZZCM (Japan)",
+     "name": "NSK 6001ZZCM Ball bearing (Japan)",
+     "applications": "MOTOR CYCLE DYNAMO"
+    },
+    {
+     "code": "6001ZZCM (Indonesia)",
+     "name": "NSK 6001ZZCM Ball bearing (Indonesia)",
+     "applications": "MOTOR CYCLE DYNAMO"
+    },
+    {
+     "code": "6001ZZCM/ZZC3E",
+     "name": "NSK 6001ZZCM/ZZC3E Ball bearing",
+     "applications": "MOTOR CYCLE DYNAMO"
+    },
+    {
+     "code": "6002CM (Japan)",
+     "name": "NSK 6002CM Ball bearing (Japan)",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6002CM (Poland)",
+     "name": "NSK 6002CM Ball bearing (Poland)",
+     "applications": null
+    },
+    {
+     "code": "6002DDUC3E/6002DDUCM",
+     "name": "NSK 6002DDUC3E/6002DDUCM Ball bearing",
+     "applications": "HIACE,CARAVAN STATER MOTOR"
+    },
+    {
+     "code": "6002DDUC3E/6002DDUCM/VVCM",
+     "name": "NSK 6002DDUC3E/6002DDUCM/VVCM Ball bearing",
+     "applications": "HIACE,CARAVAN STATER MOTOR"
+    },
+    {
+     "code": "6002ZZCM",
+     "name": "NSK 6002ZZCM Ball bearing",
+     "applications": "MOTOR CYCLE DYNAMO"
+    },
+    {
+     "code": "6003CM",
+     "name": "NSK 6003CM Ball bearing",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6003DDUCM",
+     "name": "NSK 6003DDUCM Ball bearing",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6004CM (Japan)",
+     "name": "NSK 6004CM Ball bearing (Japan)",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6004CM (Poland)",
+     "name": "NSK 6004CM Ball bearing (Poland)",
+     "applications": null
+    },
+    {
+     "code": "6004DDUC3E/6004DDUCM",
+     "name": "NSK 6004DDUC3E/6004DDUCM Ball bearing",
+     "applications": "MOTOR CYCLE-NKR/ATLAS ALTERNATER"
+    },
+    {
+     "code": "6004DDUC3E/6004DDUCM/VVCM",
+     "name": "NSK 6004DDUC3E/6004DDUCM/VVCM Ball bearing",
+     "applications": "MOTOR CYCLE-NKR/ATLAS ALTERNATER"
+    },
+    {
+     "code": "6004VVC3E/VVCM",
+     "name": "NSK 6004VVC3E/VVCM Ball bearing",
+     "applications": "MOTOR CYCLE-NKR/ATLAS ALTERNATER"
+    },
+    {
+     "code": "6004ZZCM (Japan)",
+     "name": "NSK 6004ZZCM Ball bearing (Japan)",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6004ZZCM (Poland)",
+     "name": "NSK 6004ZZCM Ball bearing (Poland)",
+     "applications": null
+    },
+    {
+     "code": "6005CM (Japan)",
+     "name": "NSK 6005CM Ball bearing (Japan)",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6005CM (Poland)",
+     "name": "NSK 6005CM Ball bearing (Poland)",
+     "applications": null
+    },
+    {
+     "code": "6005DDUC3E/VVCM",
+     "name": "NSK 6005DDUC3E/VVCM Ball bearing",
+     "applications": "MOTOR CYCLE-NKR/ATLAS ALTERNATER"
+    },
+    {
+     "code": "6005DDUCM",
+     "name": "NSK 6005DDUCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6005ZZCM",
+     "name": "NSK 6005ZZCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6006DDUC3E/6006DDUCM/VVCM",
+     "name": "NSK 6006DDUC3E/6006DDUCM/VVCM Ball bearing",
+     "applications": "KUBOTA TRACTOR HUB"
+    },
+    {
+     "code": "6007DDUCM/DDUC3E",
+     "name": "NSK 6007DDUCM/DDUC3E Ball bearing",
+     "applications": "TRACTOR HUB"
+    },
+    {
+     "code": "6007VVCM",
+     "name": "NSK 6007VVCM Ball bearing",
+     "applications": "TRACTOR FRONT"
+    },
+    {
+     "code": "6007ZZCM",
+     "name": "NSK 6007ZZCM Ball bearing",
+     "applications": "FOUR WHEEL TRACTOR"
+    },
+    {
+     "code": "6007ZZNR*",
+     "name": "NSK 6007ZZNR* Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6008DDUCM/VVC3E/VVCM",
+     "name": "NSK 6008DDUCM/VVC3E/VVCM Ball bearing",
+     "applications": "TRACTOR FRONT"
+    },
+    {
+     "code": "6008ZZCM",
+     "name": "NSK 6008ZZCM Ball bearing",
+     "applications": "BOAT"
+    },
+    {
+     "code": "6009DDUCM",
+     "name": "NSK 6009DDUCM Ball bearing",
+     "applications": "BOAT"
+    },
+    {
+     "code": "6009ZZCM",
+     "name": "NSK 6009ZZCM Ball bearing",
+     "applications": "BOAT"
+    },
+    {
+     "code": "6010CM/6010C3E",
+     "name": "NSK 6010CM/6010C3E Ball bearing",
+     "applications": "MASSEY 240, GEAR BOX"
+    },
+    {
+     "code": "6010DDUCM/VVCM/VVC3E",
+     "name": "NSK 6010DDUCM/VVCM/VVC3E Ball bearing",
+     "applications": "MASSEY 240, GEAR BOX"
+    },
+    {
+     "code": "6010ZZC3E",
+     "name": "NSK 6010ZZC3E Ball bearing",
+     "applications": "MF 240 GEAR BOX"
+    },
+    {
+     "code": "6011CM",
+     "name": "NSK 6011CM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6011DDUCM",
+     "name": "NSK 6011DDUCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6013CM/C3E",
+     "name": "NSK 6013CM/C3E Ball bearing",
+     "applications": "KUBOTA TRACTOR"
+    },
+    {
+     "code": "6013DDUCM/VVCM",
+     "name": "NSK 6013DDUCM/VVCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6014C3E/CM",
+     "name": "NSK 6014C3E/CM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6015C3",
+     "name": "NSK 6015C3 Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "606ZZMC3E",
+     "name": "NSK 606ZZMC3E Ball bearing",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "607DDUCM",
+     "name": "NSK 607DDUCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "607ZZ1MC3E/MC3",
+     "name": "NSK 607ZZ1MC3E/MC3 Ball bearing",
+     "applications": "DOOR BEARING /E24,3L,2L,LH50"
+    },
+    {
+     "code": "608DD1MC3E/608T1XDD1MC3E",
+     "name": "NSK 608DD1MC3E/608T1XDD1MC3E Ball bearing",
+     "applications": "DOOR BEARING LH 50,60"
+    },
+    {
+     "code": "608DDMC3E/608DD1MC3E",
+     "name": "NSK 608DDMC3E/608DD1MC3E Ball bearing",
+     "applications": "DOOR BEARING,LH50,LH30,STARTER"
+    },
+    {
+     "code": "608ZZ1MC3E",
+     "name": "NSK 608ZZ1MC3E Ball bearing",
+     "applications": "MOTOR DOOR BEARING LH 50,60"
+    },
+    {
+     "code": "608ZZCM",
+     "name": "NSK 608ZZCM Ball bearing",
+     "applications": "DOOR BEARING LH 50,60"
+    },
+    {
+     "code": "608ZZMC3E",
+     "name": "NSK 608ZZMC3E Ball bearing",
+     "applications": "DOOR BEARING /E24,3L,2L,LH51"
+    },
+    {
+     "code": "62/22C3 (62/22)",
+     "name": "NSK 62/22C3 (62/22) Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "62/22U",
+     "name": "NSK 62/22U Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "62/28DDUCM",
+     "name": "NSK 62/28DDUCM Ball bearing",
+     "applications": "SUZUKI EVERY FRONT WHEEL HUB"
+    },
+    {
+     "code": "6200DDUC3E/DDUCM",
+     "name": "NSK 6200DDUC3E/DDUCM Ball bearing",
+     "applications": "MOTOR CYCLE,CANTER ATLAS STARTER MOTOR"
+    },
+    {
+     "code": "6200DDUCM",
+     "name": "NSK 6200DDUCM Ball bearing",
+     "applications": "MOTOR CYCLE,CANTER ATLAS STARTER MOTOR"
+    },
+    {
+     "code": "6200DDUCM/DDUC3E",
+     "name": "NSK 6200DDUCM/DDUC3E Ball bearing",
+     "applications": "MOTOR CYCLE,CANTER ATLAS STARTER MOTOR"
+    },
+    {
+     "code": "6200ZZC3E/ZZCM",
+     "name": "NSK 6200ZZC3E/ZZCM Ball bearing",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6200ZZCM",
+     "name": "NSK 6200ZZCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6201CM",
+     "name": "NSK 6201CM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6201DDUCM",
+     "name": "NSK 6201DDUCM Ball bearing",
+     "applications": "MOTOR CYCLE/KUBOTA TRACTOR HIACE"
+    },
+    {
+     "code": "6201DDUCM/6201DDUC3E",
+     "name": "NSK 6201DDUCM/6201DDUC3E Ball bearing",
+     "applications": "MOTOR CYCLE/KUBOTA TRACTOR HIACE"
+    },
+    {
+     "code": "6201DDUCM/6201DDUC3E/VVC3E/VVCM",
+     "name": "NSK 6201DDUCM/6201DDUC3E/VVC3E/VVCM Ball bearing",
+     "applications": "MOTOR CYCLE/KUBOTA TRACTOR HIACE"
+    },
+    {
+     "code": "6201ZZCM (Japan)",
+     "name": "NSK 6201ZZCM Ball bearing (Japan)",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6201ZZCM (Poland)",
+     "name": "NSK 6201ZZCM Ball bearing (Poland)",
+     "applications": null
+    },
+    {
+     "code": "6202CM (Japan)",
+     "name": "NSK 6202CM Ball bearing (Japan)",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6202CM (Poland)",
+     "name": "NSK 6202CM Ball bearing (Poland)",
+     "applications": null
+    },
+    {
+     "code": "6202DDUCM/6202DDUC3E/VVCM",
+     "name": "NSK 6202DDUCM/6202DDUC3E/VVCM Ball bearing",
+     "applications": "MOTOR CYCLE, HIACE, LH102, 51, ALTERNATOR"
+    },
+    {
+     "code": "6202DDUCM/VVCM",
+     "name": "NSK 6202DDUCM/VVCM Ball bearing",
+     "applications": "MOTOR CYCLE/KUBOTA TRACTOR HIACE"
+    },
+    {
+     "code": "6202ZZCM (Poland)",
+     "name": "NSK 6202ZZCM Ball bearing (Poland)",
+     "applications": "MOTOT CYCLE"
+    },
+    {
+     "code": "6202ZZCM (Japan)",
+     "name": "NSK 6202ZZCM Ball bearing (Japan)",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6203CM",
+     "name": "NSK 6203CM Ball bearing",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6203CM/C3E",
+     "name": "NSK 6203CM/C3E Ball bearing",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6203DDUCM",
+     "name": "NSK 6203DDUCM Ball bearing",
+     "applications": "MOTOR CYCLE/WATER PUMP/ELF- FLYWHEEL-GEAR BOX"
+    },
+    {
+     "code": "6203DDUCM/DDUC3E/VVCM",
+     "name": "NSK 6203DDUCM/DDUC3E/VVCM Ball bearing",
+     "applications": "MOTOR CYCLE/WATER PUMP/ELF- FLYWHEEL-GEAR BOX"
+    },
+    {
+     "code": "6203DDUCM/VVC3E/VVCM",
+     "name": "NSK 6203DDUCM/VVC3E/VVCM Ball bearing",
+     "applications": "MOTOR CYCLE/WATER PUMP/ELF- FLYWHEEL-GEAR BOX"
+    },
+    {
+     "code": "6203ZZCM (Poland)",
+     "name": "NSK 6203ZZCM Ball bearing (Poland)",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6203ZZCM (Indonesia)",
+     "name": "NSK 6203ZZCM Ball bearing (Indonesia)",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6203ZZCM/ZZC3E",
+     "name": "NSK 6203ZZCM/ZZC3E Ball bearing",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6204CM (Poland)",
+     "name": "NSK 6204CM Ball bearing (Poland)",
+     "applications": "MOTOR CYCLE/THREEWHEEL"
+    },
+    {
+     "code": "6204CM (Japan)",
+     "name": "NSK 6204CM Ball bearing (Japan)",
+     "applications": "MOTOR CYCLE/THREEWHEEL"
+    },
+    {
+     "code": "6204DDUCM/VVCM (Japan)",
+     "name": "NSK 6204DDUCM/VVCM Ball bearing (Japan)",
+     "applications": "ELF ,CARAVAN ALTERNATOR ,MOTOR CYCLE"
+    },
+    {
+     "code": "6204DDUCM/VVCM (Poland)",
+     "name": "NSK 6204DDUCM/VVCM Ball bearing (Poland)",
+     "applications": "ELF ,CARAVAN ALTERNATOR ,MOTOR CYCLE"
+    },
+    {
+     "code": "6204VVCM",
+     "name": "NSK 6204VVCM Ball bearing",
+     "applications": "ELF ,CARAVAN ALTERNATOR ,MOTOR CYCLE"
+    },
+    {
+     "code": "6204ZZCM",
+     "name": "NSK 6204ZZCM Ball bearing",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6204ZZCM/ZZC3E",
+     "name": "NSK 6204ZZCM/ZZC3E Ball bearing",
+     "applications": "ELF ,CARAVAN ALTERNATOR ,MOTOR CYCLE"
+    },
+    {
+     "code": "6205CM",
+     "name": "NSK 6205CM Ball bearing",
+     "applications": "MOTOR CYCLE /WATER PUMP/BOAT"
+    },
+    {
+     "code": "6205CM/C3E",
+     "name": "NSK 6205CM/C3E Ball bearing",
+     "applications": "MOTOR CYCLE /WATER PUMP/BOAT"
+    },
+    {
+     "code": "6205DDUC3E/VVCM/DDUCM",
+     "name": "NSK 6205DDUC3E/VVCM/DDUCM Ball bearing",
+     "applications": "CARAVAN G/BOX"
+    },
+    {
+     "code": "6205DDUCM/6205DDUC3E/VVCM/VVC3E",
+     "name": "NSK 6205DDUCM/6205DDUC3E/VVCM/VVC3E Ball bearing",
+     "applications": "CARAVAN G/BOX"
+    },
+    {
+     "code": "6205ZZCM (Japan)",
+     "name": "NSK 6205ZZCM Ball bearing (Japan)",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6205ZZCM (Poland)",
+     "name": "NSK 6205ZZCM Ball bearing (Poland)",
+     "applications": null
+    },
+    {
+     "code": "6206CM",
+     "name": "NSK 6206CM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6206CM/6206",
+     "name": "NSK 6206CM/6206 Ball bearing",
+     "applications": "WATER PUMP/KUBOTA ROTARY"
+    },
+    {
+     "code": "6206DDUC3E/DDUCM",
+     "name": "NSK 6206DDUC3E/DDUCM Ball bearing",
+     "applications": "LANCER-REAR WHEEL"
+    },
+    {
+     "code": "6206DDUC3E/VVCM/VVC3E/DDUCM",
+     "name": "NSK 6206DDUC3E/VVCM/VVC3E/DDUCM Ball bearing",
+     "applications": "MITSUBISHI LANCER REAR"
+    },
+    {
+     "code": "6206ZZCM",
+     "name": "NSK 6206ZZCM Ball bearing",
+     "applications": "LANCER REAR WHEEL"
+    },
+    {
+     "code": "6206ZZCM/ZZC3E",
+     "name": "NSK 6206ZZCM/ZZC3E Ball bearing",
+     "applications": "LANCER REAR WHEEL"
+    },
+    {
+     "code": "6207CM/C3E (Japan)",
+     "name": "NSK 6207CM/C3E Ball bearing (Japan)",
+     "applications": "WATER PUMP"
+    },
+    {
+     "code": "6207CM/C3E (Poland)",
+     "name": "NSK 6207CM/C3E Ball bearing (Poland)",
+     "applications": "WATER PUMP"
+    },
+    {
+     "code": "6207DDUCM (Poland)",
+     "name": "NSK 6207DDUCM Ball bearing (Poland)",
+     "applications": "MAZDA REAR WHEEL"
+    },
+    {
+     "code": "6207DDUCM (Korea)",
+     "name": "NSK 6207DDUCM Ball bearing (Korea)",
+     "applications": "MAZDA REAR WHEEL"
+    },
+    {
+     "code": "6207DDUCM/VVCM/DDUC3E",
+     "name": "NSK 6207DDUCM/VVCM/DDUC3E Ball bearing",
+     "applications": "MAZDA REAR WHEEL"
+    },
+    {
+     "code": "6207NRC3/NR",
+     "name": "NSK 6207NRC3/NR Ball bearing",
+     "applications": "CANTER GEAR BOX"
+    },
+    {
+     "code": "6207ZZCM (Japan)",
+     "name": "NSK 6207ZZCM Ball bearing (Japan)",
+     "applications": "LANCER HUB"
+    },
+    {
+     "code": "6207ZZCM (Poland)",
+     "name": "NSK 6207ZZCM Ball bearing (Poland)",
+     "applications": "LANCER HUB"
+    },
+    {
+     "code": "6208CM",
+     "name": "NSK 6208CM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6208CM/C3E",
+     "name": "NSK 6208CM/C3E Ball bearing",
+     "applications": "KUBOTA TRACTOR, K75, AXLE, MASSEY GEAR BOX"
+    },
+    {
+     "code": "6208DDUCM",
+     "name": "NSK 6208DDUCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6208DDUCM/VVCM/VVC3E/DDUC3E",
+     "name": "NSK 6208DDUCM/VVCM/VVC3E/DDUC3E Ball bearing",
+     "applications": "KUBOTA TRACTOR"
+    },
+    {
+     "code": "6208NR",
+     "name": "NSK 6208NR Ball bearing",
+     "applications": "MASSY 135/240,FARGO,JEEP GEARBOX"
+    },
+    {
+     "code": "6208ZZCM (Japan)",
+     "name": "NSK 6208ZZCM Ball bearing (Japan)",
+     "applications": "ROSA REAR WHEEL GEAR BOX"
+    },
+    {
+     "code": "6208ZZCM (Poland)",
+     "name": "NSK 6208ZZCM Ball bearing (Poland)",
+     "applications": "ROSA REAR WHEEL GEAR BOX"
+    },
+    {
+     "code": "6209DDUCM",
+     "name": "NSK 6209DDUCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6209DDUCM/VVC3E",
+     "name": "NSK 6209DDUCM/VVC3E Ball bearing",
+     "applications": "HULLER BEARING"
+    },
+    {
+     "code": "6209ZZCM",
+     "name": "NSK 6209ZZCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6210CM",
+     "name": "NSK 6210CM Ball bearing",
+     "applications": "MASSY 240 GEAR BOX"
+    },
+    {
+     "code": "6210DDUCM",
+     "name": "NSK 6210DDUCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6210DDUCM/VVCM/VVC3E",
+     "name": "NSK 6210DDUCM/VVCM/VVC3E Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6210NR*",
+     "name": "NSK 6210NR* Ball bearing",
+     "applications": "MASSY 240 GEAR BOX"
+    },
+    {
+     "code": "6210ZZCM",
+     "name": "NSK 6210ZZCM Ball bearing",
+     "applications": "MF 240 GEAR BOX"
+    },
+    {
+     "code": "6211CM",
+     "name": "NSK 6211CM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6211DDUCM/VVCM",
+     "name": "NSK 6211DDUCM/VVCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6212CM/C3E",
+     "name": "NSK 6212CM/C3E Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6212DDUC3E/DDUCM",
+     "name": "NSK 6212DDUC3E/DDUCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6213CM",
+     "name": "NSK 6213CM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6214DDUCM",
+     "name": "NSK 6214DDUCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6216ZZCM",
+     "name": "NSK 6216ZZCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6217DDUCM",
+     "name": "NSK 6217DDUCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "628DDMC3E",
+     "name": "NSK 628DDMC3E Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "628ZZMC3E",
+     "name": "NSK 628ZZMC3E Ball bearing",
+     "applications": "DOOR BEARING"
+    },
+    {
+     "code": "629A4ZZ**MC3E",
+     "name": "NSK 629A4ZZ**MC3E Ball bearing",
+     "applications": "DOOR BEARING HIACE,CANTER STATER MOTOR"
+    },
+    {
+     "code": "629A4ZZ*MC3E",
+     "name": "NSK 629A4ZZ*MC3E Ball bearing",
+     "applications": "DOOR BEARING HIACE,CANTER STATER MOTOR"
+    },
+    {
+     "code": "629DDUCM/629A4",
+     "name": "NSK 629DDUCM/629A4 Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "63/22C3",
+     "name": "NSK 63/22C3 Ball bearing",
+     "applications": "PULSAR CRANK BEARING"
+    },
+    {
+     "code": "63/28 (28C3)",
+     "name": "NSK 63/28 (28C3) Ball bearing",
+     "applications": "THREE WHEEL CRANK"
+    },
+    {
+     "code": "6300CM",
+     "name": "NSK 6300CM Ball bearing",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6300DD/6300DDU",
+     "name": "NSK 6300DD/6300DDU Ball bearing",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6300DDUCM/VVCM/DDUC3E",
+     "name": "NSK 6300DDUCM/VVCM/DDUC3E Ball bearing",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6300ZZCM",
+     "name": "NSK 6300ZZCM Ball bearing",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6300ZZCM/6300ZZ",
+     "name": "NSK 6300ZZCM/6300ZZ Ball bearing",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6301CM",
+     "name": "NSK 6301CM Ball bearing",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6301DDUC3/DDUCM",
+     "name": "NSK 6301DDUC3/DDUCM Ball bearing",
+     "applications": "MOTOR CYCLE FROT AXLE"
+    },
+    {
+     "code": "6301DDUC3E/6301DDUCM/VVC3E",
+     "name": "NSK 6301DDUC3E/6301DDUCM/VVC3E Ball bearing",
+     "applications": "MOTOR CYCLE FROT AXLE"
+    },
+    {
+     "code": "6301ZZCM",
+     "name": "NSK 6301ZZCM Ball bearing",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6301ZZCM/ZZC3E",
+     "name": "NSK 6301ZZCM/ZZC3E Ball bearing",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6302DDUCM",
+     "name": "NSK 6302DDUCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6302DDUCM/VVCM",
+     "name": "NSK 6302DDUCM/VVCM Ball bearing",
+     "applications": "MOTOR CYCLE,CANTER,ROSA,HIACE ALTERNATER"
+    },
+    {
+     "code": "6302ZZCM (Japan)",
+     "name": "NSK 6302ZZCM Ball bearing (Japan)",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6302ZZCM (Poland)",
+     "name": "NSK 6302ZZCM Ball bearing (Poland)",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6303CM/C3E (Poland)",
+     "name": "NSK 6303CM/C3E Ball bearing (Poland)",
+     "applications": "KUBOTA TRACTOR GEAR BOX"
+    },
+    {
+     "code": "6303CM/C3E (Japan)",
+     "name": "NSK 6303CM/C3E Ball bearing (Japan)",
+     "applications": "KUBOTA TRACTOR GEAR BOX"
+    },
+    {
+     "code": "6303DDUCM/VVCM",
+     "name": "NSK 6303DDUCM/VVCM Ball bearing",
+     "applications": "TOY HIACE ALTERNATER"
+    },
+    {
+     "code": "6303VVCM/DDUCM",
+     "name": "NSK 6303VVCM/DDUCM Ball bearing",
+     "applications": "MOTOR CYCLE, HIACE ALTERNATOR"
+    },
+    {
+     "code": "6303ZZCM",
+     "name": "NSK 6303ZZCM Ball bearing",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6304 ZZ/ZZC3E",
+     "name": "NSK 6304 ZZ/ZZC3E Ball bearing",
+     "applications": "TOY HIACE ALTERNATER ,KUBOTA TRACTOR,M/CYCLE"
+    },
+    {
+     "code": "6304C3E/CM",
+     "name": "NSK 6304C3E/CM Ball bearing",
+     "applications": "KUBOTA TRACTOR/ MOTOR CYCLE"
+    },
+    {
+     "code": "6304CM/6304C3E",
+     "name": "NSK 6304CM/6304C3E Ball bearing",
+     "applications": "KUBOTA TRACTOR/ MOTOR CYCLE"
+    },
+    {
+     "code": "6304DDUCM/6304VVCM/C3E",
+     "name": "NSK 6304DDUCM/6304VVCM/C3E Ball bearing",
+     "applications": "TOY HIACE ALTERNATER ,KUBOTA TRACTOR,M/CYCLE"
+    },
+    {
+     "code": "6304DDUCM/VVCM",
+     "name": "NSK 6304DDUCM/VVCM Ball bearing",
+     "applications": "TOY HIACE ALTERNATER ,KUBOTA TRACTOR,M/CYCLE"
+    },
+    {
+     "code": "6305CM/C3E (Poland)",
+     "name": "NSK 6305CM/C3E Ball bearing (Poland)",
+     "applications": "MOTOR CYCLE, BOAT, LH50, ALTERNATOR"
+    },
+    {
+     "code": "6305CM/C3E (Japan)",
+     "name": "NSK 6305CM/C3E Ball bearing (Japan)",
+     "applications": "MOTOR CYCLE HIACE ALTERNATOR"
+    },
+    {
+     "code": "6305DDUC3E/6305DDUCM",
+     "name": "NSK 6305DDUC3E/6305DDUCM Ball bearing",
+     "applications": "TOY HIACE ALTERNATER"
+    },
+    {
+     "code": "6305DDUC3E/VVCM",
+     "name": "NSK 6305DDUC3E/VVCM Ball bearing",
+     "applications": "TOY HIACE ALTERNATER"
+    },
+    {
+     "code": "6305NR",
+     "name": "NSK 6305NR Ball bearing",
+     "applications": "GEAR BOX RACER - CAR"
+    },
+    {
+     "code": "6305ZZC3E",
+     "name": "NSK 6305ZZC3E Ball bearing",
+     "applications": "MOTOR CYCLE"
+    },
+    {
+     "code": "6306CM/C3E",
+     "name": "NSK 6306CM/C3E Ball bearing",
+     "applications": "NIS-CARAVAN GEAR BOX,WATER PUMP"
+    },
+    {
+     "code": "6306DDNR",
+     "name": "NSK 6306DDNR Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6306DDUCM",
+     "name": "NSK 6306DDUCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6306DDUCM/VVCM/DDUC3E",
+     "name": "NSK 6306DDUCM/VVCM/DDUC3E Ball bearing",
+     "applications": "NIS-CARAVAN GEAR BOX"
+    },
+    {
+     "code": "6306NRC3/NR",
+     "name": "NSK 6306NRC3/NR Ball bearing",
+     "applications": "MIT-L300,HIACE/COSTER/DYNA/E 24/GEAR BOX"
+    },
+    {
+     "code": "6306ZNR*C3",
+     "name": "NSK 6306ZNR*C3 Ball bearing",
+     "applications": "TOY/LITEACE,TOYOACE GEAR BOX"
+    },
+    {
+     "code": "6307CM (Usa)",
+     "name": "NSK 6307CM Ball bearing (Usa)",
+     "applications": "WATER PUMP"
+    },
+    {
+     "code": "6307CM (Japan)",
+     "name": "NSK 6307CM Ball bearing (Japan)",
+     "applications": "WATER PUMP"
+    },
+    {
+     "code": "6307DDUC3E/DDUCM/VVCM/VVC3E",
+     "name": "NSK 6307DDUC3E/DDUCM/VVCM/VVC3E Ball bearing",
+     "applications": "VANETTE HUB"
+    },
+    {
+     "code": "6307DDUCM",
+     "name": "NSK 6307DDUCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6307DDUNR*",
+     "name": "NSK 6307DDUNR* Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6307NRC3/ZNRC3/NR",
+     "name": "NSK 6307NRC3/ZNRC3/NR Ball bearing",
+     "applications": "MIT-L300,HIACE/COSTER/DYNA/E 24/GEAR BOX"
+    },
+    {
+     "code": "6308CM/C3E",
+     "name": "NSK 6308CM/C3E Ball bearing",
+     "applications": "FUSO, FORD, TRACTOR GEAR BOX"
+    },
+    {
+     "code": "6308DDUCM",
+     "name": "NSK 6308DDUCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6308DDUCM/VVCM/DDUC3E",
+     "name": "NSK 6308DDUCM/VVCM/DDUC3E Ball bearing",
+     "applications": "TOY-HIACE,DYNA,HILUX,REAR WHEEL"
+    },
+    {
+     "code": "6308NR/NRC3",
+     "name": "NSK 6308NR/NRC3 Ball bearing",
+     "applications": "MIT-CANTER ,ROSA,ELF 350, GEAR BOX"
+    },
+    {
+     "code": "6308ZZCM",
+     "name": "NSK 6308ZZCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6309CM/C3",
+     "name": "NSK 6309CM/C3 Ball bearing",
+     "applications": "YANMAR CRANK"
+    },
+    {
+     "code": "6309DDUCM/VVCM",
+     "name": "NSK 6309DDUCM/VVCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6309DDUNR*",
+     "name": "NSK 6309DDUNR* Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6309ZZCM",
+     "name": "NSK 6309ZZCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6310C3E",
+     "name": "NSK 6310C3E Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6310DDUC3E",
+     "name": "NSK 6310DDUC3E Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6311DDUC3E",
+     "name": "NSK 6311DDUC3E Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6313DDUC3E",
+     "name": "NSK 6313DDUC3E Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "635ZZ1MC3",
+     "name": "NSK 635ZZ1MC3 Ball bearing",
+     "applications": "DOOR BEARING"
+    },
+    {
+     "code": "638ZZ1MC3",
+     "name": "NSK 638ZZ1MC3 Ball bearing",
+     "applications": "DOOR BEARING"
+    },
+    {
+     "code": "6800DD",
+     "name": "NSK 6800DD Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6800ZZCM",
+     "name": "NSK 6800ZZCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6800ZZ",
+     "name": "NSK 6800ZZ Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6804ZZCM",
+     "name": "NSK 6804ZZCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6805DD",
+     "name": "NSK 6805DD Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "69/22",
+     "name": "NSK 69/22 Ball bearing",
+     "applications": "MOTOR CYCLE CRANK"
+    },
+    {
+     "code": "6901DD/DDC3E/VVCM/VVC3",
+     "name": "NSK 6901DD/DDC3E/VVCM/VVC3 Ball bearing",
+     "applications": "ALTERNATOR"
+    },
+    {
+     "code": "6901DD1/DD1C3",
+     "name": "NSK 6901DD1/DD1C3 Ball bearing",
+     "applications": "ALTERNATOR"
+    },
+    {
+     "code": "6902DD/VVCM",
+     "name": "NSK 6902DD/VVCM Ball bearing",
+     "applications": "ALTERNATOR,MOTOR CYCLE CRANK"
+    },
+    {
+     "code": "6903DDUCM/VVC3E",
+     "name": "NSK 6903DDUCM/VVC3E Ball bearing",
+     "applications": "ALTERNATOR"
+    },
+    {
+     "code": "6903ZZCM",
+     "name": "NSK 6903ZZCM Ball bearing",
+     "applications": "ALTERNATOR,MOTOR CYCLE CRANK/FARGO S/MOTOR"
+    },
+    {
+     "code": "6904DDUC3/VVCM/DDUCM",
+     "name": "NSK 6904DDUC3/VVCM/DDUCM Ball bearing",
+     "applications": "ROSA STEERING / ATLAS S/M ALTERNATOR"
+    },
+    {
+     "code": "6905DDUCM/VVCM",
+     "name": "NSK 6905DDUCM/VVCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6905ZZCM",
+     "name": "NSK 6905ZZCM Ball bearing",
+     "applications": "ALTERNATOR-NKR"
+    },
+    {
+     "code": "6906VVCM/DDUC3",
+     "name": "NSK 6906VVCM/DDUC3 Ball bearing",
+     "applications": "ALTERNATOR"
+    },
+    {
+     "code": "6906ZZCM",
+     "name": "NSK 6906ZZCM Ball bearing",
+     "applications": "ALTERNATOR-NKR"
+    },
+    {
+     "code": "6908DDUCM/VVCM",
+     "name": "NSK 6908DDUCM/VVCM Ball bearing",
+     "applications": "TOYOTA ACE"
+    },
+    {
+     "code": "6909DDUCM/VVCM",
+     "name": "NSK 6909DDUCM/VVCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "6911DDU/VVCM",
+     "name": "NSK 6911DDU/VVCM Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "692ZZMC3E/692AT12",
+     "name": "NSK 692ZZMC3E/692AT12 Ball bearing",
+     "applications": "DOOR BEARING"
+    },
+    {
+     "code": "696T12ZZ",
+     "name": "NSK 696T12ZZ Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "696ZZ1MC3E/696T12ZZ1MC3E",
+     "name": "NSK 696ZZ1MC3E/696T12ZZ1MC3E Ball bearing",
+     "applications": "DOOR BEARING"
+    },
+    {
+     "code": "698ZZ1MC3",
+     "name": "NSK 698ZZ1MC3 Ball bearing",
+     "applications": "DOOR BEARING"
+    },
+    {
+     "code": "698ZZMC3E",
+     "name": "NSK 698ZZMC3E Ball bearing",
+     "applications": "DOOR BEARING"
+    },
+    {
+     "code": "699T1XZZ1MC3E",
+     "name": "NSK 699T1XZZ1MC3E Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "699ZZ1MC3E",
+     "name": "NSK 699ZZ1MC3E Ball bearing",
+     "applications": "DOOR BEARING"
+    },
+    {
+     "code": "7308BW",
+     "name": "NSK 7308BW Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "B10-50T12DDNCXCG1-01",
+     "name": "NSK B10-50T12DDNCXCG1-01 Ball bearing",
+     "applications": "NISSAN B 14/15 ALTERNATOR"
+    },
+    {
+     "code": "B15 86AT1XDDG3 WG01",
+     "name": "NSK B15 86AT1XDDG3 WG01 Ball bearing",
+     "applications": "TOYOTA HIACE ALTERNATOR"
+    },
+    {
+     "code": "B15-69T12DDWNCXCM/VVNCXCE",
+     "name": "NSK B15-69T12DDWNCXCM/VVNCXCE Ball bearing",
+     "applications": "ALTERNATOR DOLPIN 3L"
+    },
+    {
+     "code": "B15-70AT1XGRZZ1C4*01/GRDDG6C",
+     "name": "NSK B15-70AT1XGRZZ1C4*01/GRDDG6C Ball bearing",
+     "applications": "ALTERNATOR"
+    },
+    {
+     "code": "B16-8BC4**",
+     "name": "NSK B16-8BC4** Ball bearing",
+     "applications": "ELF - FLY WHEEL"
+    },
+    {
+     "code": "B17-102A-A-1T1X-02",
+     "name": "NSK B17-102A-A-1T1X-02 Ball bearing",
+     "applications": "L 400 ALTERNATOR"
+    },
+    {
+     "code": "B17-102AT1XDDG3",
+     "name": "NSK B17-102AT1XDDG3 Ball bearing",
+     "applications": "MITSUBISHI L300, L400 ALTERNATOR"
+    },
+    {
+     "code": "B17-114DDWAXC4",
+     "name": "NSK B17-114DDWAXC4 Ball bearing",
+     "applications": "4HF1FLY WHEEL & ALTERNATOR"
+    },
+    {
+     "code": "B18Z-1B1C3**",
+     "name": "NSK B18Z-1B1C3** Ball bearing",
+     "applications": "HIACE STEERING"
+    },
+    {
+     "code": "B20-151T1XDDWCM",
+     "name": "NSK B20-151T1XDDWCM Ball bearing",
+     "applications": "4HFI NEW ALTERNATER"
+    },
+    {
+     "code": "B22-19C3**UR",
+     "name": "NSK B22-19C3**UR Ball bearing",
+     "applications": "CARAVAN GEAR BOX E24"
+    },
+    {
+     "code": "B30-126NR*C3",
+     "name": "NSK B30-126NR*C3 Ball bearing",
+     "applications": "HIACE GEAR BOX"
+    },
+    {
+     "code": "B32-10C5",
+     "name": "NSK B32-10C5 Ball bearing",
+     "applications": "B310,B211 SUNNY REAR WHEEL- VANETTE"
+    },
+    {
+     "code": "B35-53AAC4**",
+     "name": "NSK B35-53AAC4** Ball bearing",
+     "applications": "TOYOTA 1C, 2C REAR HUB"
+    },
+    {
+     "code": "B8-80CG120",
+     "name": "NSK B8-80CG120 Ball bearing",
+     "applications": "TOYOTA 113 DOOR"
+    },
+    {
+     "code": "B8-85T12DDNCXMC3E",
+     "name": "NSK B8-85T12DDNCXMC3E Ball bearing",
+     "applications": "NISSAN B 310 ALTERNATOR"
+    },
+    {
+     "code": "NJ2208W",
+     "name": "NSK NJ2208W Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "NU309EW",
+     "name": "NSK NU309EW Ball bearing",
+     "applications": null
+    },
+    {
+     "code": "O25-3-A-C3**SAU32",
+     "name": "NSK O25-3-A-C3**SAU32 Ball bearing",
+     "applications": "TOYOTA 3L"
+    },
+    {
+     "code": "24TK308B2",
+     "name": "NSK 24TK308B2 Clutch bearing",
+     "applications": "MITSUBISHI LANCER T120"
+    },
+    {
+     "code": "33TKD03",
+     "name": "NSK 33TKD03 Clutch bearing",
+     "applications": "Toyota Corolla-KE20/KE30/50"
+    },
+    {
+     "code": "38TKA2801A",
+     "name": "NSK 38TKA2801A Clutch bearing",
+     "applications": "NISSAN MARCH K 10"
+    },
+    {
+     "code": "40TKD07",
+     "name": "NSK 40TKD07 Clutch bearing",
+     "applications": "TOYOTA HIACE CLUTCH"
+    },
+    {
+     "code": "44TKB2803",
+     "name": "NSK 44TKB2803 Clutch bearing",
+     "applications": "MITSUBISHI MINI CAB, HIJET"
+    },
+    {
+     "code": "44TKB2805BR/R",
+     "name": "NSK 44TKB2805BR/R Clutch bearing",
+     "applications": "MIT MINICAB/DAH-HIJET"
+    },
+    {
+     "code": "44TKB2806A",
+     "name": "NSK 44TKB2806A Clutch bearing",
+     "applications": "MITSUBISHI-HIJET/MINICAB"
+    },
+    {
+     "code": "44TKZ2801B1R/F",
+     "name": "NSK 44TKZ2801B1R/F Clutch bearing",
+     "applications": "VIVA ELIGHT CLUTCH"
+    },
+    {
+     "code": "45TKD07",
+     "name": "NSK 45TKD07 Clutch bearing",
+     "applications": "TOYOTA LH30/50/60 CLUTCH"
+    },
+    {
+     "code": "45TNK20A",
+     "name": "NSK 45TNK20A Clutch bearing",
+     "applications": "MITSUBISHI JEEP CLUTCH"
+    },
+    {
+     "code": "47TKB2901B",
+     "name": "NSK 47TKB2901B Clutch bearing",
+     "applications": null
+    },
+    {
+     "code": "47TKB3001A/3001",
+     "name": "NSK 47TKB3001A/3001 Clutch bearing",
+     "applications": "SUZUKI MARUTI 800 CLUTCH"
+    },
+    {
+     "code": "47TKB3101A/TKX/AU430",
+     "name": "NSK 47TKB3101A/TKX/AU430 Clutch bearing",
+     "applications": "HONDA CIVIC EE1, 2, DA14A, 15A"
+    },
+    {
+     "code": "48TKA3201",
+     "name": "NSK 48TKA3201 Clutch bearing",
+     "applications": "MITSUBISHI LANCER,GALANT,C 11 CLUTCH"
+    },
+    {
+     "code": "48TKA3210",
+     "name": "NSK 48TKA3210 Clutch bearing",
+     "applications": "MITSUBISHI LANCER L200, L300"
+    },
+    {
+     "code": "48TKA3211B",
+     "name": "NSK 48TKA3211B Clutch bearing",
+     "applications": "ISUZU CLUTCH"
+    },
+    {
+     "code": "48TKA3214",
+     "name": "NSK 48TKA3214 Clutch bearing",
+     "applications": "ISUZU NPR 52, ELF 250, NKR, FARGO CLUTCH"
+    },
+    {
+     "code": "48TKA3301",
+     "name": "NSK 48TKA3301 Clutch bearing",
+     "applications": "NIS-B12,15 CLUTCH"
+    },
+    {
+     "code": "48TKB3204R",
+     "name": "NSK 48TKB3204R Clutch bearing",
+     "applications": "ISUZU 4JG2, KB CAB TOOPER CLUTCH"
+    },
+    {
+     "code": "48TKB3302A",
+     "name": "NSK 48TKB3302A Clutch bearing",
+     "applications": "NIS-B12/13/14 1500CC CD 17 CLUTCH"
+    },
+    {
+     "code": "48TKC4202",
+     "name": "NSK 48TKC4202 Clutch bearing",
+     "applications": "ISUZU 4JB1 CLUTCH"
+    },
+    {
+     "code": "50TKA3303",
+     "name": "NSK 50TKA3303 Clutch bearing",
+     "applications": "NIS-CHERRY VANETTE CLUTCH"
+    },
+    {
+     "code": "50TKA3305R",
+     "name": "NSK 50TKA3305R Clutch bearing",
+     "applications": "TOY-CARINAAT150 EP82 CLUTCH"
+    },
+    {
+     "code": "50TKB3501BR",
+     "name": "NSK 50TKB3501BR Clutch bearing",
+     "applications": "TOYOTA 113/ ISUZU 4JB1 CLUTCH"
+    },
+    {
+     "code": "50TKB3504B1R/RA1",
+     "name": "NSK 50TKB3504B1R/RA1 Clutch bearing",
+     "applications": "TOYO- 1C/2C CLUTCH"
+    },
+    {
+     "code": "50TKB3505B1R",
+     "name": "NSK 50TKB3505B1R Clutch bearing",
+     "applications": "TOY 3L/5L D/CAB CLUTCH"
+    },
+    {
+     "code": "50TKZ3301FR",
+     "name": "NSK 50TKZ3301FR Clutch bearing",
+     "applications": "AE100/107/3F 1500CC CLUTCH"
+    },
+    {
+     "code": "50TKZ3502R",
+     "name": "NSK 50TKZ3502R Clutch bearing",
+     "applications": null
+    },
+    {
+     "code": "50TKZ3503RA",
+     "name": "NSK 50TKZ3503RA Clutch bearing",
+     "applications": "VOGO 2WD HUB"
+    },
+    {
+     "code": "54TKA3501",
+     "name": "NSK 54TKA3501 Clutch bearing",
+     "applications": "ISU- NKR,NPR,55,57,ELF250,150,NHR,CLUTCH"
+    },
+    {
+     "code": "54TKB3604A",
+     "name": "NSK 54TKB3604A Clutch bearing",
+     "applications": "MAZDA RF, R2"
+    },
+    {
+     "code": "54TKZ3501AR",
+     "name": "NSK 54TKZ3501AR Clutch bearing",
+     "applications": null
+    },
+    {
+     "code": "58TKA3703B",
+     "name": "NSK 58TKA3703B Clutch bearing",
+     "applications": "MIT- ROSA CLUTCH - 4D32, 33"
+    },
+    {
+     "code": "58TKB3505A2RA",
+     "name": "NSK 58TKB3505A2RA Clutch bearing",
+     "applications": "TOYOTA 5L CLUTCH"
+    },
+    {
+     "code": "58TKZ3504A3RA",
+     "name": "NSK 58TKZ3504A3RA Clutch bearing",
+     "applications": "VIGO CAB KDH VAGON"
+    },
+    {
+     "code": "ZA 58TKZ3504 A3RA LB",
+     "name": "NSK ZA 58TKZ3504 A3RA LB Clutch bearing",
+     "applications": "TOY,VIGO CAB,KDH"
+    },
+    {
+     "code": "58TKZ3701A",
+     "name": "NSK 58TKZ3701A Clutch bearing",
+     "applications": "ISIZU NHR CLUTCH"
+    },
+    {
+     "code": "60TKB3502R/60TKZ3502AR",
+     "name": "NSK 60TKB3502R/60TKZ3502AR Clutch bearing",
+     "applications": "TOY COROLLA CE100/110 CLUTCH"
+    },
+    {
+     "code": "60TKB3506R",
+     "name": "NSK 60TKB3506R Clutch bearing",
+     "applications": "TOYOTA CT 170/171/CORONA COSTER CLUTC"
+    },
+    {
+     "code": "60TKZ3503R",
+     "name": "NSK 60TKZ3503R Clutch bearing",
+     "applications": "ISUZU CLUTCH BEARING"
+    },
+    {
+     "code": "62TKA3309",
+     "name": "NSK 62TKA3309 Clutch bearing",
+     "applications": "NISSAN PULSAR, B11, B15, N16, CD20 CLUTCH"
+    },
+    {
+     "code": "62TKA3310",
+     "name": "NSK 62TKA3310 Clutch bearing",
+     "applications": "NIS-B12/11 1500CC CD 17 CLUTCH"
+    },
+    {
+     "code": "62TKB3304A",
+     "name": "NSK 62TKB3304A Clutch bearing",
+     "applications": "N16 B11"
+    },
+    {
+     "code": "65TNK20",
+     "name": "NSK 65TNK20 Clutch bearing",
+     "applications": "MITSUBISHI CLUTCH"
+    },
+    {
+     "code": "68TKB3505A2RA",
+     "name": "NSK 68TKB3505A2RA Clutch bearing",
+     "applications": null
+    },
+    {
+     "code": "68TKB3506A2R",
+     "name": "NSK 68TKB3506A2R Clutch bearing",
+     "applications": "DYNA CLUTCH RACER 14B"
+    },
+    {
+     "code": "68TKB3803RA",
+     "name": "NSK 68TKB3803RA Clutch bearing",
+     "applications": "TOY - 14B, 15B CLUTCH"
+    },
+    {
+     "code": "68TKB4701B",
+     "name": "NSK 68TKB4701B Clutch bearing",
+     "applications": "MITSUBISHI FUSO CLUTCH"
+    },
+    {
+     "code": "68TKL4001R",
+     "name": "NSK 68TKL4001R Clutch bearing",
+     "applications": "HINO CLUTCH"
+    },
+    {
+     "code": "68TKZ4401",
+     "name": "NSK 68TKZ4401 Clutch bearing",
+     "applications": "MAZDA TITAN CLUTCH"
+    },
+    {
+     "code": "78TKC5401",
+     "name": "NSK 78TKC5401 Clutch bearing",
+     "applications": "ISUZU NPR CLUTCH"
+    },
+    {
+     "code": "78TKL4001AR",
+     "name": "NSK 78TKL4001AR Clutch bearing",
+     "applications": "ISUZU 4HF1, NPR CLUTCH"
+    },
+    {
+     "code": "78TKL4801R",
+     "name": "NSK 78TKL4801R Clutch bearing",
+     "applications": "ISUZU, NKR, 4HF1"
+    },
+    {
+     "code": "81TKL4801",
+     "name": "NSK 81TKL4801 Clutch bearing",
+     "applications": "ISUZU CLUTCH BEARING 6HL"
+    },
+    {
+     "code": "81TKL4802",
+     "name": "NSK 81TKL4802 Clutch bearing",
+     "applications": "ISUZU JOURNEY FORWARD CLUTCH"
+    },
+    {
+     "code": "TK40-16A",
+     "name": "NSK TK40-16A Clutch bearing",
+     "applications": "TOYOTA AE 71 CORONA DAIHTSU DELTA"
+    },
+    {
+     "code": "TK40-4A",
+     "name": "NSK TK40-4A Clutch bearing",
+     "applications": "NISSAN VANETTE LD20/D 21 CLUTCH"
+    },
+    {
+     "code": "TK45-4",
+     "name": "NSK TK45-4 Clutch bearing",
+     "applications": "ELF 250 CLUTH"
+    },
+    {
+     "code": "TK45-4B",
+     "name": "NSK TK45-4B Clutch bearing",
+     "applications": "ELF 250 CLUTH"
+    },
+    {
+     "code": "TK45-4E",
+     "name": "NSK TK45-4E Clutch bearing",
+     "applications": "ELF 350, CLUTCH"
+    },
+    {
+     "code": "TK55-1A1",
+     "name": "NSK TK55-1A1 Clutch bearing",
+     "applications": "ISUZU FORWARD TXD CLUTCH"
+    },
+    {
+     "code": "TK55-1B",
+     "name": "NSK TK55-1B Clutch bearing",
+     "applications": "MAZDA TITAN, TOYOTA DYNA CLUTCH"
+    },
+    {
+     "code": "TK70-1A1",
+     "name": "NSK TK70-1A1 Clutch bearing",
+     "applications": "ISUZU FORWARD 6 QH1"
+    },
+    {
+     "code": "28TAG12/28TAG12D",
+     "name": "NSK 28TAG12/28TAG12D Gear box bearing",
+     "applications": null
+    },
+    {
+     "code": "28TAG12E",
+     "name": "NSK 28TAG12E Gear box bearing",
+     "applications": "ROSA,CANTER,4D31-KING PIN"
+    },
+    {
+     "code": "30TM11NC3XXUR/NC3",
+     "name": "NSK 30TM11NC3XXUR/NC3 Gear box bearing",
+     "applications": "TOYOTA COROLLA, LH 30 GEAR BOX"
+    },
+    {
+     "code": "32TM03NXC3**UR",
+     "name": "NSK 32TM03NXC3**UR Gear box bearing",
+     "applications": "COROLLA,HIACE,LITEACE LH60- GEAR BOX"
+    },
+    {
+     "code": "35TM11-A-NC3",
+     "name": "NSK 35TM11-A-NC3 Gear box bearing",
+     "applications": "ISUZU 4HF1 GEAR BOX"
+    },
+    {
+     "code": "40TM02NXR*C4",
+     "name": "NSK 40TM02NXR*C4 Gear box bearing",
+     "applications": "ISUZU 4HF1 GEAR BOX"
+    },
+    {
+     "code": "40TM05NXRX*C3**UBU1",
+     "name": "NSK 40TM05NXRX*C3**UBU1 Gear box bearing",
+     "applications": "ISUZU 4HF1 GEAR BOX"
+    },
+    {
+     "code": "6309NR*/NRC3",
+     "name": "NSK 6309NR*/NRC3 Gear box bearing",
+     "applications": null
+    },
+    {
+     "code": "B30-127AC3**UR",
+     "name": "NSK B30-127AC3**UR Gear box bearing",
+     "applications": "TOYOTA HIACE"
+    },
+    {
+     "code": "BL208",
+     "name": "NSK BL208 Gear box bearing",
+     "applications": "KUBOTA"
+    },
+    {
+     "code": "BL208Z",
+     "name": "NSK BL208Z Gear box bearing",
+     "applications": "KUBOTA"
+    },
+    {
+     "code": "NF209W",
+     "name": "NSK NF209W Gear box bearing",
+     "applications": "YANMAR TRACTOR CRANK"
+    },
+    {
+     "code": "NF308WC3/W",
+     "name": "NSK NF308WC3/W Gear box bearing",
+     "applications": "MASSY TRACTOR"
+    },
+    {
+     "code": "NF309WC3/309W",
+     "name": "NSK NF309WC3/309W Gear box bearing",
+     "applications": "KUBOTA TRACTOR"
+    },
+    {
+     "code": "NJ-206EW",
+     "name": "NSK NJ-206EW Gear box bearing",
+     "applications": "KUBOTA TRACTOR"
+    },
+    {
+     "code": "NJ-305EW",
+     "name": "NSK NJ-305EW Gear box bearing",
+     "applications": null
+    },
+    {
+     "code": "NJ305EWC3",
+     "name": "NSK NJ305EWC3 Gear box bearing",
+     "applications": "KUBOTA TRACTORS"
+    },
+    {
+     "code": "NJ-306EW",
+     "name": "NSK NJ-306EW Gear box bearing",
+     "applications": null
+    },
+    {
+     "code": "NUPK309A 1NR C3 01",
+     "name": "NSK NUPK309A 1NR C3 01 Gear box bearing",
+     "applications": "MASSEY PINION"
+    },
+    {
+     "code": "NUPK310-A-1NR*C3 01",
+     "name": "NSK NUPK310-A-1NR*C3 01 Gear box bearing",
+     "applications": "MASSEY TRACTOR"
+    },
+    {
+     "code": "O25-5AC3",
+     "name": "NSK O25-5AC3 Gear box bearing",
+     "applications": "TOYOTA LH 50 GEAR BOX"
+    },
+    {
+     "code": "O25-5DNC3",
+     "name": "NSK O25-5DNC3 Gear box bearing",
+     "applications": "TOYOTA LH 50 GEAR BOX"
+    },
+    {
+     "code": "O25-5NRC3",
+     "name": "NSK O25-5NRC3 Gear box bearing",
+     "applications": "TOYOTA LH 50 GEAR BOX"
+    },
+    {
+     "code": "TM307NRC3",
+     "name": "NSK TM307NRC3 Gear box bearing",
+     "applications": "ISUZU ELF GEAR BOX"
+    },
+    {
+     "code": "TM308NRC3",
+     "name": "NSK TM308NRC3 Gear box bearing",
+     "applications": "ISUZU ELF GEAR BOX"
+    },
+    {
+     "code": "TM309NRC3",
+     "name": "NSK TM309NRC3 Gear box bearing",
+     "applications": "MITSUBISHI GEAR BOX"
+    },
+    {
+     "code": "UV25-4A",
+     "name": "NSK UV25-4A Gear box bearing",
+     "applications": "ISUZU TXD GEAR BOX"
+    },
+    {
+     "code": "VP31-1NXR",
+     "name": "NSK VP31-1NXR Gear box bearing",
+     "applications": "HIACE - GEAR BOX"
+    },
+    {
+     "code": "VP31-3NXR**",
+     "name": "NSK VP31-3NXR** Gear box bearing",
+     "applications": "HIACE - GEAR BOX"
+    },
+    {
+     "code": "20BSW01*",
+     "name": "NSK 20BSW01* Hub bearing",
+     "applications": "TOYOTA RV4"
+    },
+    {
+     "code": "25BWD01E-JB-5CA01",
+     "name": "NSK 25BWD01E-JB-5CA01 Hub bearing",
+     "applications": "TOYOTA AE90, AE80, REAR HUB"
+    },
+    {
+     "code": "27KWD02G3CA10",
+     "name": "NSK 27KWD02G3CA10 Hub bearing",
+     "applications": "NISSAN SUNNY, PULSAR REAR WHEEL BEARING"
+    },
+    {
+     "code": "28BWD01ACA60**",
+     "name": "NSK 28BWD01ACA60** Hub bearing",
+     "applications": "TOYOTA COROLLA AE90/AE80 REAR WHEEL"
+    },
+    {
+     "code": "28BWD03ACA51**",
+     "name": "NSK 28BWD03ACA51** Hub bearing",
+     "applications": "ISUZU JOURNEY/ELF-STEERING"
+    },
+    {
+     "code": "28BWD05ACA30**SA**",
+     "name": "NSK 28BWD05ACA30**SA** Hub bearing",
+     "applications": "SUZUKI SWIFT HUB"
+    },
+    {
+     "code": "28BWK12Y2CP4",
+     "name": "NSK 28BWK12Y2CP4 Hub bearing",
+     "applications": "TOYOTA AE110 REAR WHEEL HUB"
+    },
+    {
+     "code": "28BWK15JY2CA13**01",
+     "name": "NSK 28BWK15JY2CA13**01 Hub bearing",
+     "applications": "SUZUKI-EVERY-SWIFT- REAR HUB"
+    },
+    {
+     "code": "28KW01-A-GA5SA**",
+     "name": "NSK 28KW01-A-GA5SA** Hub bearing",
+     "applications": "C11 FRONT"
+    },
+    {
+     "code": "28KW02G5SA",
+     "name": "NSK 28KW02G5SA Hub bearing",
+     "applications": "C11 FRONT"
+    },
+    {
+     "code": "28KW03A",
+     "name": "NSK 28KW03A Hub bearing",
+     "applications": "C11 F"
+    },
+    {
+     "code": "30BWD01A-A-CA8-01",
+     "name": "NSK 30BWD01A-A-CA8-01 Hub bearing",
+     "applications": null
+    },
+    {
+     "code": "30BWD10ACA36**",
+     "name": "NSK 30BWD10ACA36** Hub bearing",
+     "applications": "TOYOTA AVANCER"
+    },
+    {
+     "code": "30BWK10-G-3-Y--01",
+     "name": "NSK 30BWK10-G-3-Y--01 Hub bearing",
+     "applications": "TOYOTA COROLLA R/W-HUB R"
+    },
+    {
+     "code": "32BW01ACG38**",
+     "name": "NSK 32BW01ACG38** Hub bearing",
+     "applications": null
+    },
+    {
+     "code": "35BW08C4**SA**",
+     "name": "NSK 35BW08C4**SA** Hub bearing",
+     "applications": null
+    },
+    {
+     "code": "35BW10EG3CG301",
+     "name": "NSK 35BW10EG3CG301 Hub bearing",
+     "applications": "TOY-CR41 REAR HUB"
+    },
+    {
+     "code": "35BWD07ACA108/123",
+     "name": "NSK 35BWD07ACA108/123 Hub bearing",
+     "applications": "CAB STARLET FRONT"
+    },
+    {
+     "code": "35BWD10BCA36/01",
+     "name": "NSK 35BWD10BCA36/01 Hub bearing",
+     "applications": "TOY-CR41 FRONT HUB"
+    },
+    {
+     "code": "35BWD16 JB 5CA01",
+     "name": "NSK 35BWD16 JB 5CA01 Hub bearing",
+     "applications": "NISSAN K11 HUB"
+    },
+    {
+     "code": "38BWD01A1-A--04/06/05",
+     "name": "NSK 38BWD01A1-A--04/06/05 Hub bearing",
+     "applications": "NISSAN B15, B14, HUB"
+    },
+    {
+     "code": "38BWD01A1ACA/01",
+     "name": "NSK 38BWD01A1ACA/01 Hub bearing",
+     "applications": "NISSAN B13, B14, STEERING HUB"
+    },
+    {
+     "code": "38BWD04CA60",
+     "name": "NSK 38BWD04CA60 Hub bearing",
+     "applications": "NISSAN SERINA CD 20 HUB BEARING"
+    },
+    {
+     "code": "38BWD06D1ACA01/CA10",
+     "name": "NSK 38BWD06D1ACA01/CA10 Hub bearing",
+     "applications": "NIS-B 12,13 FRONT HUB"
+    },
+    {
+     "code": "38BWD09ACA120",
+     "name": "NSK 38BWD09ACA120 Hub bearing",
+     "applications": "B13, COROLLA 2E (F)"
+    },
+    {
+     "code": "38BWD12CA133 (England)",
+     "name": "NSK 38BWD12CA133 Hub bearing (England)",
+     "applications": "TOYOTA EE90, 100, AE100 FRONT WHEEL HUB"
+    },
+    {
+     "code": "38BWD12CA133 (Japan)",
+     "name": "NSK 38BWD12CA133 Hub bearing (Japan)",
+     "applications": "TOYOTA EE90, 100, AE100 FRONT WHEEL HUB"
+    },
+    {
+     "code": "38BWD12CA145**",
+     "name": "NSK 38BWD12CA145** Hub bearing",
+     "applications": "TOYOTA / EE90, EE100, AE100, FRONT HUB"
+    },
+    {
+     "code": "38BWD12CA145**SD**",
+     "name": "NSK 38BWD12CA145**SD** Hub bearing",
+     "applications": "TOY EE90/EE100, FRONT HUB"
+    },
+    {
+     "code": "38BWD15AJB5C01/JB01",
+     "name": "NSK 38BWD15AJB5C01/JB01 Hub bearing",
+     "applications": "NISSAN B14, B13, FRONT HUB"
+    },
+    {
+     "code": "38BWD18CA138**SB**",
+     "name": "NSK 38BWD18CA138**SB** Hub bearing",
+     "applications": null
+    },
+    {
+     "code": "38BWD21CA53***",
+     "name": "NSK 38BWD21CA53*** Hub bearing",
+     "applications": "DAIHATSU CHARADE/HYUNDAI- FRONT"
+    },
+    {
+     "code": "38BWD22LCA96**SA",
+     "name": "NSK 38BWD22LCA96**SA Hub bearing",
+     "applications": "TOY VITZ FRONT VIOS F HUB"
+    },
+    {
+     "code": "ZA 38BWD22LCA96-01LB HUB",
+     "name": "NSK ZA 38BWD22LCA96-01LB HUB Hub bearing",
+     "applications": "TOY,VITZ,VIOS,FR0NT"
+    },
+    {
+     "code": "38BWD26E1CA61",
+     "name": "NSK 38BWD26E1CA61 Hub bearing",
+     "applications": "HONDA CITY"
+    },
+    {
+     "code": "38BWD27ACA68**S01",
+     "name": "NSK 38BWD27ACA68**S01 Hub bearing",
+     "applications": null
+    },
+    {
+     "code": "38KWD01G3CA104",
+     "name": "NSK 38KWD01G3CA104 Hub bearing",
+     "applications": "MITSUBISHI LANCER CB2 CK2 F HUB"
+    },
+    {
+     "code": "39BWD01JCA70**",
+     "name": "NSK 39BWD01JCA70** Hub bearing",
+     "applications": "TATA INDIGO -FRONT HUB"
+    },
+    {
+     "code": "39BWD02D-A-CA1-01",
+     "name": "NSK 39BWD02D-A-CA1-01 Hub bearing",
+     "applications": "CHERY QQ"
+    },
+    {
+     "code": "40BW03CG32**",
+     "name": "NSK 40BW03CG32** Hub bearing",
+     "applications": "ISUZU TOOPER FRONT HUB"
+    },
+    {
+     "code": "40BW06CG50",
+     "name": "NSK 40BW06CG50 Hub bearing",
+     "applications": "TOYOTA VIGI ( R ) HUB"
+    },
+    {
+     "code": "40BWD06A-JB-5CA01/D-JB-5CA10-",
+     "name": "NSK 40BWD06A-JB-5CA01/D-JB-5CA10- Hub bearing",
+     "applications": null
+    },
+    {
+     "code": "40BWD07ACA85**",
+     "name": "NSK 40BWD07ACA85** Hub bearing",
+     "applications": "MAZDA BJ HUB"
+    },
+    {
+     "code": "40BWD12FCA88",
+     "name": "NSK 40BWD12FCA88 Hub bearing",
+     "applications": "TOYOTA 121, REAR HUB"
+    },
+    {
+     "code": "40BWD15A-JB-5C01",
+     "name": "NSK 40BWD15A-JB-5C01 Hub bearing",
+     "applications": "NISSAN B15, N16, FRONT HUB"
+    },
+    {
+     "code": "40BWD15JCA50**",
+     "name": "NSK 40BWD15JCA50** Hub bearing",
+     "applications": "MITSUBISHI ROSA HUB"
+    },
+    {
+     "code": "40BWD16CA103",
+     "name": "NSK 40BWD16CA103 Hub bearing",
+     "applications": "SUZUKI SX4 HUB ( R ) (MAGNET)"
+    },
+    {
+     "code": "40BWD17DCA116**/17NCA",
+     "name": "NSK 40BWD17DCA116**/17NCA Hub bearing",
+     "applications": "TOYOTA YARIS HUB"
+    },
+    {
+     "code": "40KW01",
+     "name": "NSK 40KW01 Hub bearing",
+     "applications": "FUSO NEW/4HF1 FRONT"
+    },
+    {
+     "code": "40KWD02U42CA-01",
+     "name": "NSK 40KWD02U42CA-01 Hub bearing",
+     "applications": "MITSUBISHI L 200 FRONT WHEEL HUB"
+    },
+    {
+     "code": "42BWD06-JB-01/CA98",
+     "name": "NSK 42BWD06-JB-01/CA98 Hub bearing",
+     "applications": "COROLLA,VANETTE 4W- FRONT,BLUBIRD,MAZDA 323(F)/CEFIRO"
+    },
+    {
+     "code": "42KWD02A1G3CA123",
+     "name": "NSK 42KWD02A1G3CA123 Hub bearing",
+     "applications": "NISSAN BLUEBIRD FRONT"
+    },
+    {
+     "code": "42KWD08JB01",
+     "name": "NSK 42KWD08JB01 Hub bearing",
+     "applications": "NISSAN CARAVAN (F) , NAVARA (F) HUB"
+    },
+    {
+     "code": "42KWD10U42CA-01",
+     "name": "NSK 42KWD10U42CA-01 Hub bearing",
+     "applications": null
+    },
+    {
+     "code": "43BWD12A JB 5C01",
+     "name": "NSK 43BWD12A JB 5C01 Hub bearing",
+     "applications": "NISSAN X TRAIL FRONT HUB"
+    },
+    {
+     "code": "43BWD13A-JB01",
+     "name": "NSK 43BWD13A-JB01 Hub bearing",
+     "applications": "NISSAN X TRAIL HUB ( R )"
+    },
+    {
+     "code": "43BWD14A1CA69",
+     "name": "NSK 43BWD14A1CA69 Hub bearing",
+     "applications": "HONDA,VEZEL HUB"
+    },
+    {
+     "code": "43KWD07ACA15-01LB",
+     "name": "NSK 43KWD07ACA15-01LB Hub bearing",
+     "applications": "TOYOTA VIGO ( R) HUB"
+    },
+    {
+     "code": "44BWK02N-Y-2CA17**01",
+     "name": "NSK 44BWK02N-Y-2CA17**01 Hub bearing",
+     "applications": "TOYOTA LAND CRUISER 120/150 HUB R LH"
+    },
+    {
+     "code": "45BWD03CA101**",
+     "name": "NSK 45BWD03CA101** Hub bearing",
+     "applications": "MAZ. , MIT., SIGMA F/ HUB RVR"
+    },
+    {
+     "code": "45BWD10ACA86",
+     "name": "NSK 45BWD10ACA86 Hub bearing",
+     "applications": "KYRON HUB"
+    },
+    {
+     "code": "45BWD16CA103**",
+     "name": "NSK 45BWD16CA103** Hub bearing",
+     "applications": "SUZUKI SX4"
+    },
+    {
+     "code": "45KW01",
+     "name": "NSK 45KW01 Hub bearing",
+     "applications": "MITSUBISHI 4M40 FRONT HUB / NKR"
+    },
+    {
+     "code": "45KWD05AU42CA170**01/SA170/42SA",
+     "name": "NSK 45KWD05AU42CA170**01/SA170/42SA Hub bearing",
+     "applications": "MAZDA VANNETE 4W"
+    },
+    {
+     "code": "47KWD02AU42C-01",
+     "name": "NSK 47KWD02AU42C-01 Hub bearing",
+     "applications": "FRONT HUB BEARING FORD RANGER"
+    },
+    {
+     "code": "50KW01",
+     "name": "NSK 50KW01 Hub bearing",
+     "applications": "MITSUBISHI CANTER ( R) HUB"
+    },
+    {
+     "code": "50KW02A",
+     "name": "NSK 50KW02A Hub bearing",
+     "applications": "6DR5 F 506349/10"
+    },
+    {
+     "code": "50KWH01M-Y-01/01N",
+     "name": "NSK 50KWH01M-Y-01/01N Hub bearing",
+     "applications": "MITSUBISHI-MONTERO F/HUB"
+    },
+    {
+     "code": "50KWH06-Y--01",
+     "name": "NSK 50KWH06-Y--01 Hub bearing",
+     "applications": "E26 NISSAN NV350"
+    },
+    {
+     "code": "51BWD01B1CA97",
+     "name": "NSK 51BWD01B1CA97 Hub bearing",
+     "applications": "HONDA VEZEL FRONT HUB"
+    },
+    {
+     "code": "51KWH01N-Y-01",
+     "name": "NSK 51KWH01N-Y-01 Hub bearing",
+     "applications": "NISSAN URVAN E25/QD32 F/HUB"
+    },
+    {
+     "code": "51KWH01R-Y-01",
+     "name": "NSK 51KWH01R-Y-01 Hub bearing",
+     "applications": "NISSAN URVAN E25/QD32 F/HUB"
+    },
+    {
+     "code": "54KWH01JY2CA01/RY",
+     "name": "NSK 54KWH01JY2CA01/RY Hub bearing",
+     "applications": "VIGO (F) HUB"
+    },
+    {
+     "code": "54KWH02DY2CA-01",
+     "name": "NSK 54KWH02DY2CA-01 Hub bearing",
+     "applications": "TOYOTA KDH HUB"
+    },
+    {
+     "code": "55KW02",
+     "name": "NSK 55KW02 Hub bearing",
+     "applications": "ISUZU NKR REAR 4HF1 F"
+    },
+    {
+     "code": "JAP 45KWD07",
+     "name": "NSK JAP 45KWD07 Hub bearing",
+     "applications": null
+    },
+    {
+     "code": "JL69349RPNK**/310R01",
+     "name": "NSK JL69349RPNK**/310R01 Hub bearing",
+     "applications": null
+    },
+    {
+     "code": "R40-15A",
+     "name": "NSK R40-15A Hub bearing",
+     "applications": "FUSO REAR FORWARD SR FRONT WHEEL OUTER"
+    },
+    {
+     "code": "R45-11ASA**U42",
+     "name": "NSK R45-11ASA**U42 Hub bearing",
+     "applications": "NISSAN E24 PINION BEARING"
+    },
+    {
+     "code": "R55-5AS-A-**",
+     "name": "NSK R55-5AS-A-** Hub bearing",
+     "applications": "ISUZU ELF"
+    },
+    {
+     "code": "ZA-58BWKH17E-Y-5CP01",
+     "name": "NSK ZA-58BWKH17E-Y-5CP01 Hub bearing",
+     "applications": "TOYOTA CHR REAR HUB"
+    },
+    {
+     "code": "58BWKH37",
+     "name": "NSK 58BWKH37 Hub bearing",
+     "applications": "TOYOTA COROLLA ALLION 260,PRIUS 2016"
+    },
+    {
+     "code": "02474R/02420R",
+     "name": "NSK 02474R/02420R Hub taper roller bearing",
+     "applications": "ISUZU ELF 250, TOYOTA COASTER DYNA FRONT HUB"
+    },
+    {
+     "code": "09067R/09195R",
+     "name": "NSK 09067R/09195R Hub taper roller bearing",
+     "applications": "MASSEY MF 35 HUB"
+    },
+    {
+     "code": "11590R/11520R",
+     "name": "NSK 11590R/11520R Hub taper roller bearing",
+     "applications": "TRACTOR TRAILER - 4DR5 JEEP"
+    },
+    {
+     "code": "15123R/15245R",
+     "name": "NSK 15123R/15245R Hub taper roller bearing",
+     "applications": "MASSEY MF 35 HUB"
+    },
+    {
+     "code": "17887R/17831R",
+     "name": "NSK 17887R/17831R Hub taper roller bearing",
+     "applications": "TOYOTA HIACE L300 PINION"
+    },
+    {
+     "code": "18590R/18520R",
+     "name": "NSK 18590R/18520R Hub taper roller bearing",
+     "applications": "MITSUBISHI JEEP FRONT WHEEL HUB"
+    },
+    {
+     "code": "18690R/18620R",
+     "name": "NSK 18690R/18620R Hub taper roller bearing",
+     "applications": "TRACTOR"
+    },
+    {
+     "code": "1988R/1922R",
+     "name": "NSK 1988R/1922R Hub taper roller bearing",
+     "applications": "TATA ACE PINION"
+    },
+    {
+     "code": "2580R/2523R",
+     "name": "NSK 2580R/2523R Hub taper roller bearing",
+     "applications": "ISUZU ELF WIDE, FRONT HUB"
+    },
+    {
+     "code": "28584R/28521R",
+     "name": "NSK 28584R/28521R Hub taper roller bearing",
+     "applications": "ISUZU NPR, TOYOTA COASTER, NKR REAR HUB"
+    },
+    {
+     "code": "28680R/28622R",
+     "name": "NSK 28680R/28622R Hub taper roller bearing",
+     "applications": "ISUZU NKR, NPR HUB"
+    },
+    {
+     "code": "28985R/28920R",
+     "name": "NSK 28985R/28920R Hub taper roller bearing",
+     "applications": "ELF REAR WHEEL HUB"
+    },
+    {
+     "code": "28985R/28921R",
+     "name": "NSK 28985R/28921R Hub taper roller bearing",
+     "applications": "MITSUBISHI CANTER, DIFFERENTIONAL PINION"
+    },
+    {
+     "code": "29586/29520/NES4B*01",
+     "name": "NSK 29586/29520/NES4B*01 Hub taper roller bearing",
+     "applications": "ISUZU NPR 57 REAR WHEEL HUB"
+    },
+    {
+     "code": "29590/29522",
+     "name": "NSK 29590/29522 Hub taper roller bearing",
+     "applications": "ISUZU ELF 350 PINION"
+    },
+    {
+     "code": "32308CN",
+     "name": "NSK 32308CN Hub taper roller bearing",
+     "applications": "FRONT AXLE"
+    },
+    {
+     "code": "3384/3320-A-NES4B",
+     "name": "NSK 3384/3320-A-NES4B Hub taper roller bearing",
+     "applications": "ISUZU ELF 250, FRONT HUB"
+    },
+    {
+     "code": "HR30202",
+     "name": "NSK HR30202 Hub taper roller bearing",
+     "applications": "TATA WATER PUMP BEARING"
+    },
+    {
+     "code": "HR30203J",
+     "name": "NSK HR30203J Hub taper roller bearing",
+     "applications": null
+    },
+    {
+     "code": "HR30204J/30204",
+     "name": "NSK HR30204J/30204 Hub taper roller bearing",
+     "applications": "TATA ACE HUB BEARING"
+    },
+    {
+     "code": "HR30205J/30205J",
+     "name": "NSK HR30205J/30205J Hub taper roller bearing",
+     "applications": "KUBOTA TRACTOR"
+    },
+    {
+     "code": "HR30206J/30206",
+     "name": "NSK HR30206J/30206 Hub taper roller bearing",
+     "applications": "TRACTOR ALTERNATOR"
+    },
+    {
+     "code": "HR30207J/30207",
+     "name": "NSK HR30207J/30207 Hub taper roller bearing",
+     "applications": "MITSUBISHI CANTER, ROSA FRONT INNER HUB"
+    },
+    {
+     "code": "HR30208J/30208J",
+     "name": "NSK HR30208J/30208J Hub taper roller bearing",
+     "applications": "NISSAN CARAVAN , MITSUBISHI PAJERO REAR HUB"
+    },
+    {
+     "code": "HR30209J/30209J",
+     "name": "NSK HR30209J/30209J Hub taper roller bearing",
+     "applications": "KUBOTA CRANK"
+    },
+    {
+     "code": "HR30210J/30210J",
+     "name": "NSK HR30210J/30210J Hub taper roller bearing",
+     "applications": "NPR, ROSA FRONT OUTER HUB"
+    },
+    {
+     "code": "HR30211J",
+     "name": "NSK HR30211J Hub taper roller bearing",
+     "applications": "MITSUBISHI ROSA REAR WHEEL INNER HUB"
+    },
+    {
+     "code": "HR30212J",
+     "name": "NSK HR30212J Hub taper roller bearing",
+     "applications": "MITSUBISHI ROSA REAR WHEEL OUTER HUB"
+    },
+    {
+     "code": "HR30213J",
+     "name": "NSK HR30213J Hub taper roller bearing",
+     "applications": null
+    },
+    {
+     "code": "HR30214J",
+     "name": "NSK HR30214J Hub taper roller bearing",
+     "applications": "ISUZU PINION"
+    },
+    {
+     "code": "HR30216J",
+     "name": "NSK HR30216J Hub taper roller bearing",
+     "applications": null
+    },
+    {
+     "code": "HR30217J",
+     "name": "NSK HR30217J Hub taper roller bearing",
+     "applications": null
+    },
+    {
+     "code": "HR30303J/30303/30303D",
+     "name": "NSK HR30303J/30303/30303D Hub taper roller bearing",
+     "applications": "JEEP CAM,NUCKLE/KINGPIN"
+    },
+    {
+     "code": "HR30304J/30304J",
+     "name": "NSK HR30304J/30304J Hub taper roller bearing",
+     "applications": "NISSAN B11 FRONT HUB"
+    },
+    {
+     "code": "HR30305J/30305J",
+     "name": "NSK HR30305J/30305J Hub taper roller bearing",
+     "applications": null
+    },
+    {
+     "code": "HR30306CN/CA-1NF",
+     "name": "NSK HR30306CN/CA-1NF Hub taper roller bearing",
+     "applications": "HIACE-PINION"
+    },
+    {
+     "code": "HR30306J",
+     "name": "NSK HR30306J Hub taper roller bearing",
+     "applications": "TOYOTA HIACE DIFFERENTIONAL"
+    },
+    {
+     "code": "HR30307CN/30307CN",
+     "name": "NSK HR30307CN/30307CN Hub taper roller bearing",
+     "applications": "DELICA D P"
+    },
+    {
+     "code": "HR30307J",
+     "name": "NSK HR30307J Hub taper roller bearing",
+     "applications": "MITSUBISHI CANTER HUB"
+    },
+    {
+     "code": "HR30308DJN/DJ",
+     "name": "NSK HR30308DJN/DJ Hub taper roller bearing",
+     "applications": "MITSUBISHI 4DR5 PINION"
+    },
+    {
+     "code": "HR30308J",
+     "name": "NSK HR30308J Hub taper roller bearing",
+     "applications": "TATA COUNTER FRONT"
+    },
+    {
+     "code": "HR30309DJN/DJ",
+     "name": "NSK HR30309DJN/DJ Hub taper roller bearing",
+     "applications": "ISUZU ELF 250, 350 PINION"
+    },
+    {
+     "code": "HR30309J",
+     "name": "NSK HR30309J Hub taper roller bearing",
+     "applications": "TATA 1313, COUNTER SHAFT"
+    },
+    {
+     "code": "HR30310J",
+     "name": "NSK HR30310J Hub taper roller bearing",
+     "applications": null
+    },
+    {
+     "code": "HR30311J",
+     "name": "NSK HR30311J Hub taper roller bearing",
+     "applications": null
+    },
+    {
+     "code": "HR320/32XJ",
+     "name": "NSK HR320/32XJ Hub taper roller bearing",
+     "applications": "TATA ACE (BATTA) HUB"
+    },
+    {
+     "code": "HR32004XJ/32004XJ",
+     "name": "NSK HR32004XJ/32004XJ Hub taper roller bearing",
+     "applications": null
+    },
+    {
+     "code": "HR32005XJ/32005XJ",
+     "name": "NSK HR32005XJ/32005XJ Hub taper roller bearing",
+     "applications": "MAZDA 323 FRONT"
+    },
+    {
+     "code": "HR32007XJ",
+     "name": "NSK HR32007XJ Hub taper roller bearing",
+     "applications": "ISUZU,CHEVERLOT,FASTER,TROOP ER-F/WHEEL OUTER"
+    },
+    {
+     "code": "HR32008XJ/32008XJ",
+     "name": "NSK HR32008XJ/32008XJ Hub taper roller bearing",
+     "applications": "D/4WD,ISUZU,CHAVERLOT,FASTER,TROOPER-F/WHEEL"
+    },
+    {
+     "code": "HR32009XJ",
+     "name": "NSK HR32009XJ Hub taper roller bearing",
+     "applications": "ISUZU, KB CAB INNER FRONT HUB"
+    },
+    {
+     "code": "HR32009XJ-A-",
+     "name": "NSK HR32009XJ-A- Hub taper roller bearing",
+     "applications": null
+    },
+    {
+     "code": "HR32010XJ/XJ-A",
+     "name": "NSK HR32010XJ/XJ-A Hub taper roller bearing",
+     "applications": "NISSAN ATLAS HUB"
+    },
+    {
+     "code": "HR32011XJ",
+     "name": "NSK HR32011XJ Hub taper roller bearing",
+     "applications": "ATLAS, CIVILLIAN-REAR WHEEL OUTER"
+    },
+    {
+     "code": "HR32012XJ",
+     "name": "NSK HR32012XJ Hub taper roller bearing",
+     "applications": null
+    },
+    {
+     "code": "HR322/32",
+     "name": "NSK HR322/32 Hub taper roller bearing",
+     "applications": "ELF 150-FRONT WHEEL"
+    },
+    {
+     "code": "HR32204J",
+     "name": "NSK HR32204J Hub taper roller bearing",
+     "applications": null
+    },
+    {
+     "code": "HR32205",
+     "name": "NSK HR32205 Hub taper roller bearing",
+     "applications": null
+    },
+    {
+     "code": "HR32205CN",
+     "name": "NSK HR32205CN Hub taper roller bearing",
+     "applications": "B12 GEAR BOX"
+    },
+    {
+     "code": "HR32206CN",
+     "name": "NSK HR32206CN Hub taper roller bearing",
+     "applications": "MITSUBISHI LANCER PINION"
+    },
+    {
+     "code": "HR32206J",
+     "name": "NSK HR32206J Hub taper roller bearing",
+     "applications": "MITSUBISHI FRONT 4D30"
+    },
+    {
+     "code": "HR32207CN",
+     "name": "NSK HR32207CN Hub taper roller bearing",
+     "applications": "MITSUBISHI LANCER PINION L300"
+    },
+    {
+     "code": "HR32207J",
+     "name": "NSK HR32207J Hub taper roller bearing",
+     "applications": "4D31 (F) OUTER, NKR, NPR (F)"
+    },
+    {
+     "code": "HR32208J/32208J",
+     "name": "NSK HR32208J/32208J Hub taper roller bearing",
+     "applications": "ISUZU NHR HUB"
+    },
+    {
+     "code": "HR32208J-A-1",
+     "name": "NSK HR32208J-A-1 Hub taper roller bearing",
+     "applications": "MITSUBISHI CANTER HUB"
+    },
+    {
+     "code": "HR32209J/32209J",
+     "name": "NSK HR32209J/32209J Hub taper roller bearing",
+     "applications": "MITSUBISHI CANTER FRONT HUB"
+    },
+    {
+     "code": "HR32209J-A-",
+     "name": "NSK HR32209J-A- Hub taper roller bearing",
+     "applications": "CANTER F"
+    },
+    {
+     "code": "HR32210J/32210J",
+     "name": "NSK HR32210J/32210J Hub taper roller bearing",
+     "applications": "ISUZU NPR 55/57/58 FRONT HUB"
+    },
+    {
+     "code": "HR32211J",
+     "name": "NSK HR32211J Hub taper roller bearing",
+     "applications": "MITSUBISHI ROSA DIFFERENTIONAL"
+    },
+    {
+     "code": "HR32212J",
+     "name": "NSK HR32212J Hub taper roller bearing",
+     "applications": "TATA 1312 REAR WHEEL HUB"
+    },
+    {
+     "code": "HR32213J",
+     "name": "NSK HR32213J Hub taper roller bearing",
+     "applications": "ISUZU JOURNEY FORWARD TATA REAR OUTER HUB"
+    },
+    {
+     "code": "HR32304J",
+     "name": "NSK HR32304J Hub taper roller bearing",
+     "applications": "ISS.CHV,FASTER-FRONT WHEEL OUTER"
+    },
+    {
+     "code": "HR32305J",
+     "name": "NSK HR32305J Hub taper roller bearing",
+     "applications": "ATLAS D/WHEEL,CIVILLIAN-FRONT WHEEL OUTER"
+    },
+    {
+     "code": "HR32307J",
+     "name": "NSK HR32307J Hub taper roller bearing",
+     "applications": "TATA 1210 (F)"
+    },
+    {
+     "code": "HR32308J",
+     "name": "NSK HR32308J Hub taper roller bearing",
+     "applications": "ISUZU FRONT AXLE"
+    },
+    {
+     "code": "HR32309J",
+     "name": "NSK HR32309J Hub taper roller bearing",
+     "applications": "ISUZU F/WHEEL"
+    },
+    {
+     "code": "HR33205J",
+     "name": "NSK HR33205J Hub taper roller bearing",
+     "applications": null
+    },
+    {
+     "code": "HR33210J",
+     "name": "NSK HR33210J Hub taper roller bearing",
+     "applications": "TOYOTA COASTER HUB / ROSA"
+    },
+    {
+     "code": "JLM104948RG/910RGP01",
+     "name": "NSK JLM104948RG/910RGP01 Hub taper roller bearing",
+     "applications": null
+    },
+    {
+     "code": "L44649R/610R",
+     "name": "NSK L44649R/610R Hub taper roller bearing",
+     "applications": "GEMINI,GALANT,LANCER,DAIHATSU- F/WHEEL"
+    },
+    {
+     "code": "L45449R/410RNES4C*01",
+     "name": "NSK L45449R/410RNES4C*01 Hub taper roller bearing",
+     "applications": "KE50 F, REAR WHEEL B11,KE 72 FRONT"
+    },
+    {
+     "code": "L68149RGB3/111RGBP02",
+     "name": "NSK L68149RGB3/111RGBP02 Hub taper roller bearing",
+     "applications": "NISSAN B11 FRONT"
+    },
+    {
+     "code": "L68149RGC/10RG",
+     "name": "NSK L68149RGC/10RG Hub taper roller bearing",
+     "applications": "NISSAN B11 FRONT"
+    },
+    {
+     "code": "L68149RGC/11RG",
+     "name": "NSK L68149RGC/11RG Hub taper roller bearing",
+     "applications": "NISSAN B11 FRONT HUB"
+    },
+    {
+     "code": "LM11749RG/710RG/B3/B02",
+     "name": "NSK LM11749RG/710RG/B3/B02 Hub taper roller bearing",
+     "applications": "LANCER/COROLLA FRONT 3A/1C-2C CAR FR S"
+    },
+    {
+     "code": "LM11949R/10RNES4/54C02",
+     "name": "NSK LM11949R/10RNES4/54C02 Hub taper roller bearing",
+     "applications": "MIT/LANCER-TOY COROLLA/1C,2C FRONT HUB"
+    },
+    {
+     "code": "LM12749RG/710RG",
+     "name": "NSK LM12749RG/710RG Hub taper roller bearing",
+     "applications": "TOY-CORONA/COROLLA FRONT HUB"
+    },
+    {
+     "code": "LM29748R/LM29710R",
+     "name": "NSK LM29748R/LM29710R Hub taper roller bearing",
+     "applications": "MAZDA/B11/DELICA-FRONT WHEEL INNER"
+    },
+    {
+     "code": "LM29749R/LM29710R",
+     "name": "NSK LM29749R/LM29710R Hub taper roller bearing",
+     "applications": "MITSUBISHI DELICA,PO5,DELICA.L300-REARWHEEL"
+    },
+    {
+     "code": "LM300849RG3/811RG",
+     "name": "NSK LM300849RG3/811RG Hub taper roller bearing",
+     "applications": "NISSAN STANZA, D/CAB FRONT WHEEL"
+    },
+    {
+     "code": "LM48548R/LM48510R",
+     "name": "NSK LM48548R/LM48510R Hub taper roller bearing",
+     "applications": "ISUZU ELF 250, NISSAN CARAVAN FRONT HUB"
+    },
+    {
+     "code": "LM603049R/011R",
+     "name": "NSK LM603049R/011R Hub taper roller bearing",
+     "applications": "NISSAN D/CAB 4W"
+    },
+    {
+     "code": "LM67048R/010R",
+     "name": "NSK LM67048R/010R Hub taper roller bearing",
+     "applications": "TOY -1C,2C FRONT HUB"
+    },
+    {
+     "code": "M12649R/610RNES4C*01",
+     "name": "NSK M12649R/610RNES4C*01 Hub taper roller bearing",
+     "applications": "ISUZU ELF 150, HIACE, E24 FRONT HUB"
+    },
+    {
+     "code": "32306ANF",
+     "name": "NSK 32306ANF Hub taper roller bearing",
+     "applications": "NISSAN TD27 PINION"
+    },
+    {
+     "code": "HR32006XJ",
+     "name": "NSK HR32006XJ Pinion bearing",
+     "applications": null
+    },
+    {
+     "code": "HR32014XJ",
+     "name": "NSK HR32014XJ Pinion bearing",
+     "applications": "MITSUBISHI ROSA"
+    },
+    {
+     "code": "13BSW01A",
+     "name": "NSK 13BSW01A Steering bearing",
+     "applications": "TOYOTA CARINA STEARING"
+    },
+    {
+     "code": "15BSW04A",
+     "name": "NSK 15BSW04A Steering bearing",
+     "applications": "TOYOTA COROLLA KE 50 STEERING"
+    },
+    {
+     "code": "15BSW06B",
+     "name": "NSK 15BSW06B Steering bearing",
+     "applications": "SUZUKI WAGON R"
+    },
+    {
+     "code": "15BSW10",
+     "name": "NSK 15BSW10 Steering bearing",
+     "applications": "MITSUBISHI LANCER BOX STEARING 7202"
+    },
+    {
+     "code": "17BSW04C2**",
+     "name": "NSK 17BSW04C2** Steering bearing",
+     "applications": null
+    },
+    {
+     "code": "17VBSW02",
+     "name": "NSK 17VBSW02 Steering bearing",
+     "applications": "NISSAN VANETTE C22/D/CAB CARINA STEERING"
+    },
+    {
+     "code": "18BSC01",
+     "name": "NSK 18BSC01 Steering bearing",
+     "applications": "TOYOTA 1C/2C, HIACE/COASTER - STEERING"
+    },
+    {
+     "code": "18BSW03",
+     "name": "NSK 18BSW03 Steering bearing",
+     "applications": "3L"
+    },
+    {
+     "code": "19BSW02",
+     "name": "NSK 19BSW02 Steering bearing",
+     "applications": null
+    },
+    {
+     "code": "19BSW05A",
+     "name": "NSK 19BSW05A Steering bearing",
+     "applications": "CARINA 2C STEERING"
+    },
+    {
+     "code": "20BSW03",
+     "name": "NSK 20BSW03 Steering bearing",
+     "applications": null
+    },
+    {
+     "code": "28BSC01",
+     "name": "NSK 28BSC01 Steering bearing",
+     "applications": "MITSUBISHI CANTER-PINION /T/COROLLA STEERING"
+    },
+    {
+     "code": "PL25-7ACG38",
+     "name": "NSK PL25-7ACG38 Steering bearing",
+     "applications": "ELF TLD PINION PILOT,ELF TLD,350,NKR,NPR-STEERING"
+    },
+    {
+     "code": "VBT 17Z-1",
+     "name": "NSK VBT 17Z-1 Steering bearing",
+     "applications": "MIT,LANCER"
+    },
+    {
+     "code": "VBT17Z-2",
+     "name": "NSK VBT17Z-2 Steering bearing",
+     "applications": "ISUZU CAB KB/TFR,SUNNY STEERING"
+    },
+    {
+     "code": "VBT17Z-4",
+     "name": "NSK VBT17Z-4 Steering bearing",
+     "applications": "L 1500 STEERING"
+    },
+    {
+     "code": "VBT20Z-1",
+     "name": "NSK VBT20Z-1 Steering bearing",
+     "applications": "ISUZU TLD JOURNEY STEERING"
+    },
+    {
+     "code": "VTAA19Z-1",
+     "name": "NSK VTAA19Z-1 Steering bearing",
+     "applications": null
+    },
+    {
+     "code": "VTAA19Z-2",
+     "name": "NSK VTAA19Z-2 Steering bearing",
+     "applications": null
+    },
+    {
+     "code": "VTAA19Z-4",
+     "name": "NSK VTAA19Z-4 Steering bearing",
+     "applications": "ISUZU ELE 250/350 STEERING"
+    },
+    {
+     "code": "VTAA21Z-1",
+     "name": "NSK VTAA21Z-1 Steering bearing",
+     "applications": "ISUZU ELF 350 JOURNEY STEERING"
+    },
+    {
+     "code": "75SPF0326DDUCM",
+     "name": "NSK 75SPF0326DDUCM Taper roller bearing",
+     "applications": "TOYOTA KDH FAN BELT"
+    },
+    {
+     "code": "HR32307CN",
+     "name": "NSK HR32307CN Taper roller bearing",
+     "applications": "TOYOTALH 113 PINION"
+    },
+    {
+     "code": "HR322/22CNU42",
+     "name": "NSK HR322/22CNU42 Taper roller bearing",
+     "applications": null
+    },
+    {
+     "code": "45TM01NXC3**UB**U-01",
+     "name": "NSK 45TM01NXC3**UB**U-01 Taper roller bearing",
+     "applications": "DYNA, ISU, NKR GEAR BOX"
+    },
+    {
+     "code": "63/32DDUNR*",
+     "name": "NSK 63/32DDUNR* Taper roller bearing",
+     "applications": null
+    },
+    {
+     "code": "EPB17-102A-A-1T1X-B01",
+     "name": "NSK EPB17-102A-A-1T1X-B01 Taper roller bearing",
+     "applications": null
+    },
+    {
+     "code": "HM88649NR/610NR",
+     "name": "NSK HM88649NR/610NR Taper roller bearing",
+     "applications": null
+    },
+    {
+     "code": "HR30305CN",
+     "name": "NSK HR30305CN Taper roller bearing",
+     "applications": "DAIHATSU COROLLA PINION"
+    },
+    {
+     "code": "HR32207J-A-",
+     "name": "NSK HR32207J-A- Taper roller bearing",
+     "applications": "ROSA 4D30 FRONT HUB"
+    },
+    {
+     "code": "HR32215J",
+     "name": "NSK HR32215J Taper roller bearing",
+     "applications": null
+    },
+    {
+     "code": "M86649R/M86610R",
+     "name": "NSK M86649R/M86610R Taper roller bearing",
+     "applications": null
+    },
+    {
+     "code": "NJ 304EW",
+     "name": "NSK NJ 304EW Taper roller bearing",
+     "applications": null
+    },
+    {
+     "code": "NJ 307EW",
+     "name": "NSK NJ 307EW Taper roller bearing",
+     "applications": null
+    },
+    {
+     "code": "50TB0101",
+     "name": "NSK 50TB0101 Timing bearing",
+     "applications": "TOYOTA COROLLA EE90-TIMING 2E"
+    },
+    {
+     "code": "50TB0526B02",
+     "name": "NSK 50TB0526B02 Timing bearing",
+     "applications": "TOYOTA AE90 TIMING"
+    },
+    {
+     "code": "52TB0529B01",
+     "name": "NSK 52TB0529B01 Timing bearing",
+     "applications": "TOYOTA EE80 TIMIG"
+    },
+    {
+     "code": "52TB0536B01",
+     "name": "NSK 52TB0536B01 Timing bearing",
+     "applications": "MAZDA F8"
+    },
+    {
+     "code": "52TB0539B01",
+     "name": "NSK 52TB0539B01 Timing bearing",
+     "applications": "HONDA CIVIC EG4,D15B"
+    },
+    {
+     "code": "52TB2803B01",
+     "name": "NSK 52TB2803B01 Timing bearing",
+     "applications": "MITSUBISHI MINI CAB TIING"
+    },
+    {
+     "code": "54ST55T1XDDWA18CG-01",
+     "name": "NSK 54ST55T1XDDWA18CG-01 Timing bearing",
+     "applications": "TOYOTA COROLLA"
+    },
+    {
+     "code": "55ATB0723A02B0 01",
+     "name": "NSK 55ATB0723A02B0 01 Timing bearing",
+     "applications": "HONDA CIVIC TIMING"
+    },
+    {
+     "code": "56TB0503B01",
+     "name": "NSK 56TB0503B01 Timing bearing",
+     "applications": "TOYOTA EE 101, EP 82, CORSA HUB BEARING"
+    },
+    {
+     "code": "57TB0505B01",
+     "name": "NSK 57TB0505B01 Timing bearing",
+     "applications": "AE 100, 5A"
+    },
+    {
+     "code": "59TB0515",
+     "name": "NSK 59TB0515 Timing bearing",
+     "applications": "SUBARU SAMBOR TIMING"
+    },
+    {
+     "code": "60TB027B01",
+     "name": "NSK 60TB027B01 Timing bearing",
+     "applications": "TOYOTA LH50, L, 2L"
+    },
+    {
+     "code": "60TB0315B01",
+     "name": "NSK 60TB0315B01 Timing bearing",
+     "applications": "NISSAN VANETTE, TIMING"
+    },
+    {
+     "code": "60TB039B09",
+     "name": "NSK 60TB039B09 Timing bearing",
+     "applications": "MITSUBISHI 4D56, 55, L300 TIMING"
+    },
+    {
+     "code": "60TB041B02",
+     "name": "NSK 60TB041B02 Timing bearing",
+     "applications": "NIS-SUNNY AD,VAN B12,B11, TIMING"
+    },
+    {
+     "code": "60TB0420",
+     "name": "NSK 60TB0420 Timing bearing",
+     "applications": "SUNNY CD17, 20 (S) TIMING, VANETTE TENSIONERSERENA, B14, B13"
+    },
+    {
+     "code": "60TB0506",
+     "name": "NSK 60TB0506 Timing bearing",
+     "applications": "ISU-FARGO L"
+    },
+    {
+     "code": "60TB06105B01",
+     "name": "NSK 60TB06105B01 Timing bearing",
+     "applications": "TOY-HIACE-TIMING S LH 30,50,113,2L S"
+    },
+    {
+     "code": "60TB0618B01",
+     "name": "NSK 60TB0618B01 Timing bearing",
+     "applications": "ISUZU FARGO WFR TIMING"
+    },
+    {
+     "code": "60TB0648E",
+     "name": "NSK 60TB0648E Timing bearing",
+     "applications": null
+    },
+    {
+     "code": "60TB0652",
+     "name": "NSK 60TB0652 Timing bearing",
+     "applications": "NIS-VANETTE C22-TIMING S"
+    },
+    {
+     "code": "62TB0104",
+     "name": "NSK 62TB0104 Timing bearing",
+     "applications": "TOY-1C/2C TIMING S"
+    },
+    {
+     "code": "62TB0523B01",
+     "name": "NSK 62TB0523B01 Timing bearing",
+     "applications": "TOY-1C/2C TIMING L"
+    },
+    {
+     "code": "62TB0524B01",
+     "name": "NSK 62TB0524B01 Timing bearing",
+     "applications": "TOYOTA INC"
+    },
+    {
+     "code": "62TB0629B25",
+     "name": "NSK 62TB0629B25 Timing bearing",
+     "applications": "TOYOTA L/CRUISER, 1KZ GRAND CABIN KDH,2KD"
+    },
+    {
+     "code": "62TB0629B29",
+     "name": "NSK 62TB0629B29 Timing bearing",
+     "applications": "TOYOTA 1KZ LANDCRUISER TIMING"
+    },
+    {
+     "code": "62TB0813B01B",
+     "name": "NSK 62TB0813B01B Timing bearing",
+     "applications": "TOY-3L TIMING"
+    },
+    {
+     "code": "65TB081B01",
+     "name": "NSK 65TB081B01 Timing bearing",
+     "applications": "CD17"
+    },
+    {
+     "code": "67TB0805B01/67TB0805B02",
+     "name": "NSK 67TB0805B01/67TB0805B02 Timing bearing",
+     "applications": "NKR TIMING 4FG1/G2"
+    },
+    {
+     "code": "67TB0806",
+     "name": "NSK 67TB0806 Timing bearing",
+     "applications": "NKR TIMING 4FG1/G2"
+    },
+    {
+     "code": "70TB0808",
+     "name": "NSK 70TB0808 Timing bearing",
+     "applications": "SERINA CD20"
+    },
+    {
+     "code": "84TB0101*NS",
+     "name": "NSK 84TB0101*NS Timing bearing",
+     "applications": "TOY-113 IDLER WHEEL"
+    },
+    {
+     "code": "EP35BD4820T1XDDUM-01",
+     "name": "NSK EP35BD4820T1XDDUM-01 Timing bearing",
+     "applications": null
+    },
+    {
+     "code": "EP40BD5524AT1XDDUM01",
+     "name": "NSK EP40BD5524AT1XDDUM01 Timing bearing",
+     "applications": "A/C CANTER NEW"
+    },
+    {
+     "code": "EPBD17-26T1XDDUMCG02",
+     "name": "NSK EPBD17-26T1XDDUMCG02 Timing bearing",
+     "applications": null
+    },
+    {
+     "code": "EPBD17-29T1XDDUMCG02",
+     "name": "NSK EPBD17-29T1XDDUMCG02 Timing bearing",
+     "applications": null
+    },
+    {
+     "code": "HI-CAP16150/284",
+     "name": "KOYO HI-CAP16150/284 Bearing",
+     "applications": "TRACTOR TRAILER"
+    },
+    {
+     "code": "63062RSCM",
+     "name": "KOYO 63062RSCM Bearing",
+     "applications": "NISSAN CARAVAN GEAR BOX"
+    },
+    {
+     "code": "S3384/20YR",
+     "name": "KOYO S3384/20YR Bearing",
+     "applications": "ELF 250 FRONT WHEEL HUB"
+    },
+    {
+     "code": "PU128424RR9DW",
+     "name": "KOYO PU128424RR9DW Bearing",
+     "applications": null
+    },
+    {
+     "code": "30BD5222",
+     "name": "FKC 30BD5222 Bearing",
+     "applications": "TOYOTA 113, 20, CR42, ALTERNATOR"
+    },
+    {
+     "code": "O8R1",
+     "name": "FKC O8R1 Bearing",
+     "applications": "NISSAN VANNETE BEARING SLEEVE"
+    }
+   ]
+  }
+ ]
+}
