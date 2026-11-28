@@ -17,6 +17,9 @@ COPY . .
 RUN dotnet publish ShopManagement.Api.csproj -c Release -o /app --no-restore /p:UseAppHost=false
 
 FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends libkrb5-3 \
+    && rm -rf /var/lib/apt/lists/*
 WORKDIR /app
 
 ENV ASPNETCORE_URLS=http://+:8080 \
