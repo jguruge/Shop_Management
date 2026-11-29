@@ -18,6 +18,8 @@ import { FilterPicker } from './FilterPicker'
 import { VehiclePicker } from './VehiclePicker'
 import { PricingSection, pricingBelowCost, soldByOptions } from './PricingSection'
 import { filterCatalogApi, filterCodes, filterKindLabel, productsApi, type FilterCatalogItem, type FilterKind, type ProductDetail, type SaveProduct } from './api'
+import { OilFilterPricingSection } from './OilFilterPricingSection'
+import { getOilFilterMinimumPercent, oilFilterMinimumPrice } from './oilFilterPricing'
 
 const empty: SaveProduct = {
   name: '', sku: '', barcode: '', description: '', status: 'Active', productTypeId: null, categoryId: null, brandId: null, supplierId: null, unitId: 1,
@@ -56,6 +58,7 @@ export default function ProductFormPage() {
   const units = useQuery({ queryKey: ['units'], queryFn: catalogApi.units })
 
   const [form, setForm] = useState<SaveProduct>(empty)
+  const [oilFilterMinimumPercent] = useState(getOilFilterMinimumPercent)
   const [error, setError] = useState<string | null>(null)
   const [confirmType, setConfirmType] = useState(false)
   const [duplicates, setDuplicates] = useState<{ id: number; sku: string; name: string; reason: string }[]>([])
@@ -79,12 +82,14 @@ export default function ProductFormPage() {
   const isFilter = /filter|separator/i.test(kindText) || !!form.filterCatalogItemId
   const filterKind: FilterKind | undefined = /a\/?c|aircon|cabin/i.test(kindText) ? 'Cabin' : /fuel/i.test(kindText) ? 'Fuel'
     : /oil/i.test(kindText) ? 'Oil' : /air/i.test(kindText) ? 'Air' : /hydraulic/i.test(kindText) ? 'Hydraulic' : undefined
+  const chosenFilter = useQuery({ queryKey: ['filterItem', form.filterCatalogItemId], queryFn: () => filterCatalogApi.get(form.filterCatalogItemId!), enabled: !!form.filterCatalogItemId })
+  const isOilFilter = /oil\s*filter/i.test(type?.name ?? '') ||
+    (isFilter && (filterKind === 'Oil' || chosenFilter.data?.kind === 'Oil'))
   // Other spare parts fit particular vehicles; show the vehicle picker for them straight away
   const isLubricant = /lubric|oil|fluid|grease|gear/i.test(kindText)
   const fitsVehicles = !isFilter && !isLubricant && (!!type?.hasVehicleCompatibility || /spare|part|brake|clutch|bearing|belt|plug|shock/i.test(kindText))
   const [showVehicles, setShowVehicles] = useState(false)
   const set = <K extends keyof SaveProduct>(key: K, value: SaveProduct[K]) => setForm((f) => ({ ...f, [key]: value }))
-  const chosenFilter = useQuery({ queryKey: ['filterItem', form.filterCatalogItemId], queryFn: () => filterCatalogApi.get(form.filterCatalogItemId!), enabled: !!form.filterCatalogItemId })
 
   // Fill in what the price list knows; never overwrite what the user already typed
   const applyFilter = (f: FilterCatalogItem | null) => setForm((x) => {
@@ -159,10 +164,19 @@ export default function ProductFormPage() {
       document.getElementById('supplier')?.focus()
       return
     }
-    save.mutate({ ...form, confirmTypeChange, sku: form.sku || null })
+    save.mutate({
+      ...form,
+      confirmTypeChange,
+      sku: form.sku || null,
+      ...(isOilFilter ? {
+        minSellingPrice: form.sellingPrice > 0
+          ? oilFilterMinimumPrice(form.sellingPrice, oilFilterMinimumPercent)
+          : null,
+      } : {}),
+    })
   }
 
-  const belowCost = pricingBelowCost(form)
+  const belowCost = !isOilFilter && pricingBelowCost(form)
   const mainUnit = units.data?.find((u) => u.id === form.unitId)
   const soldBy = soldByOptions(mainUnit)
   const toggleSoldBy = (factor: number, label: string, checked: boolean) => {
@@ -330,7 +344,19 @@ export default function ProductFormPage() {
             </FormGroup>
           </Tile>
 
-          <PricingSection form={form} set={set} units={units.data ?? []} isAdmin={isAdmin} isNew={!productId} currentStock={existing.data?.stockQuantity ?? 0} />
+          {isOilFilter ? (
+            <OilFilterPricingSection
+              form={form}
+              percent={oilFilterMinimumPercent}
+              onMrpChange={(mrp) => setForm((current) => ({
+                ...current,
+                sellingPrice: mrp,
+                minSellingPrice: mrp > 0 ? oilFilterMinimumPrice(mrp, oilFilterMinimumPercent) : null,
+              }))}
+            />
+          ) : (
+            <PricingSection form={form} set={set} units={units.data ?? []} isAdmin={isAdmin} isNew={!productId} currentStock={existing.data?.stockQuantity ?? 0} />
+          )}
 
           <Tile>
             <FormGroup legendText="Part numbers">

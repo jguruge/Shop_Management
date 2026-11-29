@@ -224,7 +224,10 @@ public class ProductService(
                 throw new BusinessRuleException("Changing the product type will remove some attribute values. Confirm to continue.", "confirm_type_change");
         }
 
-        ValidatePrices(product, r);
+        var isOilFilter = type?.Name.Contains("oil filter", StringComparison.OrdinalIgnoreCase) == true;
+        if (!isOilFilter && r.FilterCatalogItemId is int filterId)
+            isOilFilter = await db.FilterCatalog.AnyAsync(f => f.Id == filterId && f.Kind == FilterKind.Oil, ct);
+        ValidatePrices(product, r, isOilFilter);
 
         if (r.UnitId is not null && !await db.Units.AnyAsync(u => u.Id == r.UnitId, ct)) throw new BusinessRuleException("Unit not found.");
         if (r.BrandId is not null && !await db.Brands.AnyAsync(b => b.Id == r.BrandId, ct)) throw new BusinessRuleException("Brand not found.");
@@ -322,7 +325,7 @@ public class ProductService(
         }
     }
 
-    private void ValidatePrices(Product product, SaveProductRequest r)
+    private void ValidatePrices(Product product, SaveProductRequest r, bool isOilFilter = false)
     {
         if (r.SellingPrice <= 0 && r.Status == ProductStatus.Active)
             throw new BusinessRuleException("Selling price is required for active products.");
@@ -336,7 +339,7 @@ public class ProductService(
         // FR-PR-02: below-cost minimum only by Admin
         var effectiveMin = r.MinSellingPrice ?? r.SellingPrice;
         var priceChanged = product.Id == 0 || product.MinSellingPrice != r.MinSellingPrice || product.SellingPrice != r.SellingPrice || product.CostPrice != r.CostPrice;
-        if (priceChanged && r.CostPrice > 0 && effectiveMin < r.CostPrice && !currentUser.IsAdmin)
+        if (!isOilFilter && priceChanged && r.CostPrice > 0 && effectiveMin < r.CostPrice && !currentUser.IsAdmin)
             throw new BusinessRuleException("The minimum selling price is below cost. Only an Admin can save this.", "below_cost");
     }
 

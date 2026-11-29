@@ -6,6 +6,7 @@ import { PageHeader } from '../../components/PageHeader'
 import { PageLoading } from '../../components/States'
 import { errorMessage } from '../../lib/api'
 import { adminApi, type AppSettings } from './api'
+import { getOilFilterMinimumPercent, saveOilFilterMinimumPercent } from '../products/oilFilterPricing'
 
 const days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
 
@@ -13,6 +14,8 @@ export default function SettingsPage() {
   const queryClient = useQueryClient()
   const settings = useQuery({ queryKey: ['settings'], queryFn: adminApi.settings })
   const [s, setS] = useState<AppSettings | null>(null)
+  const [oilFilterMinimumPercent, setOilFilterMinimumPercent] = useState(getOilFilterMinimumPercent)
+  const [oilFilterSettingsError, setOilFilterSettingsError] = useState<string | null>(null)
   useEffect(() => { if (settings.data) setS(settings.data) }, [settings.data])
   const save = useMutation({ mutationFn: () => adminApi.saveSettings(s!), onSuccess: (d) => queryClient.setQueryData(['settings'], d) })
   if (!s) return <PageLoading />
@@ -35,7 +38,7 @@ export default function SettingsPage() {
       {save.error && <InlineNotification kind="error" title="Not saved" subtitle={errorMessage(save.error)} lowContrast />}
       {save.isSuccess && <InlineNotification kind="success" title="Settings saved" lowContrast />}
       <Tabs>
-        <TabList aria-label="Settings groups"><Tab>Shop</Tab><Tab>Sales & credit</Tab><Tab>Weekly alert</Tab><Tab>Stock & QR</Tab><Tab>Numbering & messages</Tab></TabList>
+        <TabList aria-label="Settings groups"><Tab>Shop</Tab><Tab>Sales & credit</Tab><Tab>Weekly alert</Tab><Tab>Stock & QR</Tab><Tab>Oil filters</Tab><Tab>Numbering & messages</Tab></TabList>
         <TabPanels>
           <TabPanel><Grid narrow>
             {text('shop', 'name', 'Shop name')}{text('shop', 'phone', 'Phone')}{text('shop', 'address', 'Address', 16)}
@@ -72,6 +75,28 @@ export default function SettingsPage() {
             </Column>
             {check('qr', 'showPriceOnLabel', 'Print selling price on labels')}
             {check('qr', 'publicPage', 'Public QR page (customers scanning with their phone see name, brand and price only)')}
+          </Grid></TabPanel>
+          <TabPanel><Grid narrow>
+            <Column sm={4} md={4} lg={8}>
+              <NumberInput id="oil-filter-minimum-percent" label="Minimum selling price (% of MRP)" min={0.01} max={100} step={0.01} hideSteppers
+                helperText="Default: 89%. The MRP remains the maximum selling price."
+                value={oilFilterMinimumPercent}
+                onChange={(_e, { value }) => {
+                  const percent = Number(value)
+                  if (!Number.isFinite(percent) || percent <= 0 || percent > 100) return
+                  try {
+                    saveOilFilterMinimumPercent(percent)
+                    setOilFilterMinimumPercent(percent)
+                    setOilFilterSettingsError(null)
+                  } catch (error) {
+                    setOilFilterSettingsError(errorMessage(error))
+                  }
+                }} />
+            </Column>
+            <Column sm={4} md={8} lg={16}>
+              <p className="form-hint">Saved in this browser only. This setting is not written to the database or shared with other browsers.</p>
+              {oilFilterSettingsError && <InlineNotification kind="error" title="Could not save oil-filter setting" subtitle={oilFilterSettingsError} lowContrast />}
+            </Column>
           </Grid></TabPanel>
           <TabPanel><Grid narrow>
             {text('numbering', 'salePrefix', 'Sale prefix', 4)}{text('numbering', 'receiptPrefix', 'Receipt prefix', 4)}
