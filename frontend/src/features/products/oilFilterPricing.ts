@@ -1,24 +1,35 @@
 export const DEFAULT_OIL_FILTER_MINIMUM_PERCENT = 89
+export const DEFAULT_OIL_FILTER_COST_PERCENT = 75
 
-const storageKey = 'shop-management.oil-filter-minimum-percent'
+const minimumStorageKey = 'shop-management.oil-filter-minimum-percent'
+const costStorageKey = 'shop-management.oil-filter-cost-percent'
 
-export function getOilFilterMinimumPercent(): number {
-  const saved = window.localStorage.getItem(storageKey)
-  if (saved == null) return DEFAULT_OIL_FILTER_MINIMUM_PERCENT
+function getPercent(key: string, fallback: number): number {
+  const saved = window.localStorage.getItem(key)
+  if (saved == null) return fallback
 
   const percent = Number(saved)
   return Number.isFinite(percent) && percent > 0 && percent <= 100
     ? percent
-    : DEFAULT_OIL_FILTER_MINIMUM_PERCENT
+    : fallback
 }
 
-export function saveOilFilterMinimumPercent(percent: number): void {
+function savePercent(key: string, percent: number, label: string): void {
   if (!Number.isFinite(percent) || percent <= 0 || percent > 100) {
-    throw new RangeError('The minimum selling percentage must be greater than 0 and no more than 100.')
+    throw new RangeError(`The ${label} must be greater than 0 and no more than 100.`)
   }
-  window.localStorage.setItem(storageKey, String(percent))
+  window.localStorage.setItem(key, String(percent))
 }
+
+export const getOilFilterMinimumPercent = () => getPercent(minimumStorageKey, DEFAULT_OIL_FILTER_MINIMUM_PERCENT)
+export const saveOilFilterMinimumPercent = (percent: number) => savePercent(minimumStorageKey, percent, 'minimum selling percentage')
+export const getOilFilterCostPercent = () => getPercent(costStorageKey, DEFAULT_OIL_FILTER_COST_PERCENT)
+export const saveOilFilterCostPercent = (percent: number) => savePercent(costStorageKey, percent, 'cost percentage')
 
 export function oilFilterMinimumPrice(mrp: number, percent: number): number {
+  return Math.round(mrp * percent) / 100
+}
+
+export function oilFilterCostPrice(mrp: number, percent: number): number {
   return Math.round(mrp * percent) / 100
 }

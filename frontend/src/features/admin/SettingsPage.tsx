@@ -6,7 +6,9 @@ import { PageHeader } from '../../components/PageHeader'
 import { PageLoading } from '../../components/States'
 import { errorMessage } from '../../lib/api'
 import { adminApi, type AppSettings } from './api'
-import { getOilFilterMinimumPercent, saveOilFilterMinimumPercent } from '../products/oilFilterPricing'
+import {
+  getOilFilterCostPercent, getOilFilterMinimumPercent, saveOilFilterCostPercent, saveOilFilterMinimumPercent,
+} from '../products/oilFilterPricing'
 
 const days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
 
@@ -15,6 +17,7 @@ export default function SettingsPage() {
   const settings = useQuery({ queryKey: ['settings'], queryFn: adminApi.settings })
   const [s, setS] = useState<AppSettings | null>(null)
   const [oilFilterMinimumPercent, setOilFilterMinimumPercent] = useState(getOilFilterMinimumPercent)
+  const [oilFilterCostPercent, setOilFilterCostPercent] = useState(getOilFilterCostPercent)
   const [oilFilterSettingsError, setOilFilterSettingsError] = useState<string | null>(null)
   useEffect(() => { if (settings.data) setS(settings.data) }, [settings.data])
   const save = useMutation({ mutationFn: () => adminApi.saveSettings(s!), onSuccess: (d) => queryClient.setQueryData(['settings'], d) })
@@ -87,6 +90,22 @@ export default function SettingsPage() {
                   try {
                     saveOilFilterMinimumPercent(percent)
                     setOilFilterMinimumPercent(percent)
+                    setOilFilterSettingsError(null)
+                  } catch (error) {
+                    setOilFilterSettingsError(errorMessage(error))
+                  }
+                }} />
+            </Column>
+            <Column sm={4} md={4} lg={8}>
+              <NumberInput id="oil-filter-cost-percent" label="Cost price (% of MRP)" min={0.01} max={100} step={0.01} hideSteppers
+                helperText="Default: 75%. Cost is calculated automatically when entering MRP."
+                value={oilFilterCostPercent}
+                onChange={(_e, { value }) => {
+                  const percent = Number(value)
+                  if (!Number.isFinite(percent) || percent <= 0 || percent > 100) return
+                  try {
+                    saveOilFilterCostPercent(percent)
+                    setOilFilterCostPercent(percent)
                     setOilFilterSettingsError(null)
                   } catch (error) {
                     setOilFilterSettingsError(errorMessage(error))

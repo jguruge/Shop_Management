@@ -19,7 +19,7 @@ import { VehiclePicker } from './VehiclePicker'
 import { PricingSection, pricingBelowCost, soldByOptions } from './PricingSection'
 import { filterCatalogApi, filterCodes, filterKindLabel, productsApi, type FilterCatalogItem, type FilterKind, type ProductDetail, type SaveProduct } from './api'
 import { OilFilterPricingSection } from './OilFilterPricingSection'
-import { getOilFilterMinimumPercent, oilFilterMinimumPrice } from './oilFilterPricing'
+import { getOilFilterCostPercent, getOilFilterMinimumPercent, oilFilterCostPrice, oilFilterMinimumPrice } from './oilFilterPricing'
 
 const empty: SaveProduct = {
   name: '', sku: '', barcode: '', description: '', status: 'Active', productTypeId: null, categoryId: null, brandId: null, supplierId: null, unitId: 1,
@@ -59,6 +59,7 @@ export default function ProductFormPage() {
 
   const [form, setForm] = useState<SaveProduct>(empty)
   const [oilFilterMinimumPercent] = useState(getOilFilterMinimumPercent)
+  const [oilFilterCostPercent] = useState(getOilFilterCostPercent)
   const [error, setError] = useState<string | null>(null)
   const [confirmType, setConfirmType] = useState(false)
   const [duplicates, setDuplicates] = useState<{ id: number; sku: string; name: string; reason: string }[]>([])
@@ -169,6 +170,7 @@ export default function ProductFormPage() {
       confirmTypeChange,
       sku: form.sku || null,
       ...(isOilFilter ? {
+        costPrice: oilFilterCostPrice(form.sellingPrice, oilFilterCostPercent),
         minSellingPrice: form.sellingPrice > 0
           ? oilFilterMinimumPrice(form.sellingPrice, oilFilterMinimumPercent)
           : null,
@@ -177,7 +179,11 @@ export default function ProductFormPage() {
   }
 
   const belowCost = pricingBelowCost(isOilFilter
-    ? { ...form, minSellingPrice: form.sellingPrice > 0 ? oilFilterMinimumPrice(form.sellingPrice, oilFilterMinimumPercent) : null }
+    ? {
+      ...form,
+      costPrice: oilFilterCostPrice(form.sellingPrice, oilFilterCostPercent),
+      minSellingPrice: form.sellingPrice > 0 ? oilFilterMinimumPrice(form.sellingPrice, oilFilterMinimumPercent) : null,
+    }
     : form)
   const mainUnit = units.data?.find((u) => u.id === form.unitId)
   const soldBy = soldByOptions(mainUnit)
@@ -349,15 +355,17 @@ export default function ProductFormPage() {
           {isOilFilter ? (
             <OilFilterPricingSection
               form={form}
-              percent={oilFilterMinimumPercent}
+              minimumPercent={oilFilterMinimumPercent}
+              costPercent={oilFilterCostPercent}
               mainLabel={mainUnit?.symbol ?? 'unit'}
               isAdmin={isAdmin}
               isNew={!productId}
               currentStock={existing.data?.stockQuantity ?? 0}
-              onCostChange={(cost) => set('costPrice', cost)}
+              costPrice={oilFilterCostPrice(form.sellingPrice, oilFilterCostPercent)}
               onMrpChange={(mrp) => setForm((current) => ({
                 ...current,
                 sellingPrice: mrp,
+                costPrice: oilFilterCostPrice(mrp, oilFilterCostPercent),
                 minSellingPrice: mrp > 0 ? oilFilterMinimumPrice(mrp, oilFilterMinimumPercent) : null,
               }))}
             />

@@ -5,22 +5,23 @@ import { oilFilterMinimumPrice } from './oilFilterPricing'
 
 interface Props {
   form: SaveProduct
-  percent: number
+  minimumPercent: number
+  costPercent: number
   mainLabel: string
   isAdmin: boolean
   isNew: boolean
   currentStock: number
-  onCostChange: (cost: number) => void
+  costPrice: number
   onMrpChange: (mrp: number) => void
 }
 
 export function OilFilterPricingSection({
-  form, percent, mainLabel, isAdmin, isNew, currentStock, onCostChange, onMrpChange,
+  form, minimumPercent, costPercent, mainLabel, isAdmin, isNew, currentStock, costPrice, onMrpChange,
 }: Props) {
   const minimumPrice = form.sellingPrice > 0
-    ? oilFilterMinimumPrice(form.sellingPrice, percent)
+    ? oilFilterMinimumPrice(form.sellingPrice, minimumPercent)
     : ''
-  const pricingForm = { ...form, minSellingPrice: minimumPrice === '' ? null : minimumPrice }
+  const pricingForm = { ...form, costPrice, minSellingPrice: minimumPrice === '' ? null : minimumPrice }
   const belowCost = pricingBelowCost(pricingForm)
   const stockQty = isNew ? form.openingStock ?? 0 : currentStock
 
@@ -30,22 +31,22 @@ export function OilFilterPricingSection({
         <Grid narrow>
           <Column sm={4} md={4} lg={5}>
             <NumberInput id="oil-filter-cost" label={`Cost price per ${mainLabel}`} min={0} step={0.01} hideSteppers
-              value={form.costPrice} onChange={(_e, { value }) => onCostChange(Number(value) || 0)} />
+              value={costPrice} readOnly helperText={`${costPercent}% of MRP`} />
           </Column>
           <Column sm={4} md={4} lg={5}>
             <NumberInput id="oil-filter-mrp" label="MRP / maximum selling price *" min={0} step={0.01} hideSteppers
               value={form.sellingPrice} onChange={(_e, { value }) => onMrpChange(Number(value) || 0)} />
           </Column>
           <Column sm={4} md={4} lg={5}>
-            <NumberInput id="oil-filter-minimum" label={`Minimum selling price (${percent}% of MRP)`} min={0} step={0.01} hideSteppers
+            <NumberInput id="oil-filter-minimum" label={`Minimum selling price (${minimumPercent}% of MRP)`} min={0} step={0.01} hideSteppers
               value={minimumPrice} readOnly />
           </Column>
           <Column sm={4} md={8} lg={16}>
-            <p className="form-hint">The MRP is saved as the maximum price. The minimum is calculated using the oil-filter percentage in Settings.</p>
+            <p className="form-hint">Cost and minimum price are calculated from MRP using the oil-filter percentages in Settings.</p>
           </Column>
           <Column sm={4} md={8} lg={16}>
             <h4 className="modal-section">Profit</h4>
-            <ProfitTable mainLabel={mainLabel} costPrice={form.costPrice} sellingPrice={form.sellingPrice}
+            <ProfitTable mainLabel={mainLabel} costPrice={costPrice} sellingPrice={form.sellingPrice}
               minSellingPrice={pricingForm.minSellingPrice} sellUnits={form.sellUnits} stockQty={stockQty}
               stockLabel={isNew ? 'opening stock' : 'current stock'}
               emptyHint={isNew ? 'Enter opening stock in the Stock card to see the profit on your stock.' : 'Profit on stock appears when this product has stock.'} />
