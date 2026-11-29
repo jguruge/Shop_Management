@@ -176,7 +176,9 @@ export default function ProductFormPage() {
     })
   }
 
-  const belowCost = !isOilFilter && pricingBelowCost(form)
+  const belowCost = pricingBelowCost(isOilFilter
+    ? { ...form, minSellingPrice: form.sellingPrice > 0 ? oilFilterMinimumPrice(form.sellingPrice, oilFilterMinimumPercent) : null }
+    : form)
   const mainUnit = units.data?.find((u) => u.id === form.unitId)
   const soldBy = soldByOptions(mainUnit)
   const toggleSoldBy = (factor: number, label: string, checked: boolean) => {
@@ -348,6 +350,11 @@ export default function ProductFormPage() {
             <OilFilterPricingSection
               form={form}
               percent={oilFilterMinimumPercent}
+              mainLabel={mainUnit?.symbol ?? 'unit'}
+              isAdmin={isAdmin}
+              isNew={!productId}
+              currentStock={existing.data?.stockQuantity ?? 0}
+              onCostChange={(cost) => set('costPrice', cost)}
               onMrpChange={(mrp) => setForm((current) => ({
                 ...current,
                 sellingPrice: mrp,
