@@ -67,6 +67,8 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
     public async Task<byte[]> LabelsPdfAsync(LabelRequest request, CancellationToken ct)
     {
         if (request.Items.Count == 0) throw new BusinessRuleException("Choose at least one product.");
+        if (request.Items.Sum(i => (long)Math.Clamp(i.Copies, 1, 500)) > 10_000)
+            throw new BusinessRuleException("A print run can contain at most 10,000 labels.");
         var app = await settings.GetAsync(ct);
         var showPrice = request.ShowPrice ?? app.Qr.ShowPriceOnLabel;
         var showDescription = request.ShowDescription ?? true;
