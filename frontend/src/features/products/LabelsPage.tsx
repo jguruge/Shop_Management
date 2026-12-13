@@ -33,7 +33,9 @@ export default function LabelsPage() {
   const filter = { search: debounced || undefined, categoryId: categoryId || undefined, productTypeId: typeId || undefined, status: 'Active' as const }
   const results = useQuery({ queryKey: ['products', 'labels', filter], queryFn: () => productsApi.list({ ...filter, pageSize: 20 }) })
   const matchingCount = results.data?.total ?? 0
-  const labelCount = lines.reduce((total, line) => total + line.copies, 0)
+  const labelCount = size === 'a4grid100'
+    ? lines.length * 100
+    : lines.reduce((total, line) => total + line.copies, 0)
 
   const add = (p: ProductListItem | null) => {
     if (!p) return
@@ -67,7 +69,9 @@ export default function LabelsPage() {
         return [...merged.values()]
       })
       const capped = inStock.filter((p) => p.stockQuantity > 500).length
-      setNotice(`${matchingLines.length} matching products added or set to stock quantity${skipped ? `; ${skipped} out-of-stock products skipped` : ''}${capped ? `; ${capped} quantities capped at 500 labels` : ''}. Adjust copies before printing if needed.`)
+      setNotice(size === 'a4grid100'
+        ? `${matchingLines.length} matching products added${skipped ? `; ${skipped} out-of-stock products skipped` : ''}. Each selected product prints as one full sheet of 100 labels.`
+        : `${matchingLines.length} matching products added or set to stock quantity${skipped ? `; ${skipped} out-of-stock products skipped` : ''}${capped ? `; ${capped} quantities capped at 500 labels` : ''}. Adjust copies before printing if needed.`)
     } catch (e) {
       setError(errorMessage(e))
     } finally {
@@ -78,7 +82,9 @@ export default function LabelsPage() {
   const print = async () => {
     setError(null)
     if (labelCount > MAX_LABELS_PER_PRINT) {
-      setError(`A print run can contain up to ${MAX_LABELS_PER_PRINT.toLocaleString()} labels. Reduce the copy counts and try again.`)
+      setError(size === 'a4grid100'
+        ? 'A4 full-sheet printing supports up to 100 selected products per print run.'
+        : `A print run can contain up to ${MAX_LABELS_PER_PRINT.toLocaleString()} labels. Reduce the copy counts and try again.`)
       return
     }
     try {
@@ -109,7 +115,7 @@ export default function LabelsPage() {
             <Select id="size" labelText="Label size" value={size} onChange={(e) => setSize(e.target.value)}>
               <SelectItem value="50x30" text="50 × 30 mm (thermal)" />
               <SelectItem value="38x25" text="38 × 25 mm (thermal)" />
-              <SelectItem value="a4grid100" text="A4 10 × 10 sheet (100 labels)" />
+              <SelectItem value="a4grid100" text="A4 10 × 10 (100 labels per product)" />
               <SelectItem value="a4square" text="A4 tiny square sheet (10 × 11, mixed products)" />
               <SelectItem value="a4compact" text="A4 compact sheet (3 × 11, mixed products)" />
               <SelectItem value="a4" text="A4 standard sheet (3 × 8, mixed products)" />
@@ -121,21 +127,25 @@ export default function LabelsPage() {
             <Button kind="tertiary" renderIcon={addingAll ? undefined : Add} disabled={addingAll || matchingCount === 0} onClick={addAllMatching}>
               {addingAll ? <InlineLoading description="Adding matching products…" /> : `Add all ${matchingCount} matching with stock quantity`}
             </Button>
-            <span className="form-hint">Each in-stock item is added once; copies start at its current stock quantity and can be edited below.</span>
+            <span className="form-hint">{size === 'a4grid100'
+              ? 'Prints one full sheet of 100 labels for each selected product.'
+              : 'Each in-stock item is added once; copies start at its current stock quantity and can be edited below.'}</span>
           </div>
         </Tile>
         <SimpleTable rows={lines} rowKey={(l) => l.productId} emptyText="Add products to print labels."
           columns={[
             { key: 'name', header: 'Product', render: (l) => <>{l.name} <span className="cell-sub">{l.sku}</span></> },
             { key: 'stock', header: 'Stock quantity', render: (l) => l.stockQuantity ?? '—' },
-            { key: 'copies', header: 'Label copies', width: '10rem', render: (l) => (
+            { key: 'copies', header: 'Label copies', width: '10rem', render: (l) => size === 'a4grid100' ? '100 (one sheet)' : (
               <NumberInput id={`c-${l.productId}`} label="" hideLabel min={1} max={500} size="sm" value={l.copies}
                 onChange={(_e, { value }) => setLines((all) => all.map((x) => (x.productId === l.productId ? { ...x, copies: Number(value) || 1 } : x)))} />
             ) },
             { key: 'remove', header: '', width: '4rem', render: (l) => <Button kind="ghost" size="sm" hasIconOnly renderIcon={TrashCan} iconDescription="Remove" onClick={() => setLines((all) => all.filter((x) => x.productId !== l.productId))} /> },
           ]} />
         <div><Button renderIcon={Printer} disabled={lines.length === 0 || labelCount > MAX_LABELS_PER_PRINT} onClick={print}>Print {labelCount} labels</Button>
-          {labelCount > MAX_LABELS_PER_PRINT && <p className="form-hint">Reduce the copies to 10,000 labels or fewer for one print run.</p>}</div>
+          {labelCount > MAX_LABELS_PER_PRINT && <p className="form-hint">{size === 'a4grid100'
+            ? 'Remove products to print 100 or fewer sheets at one time.'
+            : 'Reduce the copies to 10,000 labels or fewer for one print run.'}</p>}</div>
       </Stack>
     </>
   )
