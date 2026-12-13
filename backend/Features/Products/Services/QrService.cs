@@ -96,6 +96,7 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
         return request.Size switch
         {
             "38x25" => ThermalLabels(labels, 38, 25, small: true),
+            "a4grid100" => A4Grid100Sheet(labels),
             "a4square" => A4SquareSheet(labels),
             "a4compact" => A4Sheet(labels, compact: true),
             "a4" => A4Sheet(labels),
@@ -141,6 +142,72 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                 }
             });
         })).GeneratePdf();
+
+    // Full-page 10 x 10 sticker grid. For 100 copies this produces one A4 page.
+    private static byte[] A4Grid100Sheet(List<Label> labels) =>
+        Document.Create(doc => doc.Page(page =>
+        {
+            page.Size(PageSizes.A4);
+            page.Margin(0);
+            page.PageColor(Colors.White);
+            page.Content().Table(table =>
+            {
+                table.ColumnsDefinition(c =>
+                {
+                    for (var column = 0; column < 10; column++) c.RelativeColumn();
+                });
+                foreach (var label in labels)
+                    table.Cell().Padding(0.25f, QuestPDF.Infrastructure.Unit.Millimetre)
+                        .Element(cell => cell.Border(0.32f).BorderColor(Colors.Grey.Lighten1)
+                            .PaddingHorizontal(0.6f, QuestPDF.Infrastructure.Unit.Millimetre)
+                            .PaddingVertical(0.6f, QuestPDF.Infrastructure.Unit.Millimetre)
+                            .Height(28, QuestPDF.Infrastructure.Unit.Millimetre)
+                            .Element(c => A4Grid100LabelContent(c, label)));
+            });
+        })).GeneratePdf();
+
+    private static void A4Grid100LabelContent(IContainer container, Label label) =>
+        container.Column(col =>
+        {
+            col.Item().Row(row =>
+            {
+                row.ConstantItem(4.2f, QuestPDF.Infrastructure.Unit.Millimetre)
+                    .Height(4.2f, QuestPDF.Infrastructure.Unit.Millimetre).Image(PdfBrand.Mark).FitArea();
+                row.RelativeItem().PaddingLeft(0.4f, QuestPDF.Infrastructure.Unit.Millimetre).Column(brand =>
+                {
+                    brand.Item().AlignCenter().Text("JAYASHAN").FontSize(5.5f).Bold().FontColor(PdfBrand.NavyDeep);
+                    brand.Item().AlignCenter().Background(PdfBrand.NavyDeep).PaddingHorizontal(0.5f)
+                        .Text("CYC MART & MOTORS").FontSize(3.1f).Bold().FontColor(PdfBrand.Amber);
+                });
+            });
+
+            col.Item().PaddingTop(0.45f, QuestPDF.Infrastructure.Unit.Millimetre).AlignCenter()
+                .Text(label.Name).FontSize(7).Bold().FontColor(PdfBrand.NavyDeep).ClampLines(1);
+            if (label.Description is not null)
+                col.Item().PaddingTop(0.15f, QuestPDF.Infrastructure.Unit.Millimetre).AlignCenter()
+                    .Text(label.Description).FontSize(5.2f).Bold().FontColor(PdfBrand.Ink).ClampLines(1);
+            if (!string.IsNullOrWhiteSpace(label.Attributes))
+                col.Item().PaddingTop(0.1f, QuestPDF.Infrastructure.Unit.Millimetre).AlignCenter()
+                    .Text(label.Attributes).FontSize(3.8f).FontColor(PdfBrand.Navy).ClampLines(1);
+
+            col.Item().PaddingTop(0.35f, QuestPDF.Infrastructure.Unit.Millimetre)
+                .Height(0.3f).Background(PdfBrand.Amber);
+            if (label.Phone is not null)
+                col.Item().PaddingTop(0.1f, QuestPDF.Infrastructure.Unit.Millimetre).AlignCenter()
+                    .Text(label.Phone).FontSize(3.8f).Bold().FontColor(PdfBrand.Navy);
+
+            col.Item().ExtendVertical();
+            if (label.Price is not null)
+                col.Item().Border(0.55f).BorderColor(PdfBrand.Amber).Background(PdfBrand.NavyDeep)
+                    .PaddingHorizontal(0.5f, QuestPDF.Infrastructure.Unit.Millimetre)
+                    .PaddingVertical(0.7f, QuestPDF.Infrastructure.Unit.Millimetre)
+                    .Row(row =>
+                    {
+                        row.AutoItem().AlignMiddle().Text("LKR").FontSize(4.2f).Bold().FontColor(PdfBrand.Amber);
+                        row.RelativeItem().AlignRight().AlignMiddle().Text(label.Price.Replace("LKR ", ""))
+                            .FontSize(6.4f).Bold().FontColor(Colors.White);
+                    });
+        });
 
     private static byte[] A4SquareSheet(List<Label> labels) =>
         Document.Create(doc => doc.Page(page =>
