@@ -24,10 +24,11 @@ public class PriceSheetService(AppDbContext db, SettingsService settings, ICurre
         new("sku", "Code", false, 2.2f), new("brand", "Brand", false, 2f), new("type", "Product type", false, 3f),
         new("category", "Category", false, 2.4f), new("unit", "Unit", false, 1.2f), new("description", "Description", false, 5f),
         new("min", "Minimum price", true, 2.2f), new("max", "Maximum price", true, 2.2f), new("garage", "Garage price", true, 2.2f),
+        new("cost", "Cost Price", true, 2.2f),
     ];
 
     private record Row(int Id, string Name, string Sku, string? Brand, string? Type, string? Category, string? Unit, string? Description,
-        decimal Max, decimal? Min, decimal? Garage);
+        decimal Max, decimal? Min, decimal? Garage, decimal Cost);
 
     public async Task<(byte[] Pdf, string FileName)> PdfAsync(PriceSheetRequest r, CancellationToken ct)
     {
@@ -35,6 +36,8 @@ public class PriceSheetService(AppDbContext db, SettingsService settings, ICurre
         if (ids.Count == 0) throw new BusinessRuleException("Add at least one item to the price list.");
         if (ids.Count > 2000) throw new BusinessRuleException("A price list can have at most 2,000 items.");
         var wanted = (r.Columns ?? ["sku", "unit", "min", "max"]).Select(c => c.ToLowerInvariant()).ToHashSet();
+        if (wanted.Contains("cost") && !currentUser.CanSeeCost)
+            throw new ForbiddenException("Only managers and admins can include cost price in a PDF.");
         var cols = All.Where(c => wanted.Contains(c.Key)).ToList();
         var issue = r.IssueDate ?? ShopClock.Today;
         if (r.ValidUntil is not null && r.ValidUntil < issue) throw new BusinessRuleException("'Valid until' must be on or after the issue date.");
@@ -42,7 +45,7 @@ public class PriceSheetService(AppDbContext db, SettingsService settings, ICurre
         var rows = await db.Products.AsNoTracking().Where(p => ids.Contains(p.Id))
             .Select(p => new Row(p.Id, p.Name, p.Sku, p.Brand != null ? p.Brand.Name : null, p.ProductType != null ? p.ProductType.Name : null,
                 p.Category != null ? p.Category.Name : null, p.Unit != null ? p.Unit.Symbol : null, p.Description,
-                p.SellingPrice, p.MinSellingPrice, p.GaragePrice))
+                p.SellingPrice, p.MinSellingPrice, p.GaragePrice, p.CostPrice))
             .ToListAsync(ct);
         // Keep the order the user put the items in
         var order = ids.Select((id, i) => (id, i)).ToDictionary(x => x.id, x => x.i);
@@ -75,6 +78,7 @@ public class PriceSheetService(AppDbContext db, SettingsService settings, ICurre
         "min" => x.Min is null ? "—" : PdfStyles.Money(x.Min.Value),
         "max" => PdfStyles.Money(x.Max),
         "garage" => x.Garage is null ? "—" : PdfStyles.Money(x.Garage.Value),
+        "cost" => PdfStyles.Money(x.Cost),
         _ => ""
     };
 

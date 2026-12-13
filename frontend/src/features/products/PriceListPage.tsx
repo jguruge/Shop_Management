@@ -13,26 +13,27 @@ import { formatAmount, formatNumber, todayIso } from '../../lib/format'
 import { catalogApi, flattenCategories } from '../catalog/api'
 import { productsApi, type ProductListItem } from './api'
 
-interface Item { id: number; name: string; sku: string; type: string | null; unit: string | null; min: number | null; max: number }
+interface Item { id: number; name: string; sku: string; type: string | null; unit: string | null; min: number | null; max: number; cost: number | null }
 
 // The item name always prints; these are optional
 const columns: { key: string; label: string }[] = [
   { key: 'sku', label: 'Code / SKU' }, { key: 'brand', label: 'Brand' }, { key: 'type', label: 'Product type' }, { key: 'category', label: 'Category' },
   { key: 'unit', label: 'Unit' }, { key: 'description', label: 'Description (vehicles it fits)' },
   { key: 'min', label: 'Minimum price' }, { key: 'max', label: 'Maximum price' }, { key: 'garage', label: 'Garage / wholesale price' },
+  { key: 'cost', label: 'Cost Price' },
 ]
 const PAGE = 50
 const STORE = 'priceList.draft'
 
-const toItem = (p: ProductListItem): Item => ({ id: p.id, name: p.name, sku: p.sku, type: p.productType ?? p.category, unit: p.unit, min: p.minSellingPrice, max: p.sellingPrice })
+const toItem = (p: ProductListItem): Item => ({ id: p.id, name: p.name, sku: p.sku, type: p.productType ?? p.category, unit: p.unit, min: p.minSellingPrice, max: p.sellingPrice, cost: p.costPrice })
 
 // The list being built is kept in this browser so it survives a reload (per device only)
 function loadDraft(): { items: Item[]; cols: string[] } {
   try {
     const d = JSON.parse(localStorage.getItem(STORE) ?? 'null')
-    if (d && Array.isArray(d.items) && Array.isArray(d.cols)) return d
+    if (d && Array.isArray(d.items) && Array.isArray(d.cols)) return { ...d, cols: [...new Set([...d.cols, 'cost'])] }
   } catch { /* storage unavailable */ }
-  return { items: [], cols: ['sku', 'unit', 'min', 'max'] }
+  return { items: [], cols: ['sku', 'unit', 'min', 'max', 'cost'] }
 }
 
 // Generate price list: pick items (by category, type or search), choose the columns, print a branded PDF
@@ -173,6 +174,7 @@ export default function PriceListPage() {
             { key: 'u', header: 'Unit', render: (i) => i.unit ?? '—' },
             { key: 'mi', header: 'Minimum', align: 'end', render: (i) => formatAmount(i.min) },
             { key: 'ma', header: 'Maximum', align: 'end', render: (i) => <strong>{formatAmount(i.max)}</strong> },
+            { key: 'co', header: 'Cost Price', align: 'end', render: (i) => formatAmount(i.cost) },
             { key: 'x', header: '', width: '4rem', render: (i) => <Button kind="ghost" size="sm" hasIconOnly renderIcon={TrashCan} iconDescription="Remove"
               onClick={() => setItems((cur) => cur.filter((x) => x.id !== i.id))} /> },
           ]} />

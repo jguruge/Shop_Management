@@ -139,7 +139,7 @@ public class FilterCatalogQuery : PageQuery
 
 // ---------- Price list for customers / suppliers (Generate price list) ----------
 
-// Columns: sku, brand, type, category, unit, description, min, max, garage (the item name is always printed)
+// Columns: sku, brand, type, category, unit, description, min, max, garage, cost (the item name is always printed)
 public record PriceSheetRequest(
     List<int> ProductIds,
     [StringLength(120)] string? Title,
