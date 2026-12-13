@@ -132,7 +132,7 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                 foreach (var label in labels)
                 {
                     if (compact)
-                        table.Cell().Border(0.3f).BorderColor(Colors.Grey.Lighten1).Padding(0.45f, QuestPDF.Infrastructure.Unit.Millimetre)
+                        table.Cell().Border(0.3f).BorderColor(Colors.Grey.Lighten1).Padding(1, QuestPDF.Infrastructure.Unit.Millimetre)
                             .Height(23.5f, QuestPDF.Infrastructure.Unit.Millimetre).Element(c => LabelContent(c, label, small: false, compact: true));
                     else
                         table.Cell().Border(0.3f).BorderColor(Colors.Grey.Lighten1).Padding(2, QuestPDF.Infrastructure.Unit.Millimetre)
@@ -150,9 +150,14 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                 row.ConstantItem(small ? 15 : compact ? 29 : 22, QuestPDF.Infrastructure.Unit.Millimetre).AlignLeft().AlignMiddle()
                     .Height(small ? 4.2f : compact ? 8 : 6, QuestPDF.Infrastructure.Unit.Millimetre).Image(PdfBrand.Logo).FitArea();
                 if (label.Price is not null)
-                    row.RelativeItem().AlignRight().AlignMiddle().Text(label.Price).FontSize(small ? 7.5f : compact ? 10 : 9.5f).Bold().FontColor(PdfBrand.NavyDeep);
+                {
+                    var price = row.RelativeItem().AlignMiddle();
+                    (compact ? price.AlignLeft() : price.AlignRight()).Text(label.Price)
+                        .FontSize(small ? 7.5f : compact ? 10 : 9.5f).Bold().FontColor(PdfBrand.NavyDeep);
+                }
             });
-            col.Item().PaddingTop(0.6f, QuestPDF.Infrastructure.Unit.Millimetre).Height(0.5f).Background(PdfBrand.Amber);
+            if (!compact)
+                col.Item().PaddingTop(0.6f, QuestPDF.Infrastructure.Unit.Millimetre).Height(0.5f).Background(PdfBrand.Amber);
             col.Item().PaddingTop(0.8f, QuestPDF.Infrastructure.Unit.Millimetre).Text(label.Name).FontSize(small ? 6 : 7).Bold().FontColor(PdfBrand.Ink).ClampLines(small ? 1 : 2);
             if (!string.IsNullOrEmpty(label.Attributes))
                 col.Item().Text(label.Attributes).FontSize(small ? 5 : 5.5f).FontColor(PdfBrand.Navy).ClampLines(1);
@@ -169,12 +174,20 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                     }
                     else t.Span(label.Description);
                 });
-            // SKU on the left, the shop's phone number (Settings › Shop) on the right
-            col.Item().ExtendVertical().AlignBottom().Row(row =>
-            {
-                row.RelativeItem().AlignBottom().Text(label.Sku).FontSize(small ? 4.5f : 5).FontColor(PdfBrand.Muted);
-                if (label.Phone is not null)
-                    row.AutoItem().AlignBottom().Text(label.Phone).FontSize(small ? 5 : 5.8f).Bold().FontColor(PdfBrand.Navy);
-            });
+            // Keep the phone beside the part number on compact labels; standard labels retain the bottom footer.
+            if (compact)
+                col.Item().PaddingTop(0.4f, QuestPDF.Infrastructure.Unit.Millimetre).Row(row =>
+                {
+                    row.RelativeItem().Text(label.Sku).FontSize(5).FontColor(PdfBrand.Muted);
+                    if (label.Phone is not null)
+                        row.AutoItem().Text(label.Phone).FontSize(5.8f).Bold().FontColor(PdfBrand.Navy);
+                });
+            else
+                col.Item().ExtendVertical().AlignBottom().Row(row =>
+                {
+                    row.RelativeItem().AlignBottom().Text(label.Sku).FontSize(small ? 4.5f : 5).FontColor(PdfBrand.Muted);
+                    if (label.Phone is not null)
+                        row.AutoItem().AlignBottom().Text(label.Phone).FontSize(small ? 5 : 5.8f).Bold().FontColor(PdfBrand.Navy);
+                });
         });
 }
