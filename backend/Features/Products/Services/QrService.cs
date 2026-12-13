@@ -1,4 +1,5 @@
 using Microsoft.EntityFrameworkCore;
+using System.Globalization;
 using QRCoder;
 using QuestPDF.Fluent;
 using QuestPDF.Helpers;
@@ -72,13 +73,16 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
         var app = await settings.GetAsync(ct);
         var showPrice = request.ShowPrice ?? app.Qr.ShowPriceOnLabel;
         var showDescription = request.ShowDescription ?? true;
+        var canSeeCost = currentUser.CanSeeCost;
         var ids = request.Items.Select(i => i.ProductId).Distinct().ToList();
 
         var rows = await db.Products.AsNoTracking()
             .Where(p => ids.Contains(p.Id))
             .Select(p => new
             {
-                p.Id, p.Name, p.Sku, p.Description, p.SellingPrice, Unit = p.Unit != null ? p.Unit.Symbol : null,
+                p.Id, p.Name, p.Sku, p.Description, p.SellingPrice,
+                CostPrice = canSeeCost ? p.CostPrice : (decimal?)null,
+                Unit = p.Unit != null ? p.Unit.Symbol : null,
                 Attributes = p.AttributeValues.Where(v => v.AttributeDefinition.ShowOnLabel)
                     .OrderBy(v => v.AttributeDefinition.DisplayOrder)
                     .Select(v => v.Value + (v.AttributeDefinition.Unit != null ? " " + v.AttributeDefinition.Unit : "")).ToList()
@@ -89,7 +93,8 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
             .SelectMany(i => Enumerable.Repeat(byId[i.ProductId], Math.Clamp(i.Copies, 1, 500)))
             .Select(r => new Label(r.Name, r.Sku, string.Join(" · ", r.Attributes),
                 showDescription && !string.IsNullOrWhiteSpace(r.Description) ? Squash(r.Description) : null,
-                showPrice ? $"MRP {r.SellingPrice:N2}" + (r.Unit is "L" ? " / L" : "") : null,
+                showPrice ? EncodePrice(r.SellingPrice) + (r.Unit is "L" ? " / L" : "") : null,
+                showPrice && r.CostPrice.HasValue ? EncodePrice(r.CostPrice.Value) : null,
                 string.IsNullOrWhiteSpace(app.Shop.Phone) ? null : $"Tel: {app.Shop.Phone.Trim()}"))
             .ToList();
 
@@ -98,9 +103,9 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
             "38x25" => ThermalLabels(labels, 38, 25, small: true),
             // 10 x 10 per page, different products together, using the copies sent by the page
             "a4" or "a4grid100" => RenderA4Grid100Pdf(labels.Select(l =>
-                new A4Grid100Label(l.Name, l.Description, l.Attributes, l.Price, l.Phone))),
+                new A4Grid100Label(l.Name, l.Description, l.Attributes, l.MrpCode, l.CostCode, l.Phone))),
             "a4square3cm" => RenderA4Square30Pdf(labels.Select(l =>
-                new A4Grid100Label(l.Name, l.Description, l.Attributes, l.Price, l.Phone))),
+                new A4Grid100Label(l.Name, l.Description, l.Attributes, l.MrpCode, l.CostCode, l.Phone))),
             "a4square" => A4SquareSheet(labels),
             "a4compact" => A4Sheet(labels, compact: true),
             _ => ThermalLabels(labels, 50, 30, small: false)
@@ -110,9 +115,16 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
     // One line of text: the description may hold line breaks
     private static string Squash(string text) => string.Join(" ", text.Split(['\r', '\n'], StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries));
 
-    private record Label(string Name, string Sku, string Attributes, string? Description, string? Price, string? Phone);
+    // MONEYTALKS maps 1..0 to M,O,N,E,Y,T,A,L,K,S.
+    private const string PriceDigitCodes = "SMONEYTALK";
+    private static string EncodePrice(decimal price) => string.Concat(
+        price.ToString("0.00", CultureInfo.InvariantCulture)
+            .Select(ch => ch is >= '0' and <= '9' ? PriceDigitCodes[ch - '0'] : ch));
 
-    public record A4Grid100Label(string Dimensions, string? ProductName, string? Attributes, string? Price, string? Phone = null);
+    private record Label(string Name, string Sku, string Attributes, string? Description, string? MrpCode, string? CostCode, string? Phone);
+
+    public record A4Grid100Label(string Dimensions, string? ProductName, string? Attributes,
+        string? MrpCode, string? CostCode, string? Phone = null);
 
     private const string CycMartPhone = "0712653502";
     private static readonly System.Text.RegularExpressions.Regex LabelReferencePattern = new(
@@ -232,12 +244,18 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                     .FontSize(4.8f).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
             });
 
-            if (!string.IsNullOrWhiteSpace(label.Price))
+            if (label.MrpCode is not null || label.CostCode is not null)
                 col.Item().PaddingTop(0.2f, mm).Height(4.3f, mm)
                     .Background(PdfBrand.NavyDeep).CornerRadius(0.9f, mm)
-                    .AlignMiddle().ScaleToFit().AlignCenter().Text(label.Price)
-                    .FontSize(Math.Min(7.4f, 84f / label.Price.Length))
-                    .Bold().FontColor(Colors.White).LineHeight(1.0f);
+                    .PaddingHorizontal(0.3f, mm).AlignMiddle().Column(prices =>
+                    {
+                        if (label.MrpCode is not null)
+                            prices.Item().AlignCenter().Text($"M: {label.MrpCode}")
+                                .FontSize(4.8f).Bold().FontColor(Colors.White).LineHeight(1.0f);
+                        if (label.CostCode is not null)
+                            prices.Item().AlignCenter().Text($"C: {label.CostCode}")
+                                .FontSize(4.8f).Bold().FontColor(Colors.White).LineHeight(1.0f);
+                    });
         });
 
     // A4 portrait: 3 x 3 cm labels, 6 across and 9 down (54 per page), 1 mm cutting gap
@@ -304,12 +322,18 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                     .FontSize(6).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
             });
 
-            if (!string.IsNullOrWhiteSpace(label.Price))
+            if (label.MrpCode is not null || label.CostCode is not null)
                 col.Item().PaddingTop(0.2f, mm).Height(4.8f, mm)
                     .Background(PdfBrand.NavyDeep).CornerRadius(0.9f, mm)
-                    .AlignMiddle().ScaleToFit().AlignCenter().Text(label.Price)
-                    .FontSize(Math.Min(10f, 130f / label.Price.Length))
-                    .Bold().FontColor(Colors.White).LineHeight(1.0f);
+                    .PaddingHorizontal(0.4f, mm).AlignMiddle().Column(prices =>
+                    {
+                        if (label.MrpCode is not null)
+                            prices.Item().AlignCenter().Text($"M: {label.MrpCode}")
+                                .FontSize(6.2f).Bold().FontColor(Colors.White).LineHeight(1.0f);
+                        if (label.CostCode is not null)
+                            prices.Item().AlignCenter().Text($"C: {label.CostCode}")
+                                .FontSize(6.2f).Bold().FontColor(Colors.White).LineHeight(1.0f);
+                    });
         });
 
     private static byte[] A4SquareSheet(List<Label> labels) =>
@@ -356,16 +380,17 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                     row.AutoItem().Text(label.Phone).FontSize(2.8f).Bold().FontColor(PdfBrand.Navy);
             });
             col.Item().ExtendVertical();
-            if (label.Price is not null)
+            if (label.MrpCode is not null || label.CostCode is not null)
                 col.Item().PaddingTop(0.25f, QuestPDF.Infrastructure.Unit.Millimetre)
                     .Border(0.4f).BorderColor(PdfBrand.Amber).Background(PdfBrand.NavyDeep)
                     .PaddingHorizontal(0.3f, QuestPDF.Infrastructure.Unit.Millimetre)
                     .PaddingVertical(0.2f, QuestPDF.Infrastructure.Unit.Millimetre)
-                    .Row(row =>
+                    .Column(prices =>
                     {
-                        row.AutoItem().AlignMiddle().Text("MRP").FontSize(2.5f).Bold().FontColor(PdfBrand.Amber);
-                        row.RelativeItem().AlignRight().AlignMiddle().Text(label.Price.Replace("MRP ", ""))
-                            .FontSize(4.2f).Bold().FontColor(Colors.White);
+                        if (label.MrpCode is not null)
+                            prices.Item().Text($"M: {label.MrpCode}").FontSize(2.6f).Bold().FontColor(Colors.White);
+                        if (label.CostCode is not null)
+                            prices.Item().Text($"C: {label.CostCode}").FontSize(2.6f).Bold().FontColor(Colors.White);
                     });
         });
 
@@ -377,11 +402,17 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
             {
                 row.ConstantItem(small ? 15 : compact ? 29 : 22, QuestPDF.Infrastructure.Unit.Millimetre).AlignLeft().AlignMiddle()
                     .Height(small ? 4.2f : compact ? 8 : 6, QuestPDF.Infrastructure.Unit.Millimetre).Image(PdfBrand.Logo).FitArea();
-                if (label.Price is not null)
+                if (label.MrpCode is not null || label.CostCode is not null)
                 {
                     var price = row.RelativeItem().AlignMiddle();
-                    (compact ? price.AlignLeft() : price.AlignRight()).Text(label.Price)
-                        .FontSize(small ? 7.5f : compact ? 10 : 9.5f).Bold().FontColor(PdfBrand.NavyDeep);
+                    (compact ? price.AlignLeft() : price.AlignRight()).Column(prices =>
+                    {
+                        var fontSize = small ? 4f : compact ? 6.2f : 6.6f;
+                        if (label.MrpCode is not null)
+                            prices.Item().Text($"M: {label.MrpCode}").FontSize(fontSize).Bold().FontColor(PdfBrand.NavyDeep);
+                        if (label.CostCode is not null)
+                            prices.Item().Text($"C: {label.CostCode}").FontSize(fontSize).Bold().FontColor(PdfBrand.NavyDeep);
+                    });
                 }
             });
             if (!compact)
