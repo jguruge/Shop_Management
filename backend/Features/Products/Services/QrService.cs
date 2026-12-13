@@ -156,12 +156,13 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
             });
         })).GeneratePdf();
 
-    // A4 portrait: 10 x 10 labels, each 19.3 x 28 mm with an 8.5 mm page margin.
+    // A4 portrait: 10 x 10 labels, each 19.3 x 28 mm
     public static byte[] RenderA4Grid100Pdf(IEnumerable<A4Grid100Label> labels) =>
         Document.Create(doc => doc.Page(page =>
         {
             page.Size(PageSizes.A4);
-            page.Margin(8.5f, QuestPDF.Infrastructure.Unit.Millimetre);
+            page.MarginHorizontal(8.5f, QuestPDF.Infrastructure.Unit.Millimetre);
+            page.MarginVertical(8, QuestPDF.Infrastructure.Unit.Millimetre); // leaves room for all 10 rows
             page.PageColor(Colors.White);
             page.Content().Table(table =>
             {
@@ -170,7 +171,8 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                     for (var column = 0; column < 10; column++) c.RelativeColumn();
                 });
                 foreach (var label in labels)
-                    table.Cell().Height(28, QuestPDF.Infrastructure.Unit.Millimetre)
+                    table.Cell().ShowEntire() // a label is never split over two pages
+                        .Height(28, QuestPDF.Infrastructure.Unit.Millimetre)
                         .Padding(0.15f, QuestPDF.Infrastructure.Unit.Millimetre)
                         .Border(0.3f).BorderColor("#999999")
                         .PaddingHorizontal(0.45f, QuestPDF.Infrastructure.Unit.Millimetre)
@@ -179,9 +181,11 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
             });
         })).GeneratePdf();
 
+    // Every part has a fixed height (26.5 mm in total), so the phone and price stay on the same label
     private static void A4Grid100LabelContent(IContainer container, A4Grid100Label label) =>
         container.Column(col =>
         {
+            const QuestPDF.Infrastructure.Unit mm = QuestPDF.Infrastructure.Unit.Millimetre;
             var headline = label.Dimensions;
             var reference = (string?)null;
             var name = label.ProductName;
@@ -194,48 +198,43 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                 reference = match.Groups[3].Value;
             }
 
-            col.Item().AlignCenter().Width(6.6f, QuestPDF.Infrastructure.Unit.Millimetre)
-                .Height(6.6f, QuestPDF.Infrastructure.Unit.Millimetre).Image(PdfBrand.Mark).FitArea();
-            col.Item().AlignCenter()
+            col.Item().Height(6.2f, mm).AlignCenter().Image(PdfBrand.Mark).FitArea();
+            col.Item().Height(3.3f, mm).ScaleToFit().AlignCenter()
                 .Text("JAYASHAN").FontSize(8.8f).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
-            col.Item().Background(PdfBrand.NavyDeep)
-                .PaddingVertical(0.2f, QuestPDF.Infrastructure.Unit.Millimetre).AlignCenter()
+            col.Item().Height(2.1f, mm).Background(PdfBrand.NavyDeep).AlignMiddle().ScaleToFit().AlignCenter()
                 .Text("OIL MART & MOTORS").FontSize(4.3f).Bold().FontColor(PdfBrand.Amber).LineHeight(1.0f);
-            col.Item().PaddingTop(0.4f, QuestPDF.Infrastructure.Unit.Millimetre)
-                .Height(0.25f, QuestPDF.Infrastructure.Unit.Millimetre).Background(PdfBrand.Amber);
+            col.Item().PaddingTop(0.4f, mm).Height(0.25f, mm).Background(PdfBrand.Amber);
 
-            col.Item().ExtendVertical().AlignMiddle().Column(mid =>
+            col.Item().Height(8, mm).AlignMiddle().ScaleToFit().Column(mid =>
             {
-                // Longer sizes get a smaller font
+                // Longer sizes get a smaller font, so they stay on one line
                 mid.Item().AlignCenter().Text(headline)
-                    .FontSize(Math.Clamp(80f / Math.Max(headline.Length, 1), 4.2f, 10f))
-                    .Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f).ClampLines(2);
+                    .FontSize(Math.Clamp(72f / Math.Max(headline.Length, 1), 4f, 10f))
+                    .Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
                 if (reference is not null)
                     mid.Item().AlignCenter().Text(reference)
-                        .FontSize(5.6f).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f).ClampLines(1);
+                        .FontSize(5.6f).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
                 if (!string.IsNullOrWhiteSpace(name))
                     mid.Item().AlignCenter().Text(name)
-                        .FontSize(5.4f).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f).ClampLines(2);
+                        .FontSize(5.2f).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f).ClampLines(2);
                 if (!string.IsNullOrWhiteSpace(label.Attributes))
                     mid.Item().AlignCenter().Text(label.Attributes)
                         .FontSize(4).FontColor(PdfBrand.Navy).LineHeight(1.0f).ClampLines(1);
             });
 
-            col.Item().AlignCenter().Row(row =>
+            col.Item().Height(1.9f, mm).ScaleToFit().AlignCenter().Row(row =>
             {
-                row.AutoItem().AlignMiddle().Width(1.4f, QuestPDF.Infrastructure.Unit.Millimetre)
-                    .Height(1.4f, QuestPDF.Infrastructure.Unit.Millimetre).Svg(PhoneIconSvg);
-                row.AutoItem().PaddingLeft(0.3f, QuestPDF.Infrastructure.Unit.Millimetre).AlignMiddle()
+                row.AutoItem().AlignMiddle().Width(1.4f, mm).Height(1.4f, mm).Svg(PhoneIconSvg);
+                row.AutoItem().PaddingLeft(0.3f, mm).AlignMiddle()
                     .Text(label.Phone?.Replace("Tel: ", "") ?? CycMartPhone)
                     .FontSize(4.8f).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
             });
 
             if (!string.IsNullOrWhiteSpace(label.Price))
-                col.Item().PaddingTop(0.3f, QuestPDF.Infrastructure.Unit.Millimetre)
-                    .Height(4.3f, QuestPDF.Infrastructure.Unit.Millimetre)
-                    .Background(PdfBrand.NavyDeep).CornerRadius(0.9f, QuestPDF.Infrastructure.Unit.Millimetre)
-                    .AlignCenter().AlignMiddle().Text(label.Price)
-                    .FontSize(Math.Min(7.4f, 86f / label.Price.Length))
+                col.Item().PaddingTop(0.2f, mm).Height(4.3f, mm)
+                    .Background(PdfBrand.NavyDeep).CornerRadius(0.9f, mm)
+                    .AlignMiddle().ScaleToFit().AlignCenter().Text(label.Price)
+                    .FontSize(Math.Min(7.4f, 84f / label.Price.Length))
                     .Bold().FontColor(Colors.White).LineHeight(1.0f);
         });
 
