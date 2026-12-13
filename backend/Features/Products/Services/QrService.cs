@@ -89,7 +89,7 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
             .SelectMany(i => Enumerable.Repeat(byId[i.ProductId], Math.Clamp(i.Copies, 1, 500)))
             .Select(r => new Label(r.Name, r.Sku, string.Join(" · ", r.Attributes),
                 showDescription && !string.IsNullOrWhiteSpace(r.Description) ? Squash(r.Description) : null,
-                showPrice ? $"LKR {r.SellingPrice:N2}" + (r.Unit is "L" ? " / L" : "") : null,
+                showPrice ? $"MRP {r.SellingPrice:N2}" + (r.Unit is "L" ? " / L" : "") : null,
                 string.IsNullOrWhiteSpace(app.Shop.Phone) ? null : $"Tel: {app.Shop.Phone.Trim()}"))
             .ToList();
 
@@ -363,8 +363,8 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                     .PaddingVertical(0.2f, QuestPDF.Infrastructure.Unit.Millimetre)
                     .Row(row =>
                     {
-                        row.AutoItem().AlignMiddle().Text("LKR").FontSize(2.5f).Bold().FontColor(PdfBrand.Amber);
-                        row.RelativeItem().AlignRight().AlignMiddle().Text(label.Price.Replace("LKR ", ""))
+                        row.AutoItem().AlignMiddle().Text("MRP").FontSize(2.5f).Bold().FontColor(PdfBrand.Amber);
+                        row.RelativeItem().AlignRight().AlignMiddle().Text(label.Price.Replace("MRP ", ""))
                             .FontSize(4.2f).Bold().FontColor(Colors.White);
                     });
         });
