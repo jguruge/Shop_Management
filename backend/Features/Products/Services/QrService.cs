@@ -153,12 +153,12 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
             });
         })).GeneratePdf();
 
-    // A4 portrait, 10 x 10, 4 mm page margin, 1 mm gap between labels
+    // A4 portrait: 10 x 10 labels, each 19.3 x 28 mm with an 8.5 mm page margin.
     public static byte[] RenderA4Grid100Pdf(IEnumerable<A4Grid100Label> labels) =>
         Document.Create(doc => doc.Page(page =>
         {
             page.Size(PageSizes.A4);
-            page.Margin(4, QuestPDF.Infrastructure.Unit.Millimetre);
+            page.Margin(8.5f, QuestPDF.Infrastructure.Unit.Millimetre);
             page.PageColor(Colors.White);
             page.Content().Table(table =>
             {
@@ -168,11 +168,11 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                 });
                 foreach (var label in labels)
                     table.Cell().ShowEntire()
-                        .Padding(0.5f, QuestPDF.Infrastructure.Unit.Millimetre)
-                        .Height(27.8f, QuestPDF.Infrastructure.Unit.Millimetre)
+                        .Height(28, QuestPDF.Infrastructure.Unit.Millimetre)
+                        .Padding(0.15f, QuestPDF.Infrastructure.Unit.Millimetre)
                         .Border(0.3f).BorderColor("#999999")
-                        .PaddingHorizontal(0.8f, QuestPDF.Infrastructure.Unit.Millimetre)
-                        .PaddingVertical(0.6f, QuestPDF.Infrastructure.Unit.Millimetre)
+                        .PaddingHorizontal(0.45f, QuestPDF.Infrastructure.Unit.Millimetre)
+                        .PaddingVertical(0.35f, QuestPDF.Infrastructure.Unit.Millimetre)
                         .Element(c => A4Grid100LabelContent(c, label));
             });
         })).GeneratePdf();
@@ -192,8 +192,8 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                 reference = match.Groups[3].Value;
             }
 
-            col.Item().AlignCenter().Width(7, QuestPDF.Infrastructure.Unit.Millimetre)
-                .Height(6, QuestPDF.Infrastructure.Unit.Millimetre).Image(PdfBrand.Mark).FitArea();
+            col.Item().AlignCenter().Width(6.6f, QuestPDF.Infrastructure.Unit.Millimetre)
+                .Height(6.6f, QuestPDF.Infrastructure.Unit.Millimetre).Image(PdfBrand.Mark).FitArea();
             col.Item().AlignCenter()
                 .Text("JAYASHAN").FontSize(8.8f).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
             col.Item().Background(PdfBrand.NavyDeep)
