@@ -96,6 +96,7 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
         return request.Size switch
         {
             "38x25" => ThermalLabels(labels, 38, 25, small: true),
+            "a4square" => A4SquareSheet(labels),
             "a4compact" => A4Sheet(labels, compact: true),
             "a4" => A4Sheet(labels),
             _ => ThermalLabels(labels, 50, 30, small: false)
@@ -140,6 +141,57 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                 }
             });
         })).GeneratePdf();
+
+    private static byte[] A4SquareSheet(List<Label> labels) =>
+        Document.Create(doc => doc.Page(page =>
+        {
+            page.Size(PageSizes.A4);
+            page.Margin(6, QuestPDF.Infrastructure.Unit.Millimetre);
+            page.PageColor(Colors.White);
+            page.Content().PaddingVertical(10.5f, QuestPDF.Infrastructure.Unit.Millimetre).Table(table =>
+            {
+                table.ColumnsDefinition(c => { c.RelativeColumn(); c.RelativeColumn(); c.RelativeColumn(); });
+                foreach (var label in labels)
+                    table.Cell().Border(0.35f).BorderColor(Colors.Grey.Lighten1)
+                        .Padding(1, QuestPDF.Infrastructure.Unit.Millimetre)
+                        .Height(64, QuestPDF.Infrastructure.Unit.Millimetre)
+                        .Element(c => SquareLabelContent(c, label));
+            });
+        })).GeneratePdf();
+
+    private static void SquareLabelContent(IContainer container, Label label) =>
+        container.Column(col =>
+        {
+            col.Item().AlignCenter().Width(56, QuestPDF.Infrastructure.Unit.Millimetre)
+                .Height(15, QuestPDF.Infrastructure.Unit.Millimetre).Image(PdfBrand.Logo).FitArea();
+            col.Item().PaddingTop(1, QuestPDF.Infrastructure.Unit.Millimetre).AlignCenter()
+                .Text(label.Name).FontSize(13).Bold().FontColor(PdfBrand.NavyDeep).ClampLines(2);
+            if (!string.IsNullOrWhiteSpace(label.Attributes))
+                col.Item().PaddingTop(0.5f, QuestPDF.Infrastructure.Unit.Millimetre).AlignCenter()
+                    .Text(label.Attributes).FontSize(7.5f).FontColor(PdfBrand.Navy).ClampLines(2);
+            if (label.Description is not null)
+                col.Item().PaddingTop(0.5f, QuestPDF.Infrastructure.Unit.Millimetre).AlignCenter()
+                    .Text(label.Description).FontSize(8).FontColor(PdfBrand.Ink).ClampLines(3);
+
+            col.Item().ExtendVertical();
+            col.Item().PaddingTop(1, QuestPDF.Infrastructure.Unit.Millimetre).Row(row =>
+            {
+                row.RelativeItem().Text(label.Sku).FontSize(7).FontColor(PdfBrand.Muted);
+                if (label.Phone is not null)
+                    row.AutoItem().Text(label.Phone).FontSize(7.5f).Bold().FontColor(PdfBrand.Navy);
+            });
+            if (label.Price is not null)
+                col.Item().PaddingTop(1, QuestPDF.Infrastructure.Unit.Millimetre)
+                    .Border(1.2f).BorderColor(PdfBrand.Amber).Background(PdfBrand.NavyDeep)
+                    .PaddingHorizontal(3, QuestPDF.Infrastructure.Unit.Millimetre)
+                    .PaddingVertical(1.5f, QuestPDF.Infrastructure.Unit.Millimetre)
+                    .Row(row =>
+                    {
+                        row.AutoItem().AlignMiddle().Text("LKR").FontSize(14).Bold().FontColor(PdfBrand.Amber);
+                        row.RelativeItem().AlignRight().AlignMiddle().Text(label.Price.Replace("LKR ", ""))
+                            .FontSize(20).Bold().FontColor(Colors.White);
+                    });
+        });
 
     // Logo and price across the top, then the name, the description (e.g. the vehicles a spare part fits) and the SKU
     private static void LabelContent(IContainer container, Label label, bool small, bool compact = false) =>

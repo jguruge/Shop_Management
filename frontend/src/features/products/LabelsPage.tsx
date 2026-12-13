@@ -16,7 +16,7 @@ const MAX_LABELS_PER_PRINT = 10_000
 export default function LabelsPage() {
   const initial = (useLocation().state as { items?: LabelLine[] } | null)?.items ?? []
   const [lines, setLines] = useState<LabelLine[]>(initial)
-  const [size, setSize] = useState('a4compact')
+  const [size, setSize] = useState('a4square')
   const [showPrice, setShowPrice] = useState(true)
   const [showDescription, setShowDescription] = useState(true)
   const [search, setSearch] = useState('')
@@ -109,6 +109,7 @@ export default function LabelsPage() {
             <Select id="size" labelText="Label size" value={size} onChange={(e) => setSize(e.target.value)}>
               <SelectItem value="50x30" text="50 × 30 mm (thermal)" />
               <SelectItem value="38x25" text="38 × 25 mm (thermal)" />
+              <SelectItem value="a4square" text="A4 square sheet (3 × 4, mixed products)" />
               <SelectItem value="a4compact" text="A4 compact sheet (3 × 11, mixed products)" />
               <SelectItem value="a4" text="A4 standard sheet (3 × 8, mixed products)" />
             </Select>
