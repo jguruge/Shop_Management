@@ -20,8 +20,13 @@ public class ProductService(IRepository<Product> repository) : IProductService
             Name = request.Name,
             Sku = request.Sku,
             Price = request.Price,
+            CostPrice = request.CostPrice ?? request.Price,
+            MinimumPrice = request.MinimumPrice ?? request.Price,
+            MaximumPrice = request.MaximumPrice ?? request.Price,
             StockQuantity = request.StockQuantity,
-            CategoryId = request.CategoryId
+            CategoryId = request.CategoryId,
+            Description = request.Description,
+            SupplierId = request.SupplierId
         };
         await repository.AddAsync(product, ct);
         await repository.SaveChangesAsync(ct);
@@ -36,5 +41,6 @@ public class ProductService(IRepository<Product> repository) : IProductService
     }
 
     private static ProductDto ToDto(Product p) =>
-        new(p.Id, p.Name, p.Sku, p.Price, p.StockQuantity, p.CategoryId);
+        new(p.Id, p.Name, p.Sku, p.Price, p.StockQuantity, p.CategoryId, p.Description,
+            p.CostPrice, p.MinimumPrice, p.MaximumPrice, p.SupplierId, p.Supplier?.Name);
 }
