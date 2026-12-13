@@ -109,7 +109,7 @@ export default function LabelsPage() {
             <Select id="size" labelText="Label size" value={size} onChange={(e) => setSize(e.target.value)}>
               <SelectItem value="50x30" text="50 × 30 mm (thermal)" />
               <SelectItem value="38x25" text="38 × 25 mm (thermal)" />
-              <SelectItem value="a4square" text="A4 square sheet (3 × 4, mixed products)" />
+              <SelectItem value="a4square" text="A4 tiny square sheet (10 × 11, mixed products)" />
               <SelectItem value="a4compact" text="A4 compact sheet (3 × 11, mixed products)" />
               <SelectItem value="a4" text="A4 standard sheet (3 × 8, mixed products)" />
             </Select>

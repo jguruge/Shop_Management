@@ -146,50 +146,56 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
         Document.Create(doc => doc.Page(page =>
         {
             page.Size(PageSizes.A4);
-            page.Margin(6, QuestPDF.Infrastructure.Unit.Millimetre);
+            page.Margin(5, QuestPDF.Infrastructure.Unit.Millimetre);
             page.PageColor(Colors.White);
-            page.Content().PaddingVertical(10.5f, QuestPDF.Infrastructure.Unit.Millimetre).Table(table =>
+            page.Content().PaddingVertical(33.5f, QuestPDF.Infrastructure.Unit.Millimetre).Table(table =>
             {
-                table.ColumnsDefinition(c => { c.RelativeColumn(); c.RelativeColumn(); c.RelativeColumn(); });
+                table.ColumnsDefinition(c =>
+                {
+                    for (var column = 0; column < 10; column++) c.RelativeColumn();
+                });
                 foreach (var label in labels)
                     table.Cell().Border(0.35f).BorderColor(Colors.Grey.Lighten1)
-                        .Padding(1, QuestPDF.Infrastructure.Unit.Millimetre)
-                        .Height(64, QuestPDF.Infrastructure.Unit.Millimetre)
-                        .Element(c => SquareLabelContent(c, label));
+                        .Padding(0.5f, QuestPDF.Infrastructure.Unit.Millimetre)
+                        .Height(19, QuestPDF.Infrastructure.Unit.Millimetre)
+                        .Element(c => TinySquareLabelContent(c, label));
             });
         })).GeneratePdf();
 
-    private static void SquareLabelContent(IContainer container, Label label) =>
+    private static void TinySquareLabelContent(IContainer container, Label label) =>
         container.Column(col =>
         {
-            col.Item().AlignCenter().Width(56, QuestPDF.Infrastructure.Unit.Millimetre)
-                .Height(15, QuestPDF.Infrastructure.Unit.Millimetre).Image(PdfBrand.Logo).FitArea();
-            col.Item().PaddingTop(1, QuestPDF.Infrastructure.Unit.Millimetre).AlignCenter()
-                .Text(label.Name).FontSize(13).Bold().FontColor(PdfBrand.NavyDeep).ClampLines(2);
-            if (!string.IsNullOrWhiteSpace(label.Attributes))
-                col.Item().PaddingTop(0.5f, QuestPDF.Infrastructure.Unit.Millimetre).AlignCenter()
-                    .Text(label.Attributes).FontSize(7.5f).FontColor(PdfBrand.Navy).ClampLines(2);
+            col.Item().AlignCenter().Width(18, QuestPDF.Infrastructure.Unit.Millimetre)
+                .Height(4.2f, QuestPDF.Infrastructure.Unit.Millimetre).Image(PdfBrand.Logo).FitArea();
+            col.Item().PaddingTop(0.25f, QuestPDF.Infrastructure.Unit.Millimetre).AlignCenter()
+                .Text(label.Name).FontSize(4.3f).Bold().FontColor(PdfBrand.NavyDeep).ClampLines(2);
+            if (!string.IsNullOrWhiteSpace(label.Sku))
+                col.Item().PaddingTop(0.15f, QuestPDF.Infrastructure.Unit.Millimetre).AlignCenter()
+                    .Text($"Code: {label.Sku}").FontSize(2.5f).FontColor(PdfBrand.Muted).ClampLines(1);
             if (label.Description is not null)
-                col.Item().PaddingTop(0.5f, QuestPDF.Infrastructure.Unit.Millimetre).AlignCenter()
-                    .Text(label.Description).FontSize(8).FontColor(PdfBrand.Ink).ClampLines(3);
+                col.Item().PaddingTop(0.2f, QuestPDF.Infrastructure.Unit.Millimetre).AlignCenter()
+                    .Text(label.Description).FontSize(3.1f).FontColor(PdfBrand.Ink).ClampLines(2);
+            if (!string.IsNullOrWhiteSpace(label.Attributes))
+                col.Item().PaddingTop(0.15f, QuestPDF.Infrastructure.Unit.Millimetre).AlignCenter()
+                    .Text(label.Attributes).FontSize(2.5f).FontColor(PdfBrand.Navy).ClampLines(1);
 
-            col.Item().ExtendVertical();
-            col.Item().PaddingTop(1, QuestPDF.Infrastructure.Unit.Millimetre).Row(row =>
+            col.Item().PaddingTop(0.2f, QuestPDF.Infrastructure.Unit.Millimetre).Height(0.25f).Background(PdfBrand.Amber);
+            col.Item().PaddingTop(0.25f, QuestPDF.Infrastructure.Unit.Millimetre).AlignCenter().Row(row =>
             {
-                row.RelativeItem().Text(label.Sku).FontSize(7).FontColor(PdfBrand.Muted);
                 if (label.Phone is not null)
-                    row.AutoItem().Text(label.Phone).FontSize(7.5f).Bold().FontColor(PdfBrand.Navy);
+                    row.AutoItem().Text(label.Phone).FontSize(2.8f).Bold().FontColor(PdfBrand.Navy);
             });
+            col.Item().ExtendVertical();
             if (label.Price is not null)
-                col.Item().PaddingTop(1, QuestPDF.Infrastructure.Unit.Millimetre)
-                    .Border(1.2f).BorderColor(PdfBrand.Amber).Background(PdfBrand.NavyDeep)
-                    .PaddingHorizontal(3, QuestPDF.Infrastructure.Unit.Millimetre)
-                    .PaddingVertical(1.5f, QuestPDF.Infrastructure.Unit.Millimetre)
+                col.Item().PaddingTop(0.25f, QuestPDF.Infrastructure.Unit.Millimetre)
+                    .Border(0.4f).BorderColor(PdfBrand.Amber).Background(PdfBrand.NavyDeep)
+                    .PaddingHorizontal(0.3f, QuestPDF.Infrastructure.Unit.Millimetre)
+                    .PaddingVertical(0.2f, QuestPDF.Infrastructure.Unit.Millimetre)
                     .Row(row =>
                     {
-                        row.AutoItem().AlignMiddle().Text("LKR").FontSize(14).Bold().FontColor(PdfBrand.Amber);
+                        row.AutoItem().AlignMiddle().Text("LKR").FontSize(2.5f).Bold().FontColor(PdfBrand.Amber);
                         row.RelativeItem().AlignRight().AlignMiddle().Text(label.Price.Replace("LKR ", ""))
-                            .FontSize(20).Bold().FontColor(Colors.White);
+                            .FontSize(4.2f).Bold().FontColor(Colors.White);
                     });
         });
 
