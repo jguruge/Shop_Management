@@ -177,13 +177,6 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
             });
         })).GeneratePdf();
 
-    // Rounded price box. The 176 x 43 view box matches the 17.6 x 4.3 mm space.
-    private const string PriceBoxSvg = """
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 43">
-          <rect width="176" height="43" rx="8" fill="#10275C"/>
-        </svg>
-        """;
-
     private static void A4Grid100LabelContent(IContainer container, A4Grid100Label label) =>
         container.Column(col =>
         {
@@ -237,13 +230,11 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
 
             if (!string.IsNullOrWhiteSpace(label.Price))
                 col.Item().PaddingTop(0.3f, QuestPDF.Infrastructure.Unit.Millimetre)
-                    .Height(4.3f, QuestPDF.Infrastructure.Unit.Millimetre).Layers(layers =>
-                    {
-                        layers.Layer().Svg(PriceBoxSvg);
-                        layers.PrimaryLayer().AlignCenter().AlignMiddle().Text(label.Price)
-                            .FontSize(Math.Min(7.4f, 86f / label.Price.Length))
-                            .Bold().FontColor(Colors.White).LineHeight(1.0f);
-                    });
+                    .Height(4.3f, QuestPDF.Infrastructure.Unit.Millimetre)
+                    .Background(PdfBrand.NavyDeep).CornerRadius(0.9f, QuestPDF.Infrastructure.Unit.Millimetre)
+                    .AlignCenter().AlignMiddle().Text(label.Price)
+                    .FontSize(Math.Min(7.4f, 86f / label.Price.Length))
+                    .Bold().FontColor(Colors.White).LineHeight(1.0f);
         });
 
     private static byte[] A4SquareSheet(List<Label> labels) =>

@@ -112,6 +112,22 @@ export async function fetchBlob(path: string, query?: Query, body?: unknown) {
 // Opens a PDF (receipt, label, report) in a new tab
 export async function openPdf(path: string, query?: Query, body?: unknown) {
   const tab = window.open('', '_blank')
+  if (tab) {
+    tab.document.write(`<!doctype html>
+      <html><head><title>Preparing PDF</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <style>
+          body{margin:0;font:16px system-ui,sans-serif;color:#161616;background:#f4f4f4}
+          main{max-width:34rem;margin:15vh auto;padding:2rem;background:#fff;border:1px solid #ddd}
+          .spinner{width:1.5rem;height:1.5rem;border:3px solid #d0d0d0;border-top-color:#4a6aad;border-radius:50%;animation:spin .8s linear infinite}
+          .status{display:flex;align-items:center;gap:.8rem;font-weight:600}
+          @keyframes spin{to{transform:rotate(360deg)}}
+        </style></head><body><main role="status" aria-live="polite">
+          <div class="status"><span class="spinner" aria-hidden="true"></span>Preparing your PDF…</div>
+          <p>Large print jobs can take a little while. This tab will open the PDF when it is ready.</p>
+        </main></body></html>`)
+    tab.document.close()
+  }
   try {
     const blob = await fetchBlob(path, query, body)
     const url = URL.createObjectURL(blob)

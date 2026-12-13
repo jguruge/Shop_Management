@@ -23,6 +23,7 @@ export default function LabelsPage() {
   const [categoryId, setCategoryId] = useState(0)
   const [typeId, setTypeId] = useState(0)
   const [addingAll, setAddingAll] = useState(false)
+  const [printing, setPrinting] = useState(false)
   const [notice, setNotice] = useState<string | null>(null)
   const [error, setError] = useState<string | null>(null)
   const debounced = useDebounced(search)
@@ -84,15 +85,19 @@ export default function LabelsPage() {
   }
 
   const print = async () => {
+    if (printing) return
     setError(null)
     if (labelCount > MAX_LABELS_PER_PRINT) {
       setError(`A print run can contain up to ${MAX_LABELS_PER_PRINT.toLocaleString()} labels. Reduce the copy counts and try again.`)
       return
     }
     try {
+      setPrinting(true)
       await openPdf('/labels', undefined, { items: lines.map((l) => ({ productId: l.productId, copies: l.copies })), size, showPrice, showDescription })
     } catch (e) {
       setError(errorMessage(e))
+    } finally {
+      setPrinting(false)
     }
   }
 
@@ -142,7 +147,9 @@ export default function LabelsPage() {
             ) },
             { key: 'remove', header: '', width: '4rem', render: (l) => <Button kind="ghost" size="sm" hasIconOnly renderIcon={TrashCan} iconDescription="Remove" onClick={() => setLines((all) => all.filter((x) => x.productId !== l.productId))} /> },
           ]} />
-        <div><Button renderIcon={Printer} disabled={lines.length === 0 || labelCount > MAX_LABELS_PER_PRINT} onClick={print}>Print {labelCount} labels</Button>
+        <div><Button renderIcon={printing ? undefined : Printer} disabled={lines.length === 0 || printing || labelCount > MAX_LABELS_PER_PRINT} onClick={print}>
+          {printing ? <InlineLoading description="Generating label PDF…" /> : `Print ${labelCount} labels`}
+        </Button>
           {labelCount > MAX_LABELS_PER_PRINT && <p className="form-hint">Reduce the copies to 10,000 labels or fewer for one print run.</p>}</div>
       </Stack>
     </>
