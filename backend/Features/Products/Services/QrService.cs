@@ -113,6 +113,9 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
     public record A4Grid100Label(string Dimensions, string? ProductName, string? Attributes, string? Price, string? Phone = null);
 
     private const string CycMartPhone = "0712653502";
+    private static readonly System.Text.RegularExpressions.Regex LabelReferencePattern = new(
+        @"^(.+?)\s+(\S*\d\S*)\s+(\([^)]+\))$",
+        System.Text.RegularExpressions.RegexOptions.Compiled | System.Text.RegularExpressions.RegexOptions.CultureInvariant);
     private const string PhoneIconSvg = """
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
           <path fill="#12306B" d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/>
@@ -167,8 +170,7 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                     for (var column = 0; column < 10; column++) c.RelativeColumn();
                 });
                 foreach (var label in labels)
-                    table.Cell().ShowEntire()
-                        .Height(28, QuestPDF.Infrastructure.Unit.Millimetre)
+                    table.Cell().Height(28, QuestPDF.Infrastructure.Unit.Millimetre)
                         .Padding(0.15f, QuestPDF.Infrastructure.Unit.Millimetre)
                         .Border(0.3f).BorderColor("#999999")
                         .PaddingHorizontal(0.45f, QuestPDF.Infrastructure.Unit.Millimetre)
@@ -184,7 +186,7 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
             var reference = (string?)null;
             var name = label.ProductName;
             // "Sakura air filter SA-143 (A-1117)" shows SA-143 large, then (A-1117), then the name
-            var match = System.Text.RegularExpressions.Regex.Match(headline, @"^(.+?)\s+(\S*\d\S*)\s+(\([^)]+\))$");
+            var match = LabelReferencePattern.Match(headline);
             if (match.Success)
             {
                 name = match.Groups[1].Value;
@@ -202,15 +204,15 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
             col.Item().PaddingTop(0.4f, QuestPDF.Infrastructure.Unit.Millimetre)
                 .Height(0.25f, QuestPDF.Infrastructure.Unit.Millimetre).Background(PdfBrand.Amber);
 
-            col.Item().ExtendVertical().AlignMiddle().ScaleToFit().Column(mid =>
+            col.Item().ExtendVertical().AlignMiddle().Column(mid =>
             {
                 // Longer sizes get a smaller font
                 mid.Item().AlignCenter().Text(headline)
-                    .FontSize(Math.Clamp(80f / Math.Max(headline.Length, 1), 5f, 10f))
-                    .Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
+                    .FontSize(Math.Clamp(80f / Math.Max(headline.Length, 1), 4.2f, 10f))
+                    .Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f).ClampLines(2);
                 if (reference is not null)
                     mid.Item().AlignCenter().Text(reference)
-                        .FontSize(5.6f).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
+                        .FontSize(5.6f).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f).ClampLines(1);
                 if (!string.IsNullOrWhiteSpace(name))
                     mid.Item().AlignCenter().Text(name)
                         .FontSize(5.4f).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f).ClampLines(2);
