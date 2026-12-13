@@ -202,7 +202,7 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
             col.Item().Height(3.3f, mm).ScaleToFit().AlignCenter()
                 .Text("JAYASHAN").FontSize(8.8f).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
             col.Item().Height(2.1f, mm).Background(PdfBrand.NavyDeep).AlignMiddle().ScaleToFit().AlignCenter()
-                .Text("OIL MART & MOTORS").FontSize(4.3f).Bold().FontColor(PdfBrand.Amber).LineHeight(1.0f);
+                .Text("MOTORS & OIL MART").FontSize(4.3f).Bold().FontColor(PdfBrand.Amber).LineHeight(1.0f);
             col.Item().PaddingTop(0.4f, mm).Height(0.25f, mm).Background(PdfBrand.Amber);
 
             col.Item().Height(8, mm).AlignMiddle().ScaleToFit().Column(mid =>
