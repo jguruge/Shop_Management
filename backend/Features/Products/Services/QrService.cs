@@ -96,6 +96,7 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
         return request.Size switch
         {
             "38x25" => ThermalLabels(labels, 38, 25, small: true),
+            "a4compact" => A4Sheet(labels, compact: true),
             "a4" => A4Sheet(labels),
             _ => ThermalLabels(labels, 50, 30, small: false)
         };
@@ -119,31 +120,37 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                 });
         }).GeneratePdf();
 
-    private static byte[] A4Sheet(List<Label> labels) =>
+    private static byte[] A4Sheet(List<Label> labels, bool compact = false) =>
         Document.Create(doc => doc.Page(page =>
         {
             page.Size(PageSizes.A4);
-            page.Margin(8, QuestPDF.Infrastructure.Unit.Millimetre);
+            page.Margin(compact ? 6 : 8, QuestPDF.Infrastructure.Unit.Millimetre);
             page.PageColor(Colors.White);
             page.Content().Table(table =>
             {
                 table.ColumnsDefinition(c => { c.RelativeColumn(); c.RelativeColumn(); c.RelativeColumn(); });
                 foreach (var label in labels)
-                    table.Cell().Border(0.3f).BorderColor(Colors.Grey.Lighten1).Padding(2, QuestPDF.Infrastructure.Unit.Millimetre)
-                        .Height(31, QuestPDF.Infrastructure.Unit.Millimetre).Element(c => LabelContent(c, label, small: false));
+                {
+                    if (compact)
+                        table.Cell().Border(0.3f).BorderColor(Colors.Grey.Lighten1).Padding(0.45f, QuestPDF.Infrastructure.Unit.Millimetre)
+                            .Height(23.5f, QuestPDF.Infrastructure.Unit.Millimetre).Element(c => LabelContent(c, label, small: false, compact: true));
+                    else
+                        table.Cell().Border(0.3f).BorderColor(Colors.Grey.Lighten1).Padding(2, QuestPDF.Infrastructure.Unit.Millimetre)
+                            .Height(31, QuestPDF.Infrastructure.Unit.Millimetre).Element(c => LabelContent(c, label, small: false));
+                }
             });
         })).GeneratePdf();
 
     // Logo and price across the top, then the name, the description (e.g. the vehicles a spare part fits) and the SKU
-    private static void LabelContent(IContainer container, Label label, bool small) =>
+    private static void LabelContent(IContainer container, Label label, bool small, bool compact = false) =>
         container.Column(col =>
         {
             col.Item().Row(row =>
             {
-                row.ConstantItem(small ? 15 : 22, QuestPDF.Infrastructure.Unit.Millimetre).AlignLeft().AlignMiddle()
-                    .Height(small ? 4.2f : 6, QuestPDF.Infrastructure.Unit.Millimetre).Image(PdfBrand.Logo).FitArea();
+                row.ConstantItem(small ? 15 : compact ? 29 : 22, QuestPDF.Infrastructure.Unit.Millimetre).AlignLeft().AlignMiddle()
+                    .Height(small ? 4.2f : compact ? 8 : 6, QuestPDF.Infrastructure.Unit.Millimetre).Image(PdfBrand.Logo).FitArea();
                 if (label.Price is not null)
-                    row.RelativeItem().AlignRight().AlignMiddle().Text(label.Price).FontSize(small ? 7.5f : 9.5f).Bold().FontColor(PdfBrand.NavyDeep);
+                    row.RelativeItem().AlignRight().AlignMiddle().Text(label.Price).FontSize(small ? 7.5f : compact ? 10 : 9.5f).Bold().FontColor(PdfBrand.NavyDeep);
             });
             col.Item().PaddingTop(0.6f, QuestPDF.Infrastructure.Unit.Millimetre).Height(0.5f).Background(PdfBrand.Amber);
             col.Item().PaddingTop(0.8f, QuestPDF.Infrastructure.Unit.Millimetre).Text(label.Name).FontSize(small ? 6 : 7).Bold().FontColor(PdfBrand.Ink).ClampLines(small ? 1 : 2);
@@ -153,7 +160,7 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                 col.Item().Text(t =>
                 {
                     t.DefaultTextStyle(x => x.FontSize(small ? 4.8f : 5.3f).FontColor(PdfBrand.Ink).LineHeight(1.05f));
-                    t.ClampLines(small ? 3 : 5);
+                    t.ClampLines(small ? 3 : compact ? 2 : 5);
                     // "Fits:" (vehicle compatibility added at registration) stands out
                     if (label.Description.StartsWith("Fits:", StringComparison.OrdinalIgnoreCase))
                     {
