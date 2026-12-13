@@ -99,6 +99,8 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
             // 10 x 10 per page, different products together, using the copies sent by the page
             "a4" or "a4grid100" => RenderA4Grid100Pdf(labels.Select(l =>
                 new A4Grid100Label(l.Name, l.Description, l.Attributes, l.Price, l.Phone))),
+            "a4square3cm" => RenderA4Square30Pdf(labels.Select(l =>
+                new A4Grid100Label(l.Name, l.Description, l.Attributes, l.Price, l.Phone))),
             "a4square" => A4SquareSheet(labels),
             "a4compact" => A4Sheet(labels, compact: true),
             _ => ThermalLabels(labels, 50, 30, small: false)
@@ -235,6 +237,78 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                     .Background(PdfBrand.NavyDeep).CornerRadius(0.9f, mm)
                     .AlignMiddle().ScaleToFit().AlignCenter().Text(label.Price)
                     .FontSize(Math.Min(7.4f, 84f / label.Price.Length))
+                    .Bold().FontColor(Colors.White).LineHeight(1.0f);
+        });
+
+    // A4 portrait: 3 x 3 cm labels, 6 across and 9 down (54 per page), 1 mm cutting gap
+    public static byte[] RenderA4Square30Pdf(IEnumerable<A4Grid100Label> labels) =>
+        Document.Create(doc => doc.Page(page =>
+        {
+            const QuestPDF.Infrastructure.Unit mm = QuestPDF.Infrastructure.Unit.Millimetre;
+            page.Size(PageSizes.A4);
+            page.MarginHorizontal(12, mm);
+            page.MarginVertical(8.5f, mm);
+            page.PageColor(Colors.White);
+            page.Content().Table(table =>
+            {
+                table.ColumnsDefinition(c =>
+                {
+                    for (var column = 0; column < 6; column++) c.ConstantColumn(31, mm);
+                });
+                foreach (var label in labels)
+                    table.Cell().ShowEntire().Height(31, mm).Padding(0.5f, mm)
+                        .Border(0.3f).BorderColor("#999999")
+                        .PaddingHorizontal(1, mm).PaddingVertical(0.5f, mm)
+                        .Element(c => A4Square30LabelContent(c, label));
+            });
+        })).GeneratePdf();
+
+    private static void A4Square30LabelContent(IContainer container, A4Grid100Label label) =>
+        container.Column(col =>
+        {
+            const QuestPDF.Infrastructure.Unit mm = QuestPDF.Infrastructure.Unit.Millimetre;
+            var headline = label.Dimensions;
+            var name = label.ProductName;
+            var match = LabelReferencePattern.Match(headline);
+            if (match.Success)
+            {
+                name = $"{match.Groups[3].Value} {match.Groups[1].Value}";
+                headline = match.Groups[2].Value;
+            }
+
+            col.Item().Height(5.3f, mm).AlignCenter().Image(PdfBrand.Mark).FitArea();
+            col.Item().Height(3.4f, mm).ScaleToFit().AlignCenter()
+                .Text("JAYASHAN").FontSize(9.5f).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
+            col.Item().Height(2.4f, mm).Background(PdfBrand.NavyDeep).AlignMiddle().ScaleToFit().AlignCenter()
+                .Text("MOTORS & OIL MART").FontSize(5.4f).Bold().FontColor(PdfBrand.Amber).LineHeight(1.0f);
+            col.Item().PaddingTop(0.35f, mm).Height(0.25f, mm).Background(PdfBrand.Amber);
+
+            col.Item().Height(9.2f, mm).AlignMiddle().ScaleToFit().Column(mid =>
+            {
+                mid.Item().AlignCenter().Text(headline)
+                    .FontSize(Math.Clamp(115f / Math.Max(headline.Length, 1), 6f, 13f))
+                    .Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
+                if (!string.IsNullOrWhiteSpace(name))
+                    mid.Item().AlignCenter().Text(name)
+                        .FontSize(6.2f).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f).ClampLines(2);
+                if (!string.IsNullOrWhiteSpace(label.Attributes))
+                    mid.Item().AlignCenter().Text(label.Attributes)
+                        .FontSize(5).FontColor(PdfBrand.Navy).LineHeight(1.0f).ClampLines(1);
+            });
+
+            col.Item().Height(2.2f, mm).ScaleToFit().AlignCenter().Row(row =>
+            {
+                row.AutoItem().AlignMiddle().Width(1.7f, mm).Height(1.7f, mm).Svg(PhoneIconSvg);
+                row.AutoItem().PaddingLeft(0.4f, mm).AlignMiddle()
+                    .Text(label.Phone?.Replace("Tel: ", "") ?? CycMartPhone)
+                    .FontSize(6).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
+            });
+
+            if (!string.IsNullOrWhiteSpace(label.Price))
+                col.Item().PaddingTop(0.2f, mm).Height(4.8f, mm)
+                    .Background(PdfBrand.NavyDeep).CornerRadius(0.9f, mm)
+                    .AlignMiddle().ScaleToFit().AlignCenter().Text(label.Price)
+                    .FontSize(Math.Min(10f, 130f / label.Price.Length))
                     .Bold().FontColor(Colors.White).LineHeight(1.0f);
         });
 
