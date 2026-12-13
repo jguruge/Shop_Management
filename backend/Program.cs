@@ -68,6 +68,11 @@ builder.Services.AddRateLimiter(options =>
 });
 
 var allowedOrigins = builder.Configuration.GetSection("Cors:AllowedOrigins").Get<string[]>() ?? [];
+// Always allow the deployed web app even when hosting environment variables replace config arrays.
+allowedOrigins = allowedOrigins
+    .Append("https://shop-management-1-ayqw.onrender.com")
+    .Distinct(StringComparer.OrdinalIgnoreCase)
+    .ToArray();
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("Frontend", policy => policy
