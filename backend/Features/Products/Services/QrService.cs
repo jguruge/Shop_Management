@@ -122,10 +122,10 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
         price.ToString("0.00", CultureInfo.InvariantCulture)
             .Select(ch => ch is >= '0' and <= '9' ? PriceDigitCodes[ch - '0'] : ch));
 
-    private record Label(string Name, string Sku, string Attributes, string? Description, string? MrpCode, string? CostCode, string? Phone);
+    private record Label(string Name, string Sku, string Attributes, string? Description, string? MrpCode, string? CostCode, string? Phone, bool IsFiller = false);
 
     public record A4Grid100Label(string Dimensions, string? ProductName, string? Attributes,
-        string? MrpCode, string? CostCode, string? Phone = null);
+        string? MrpCode, string? CostCode, string? Phone = null, bool IsFiller = false);
 
     private static void FillLastA4Page<T>(List<T> labels, int labelsPerPage, Func<T> blankLabel)
     {
@@ -136,14 +136,16 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
     }
 
     private static Label BlankLabel(List<Label> labels) => new(
-        "", "", "", "Description: __________________", "",
+        "", "", "", null, "",
         labels.Any(label => label.CostCode is not null) ? "" : null,
-        labels[0].Phone);
+        labels[0].Phone,
+        IsFiller: true);
 
     private static A4Grid100Label BlankGridLabel(List<A4Grid100Label> labels) => new(
-        "", "Description: __________________", null, "",
+        "", null, null, "",
         labels.Any(label => label.CostCode is not null) ? "" : null,
-        labels[0].Phone);
+        labels[0].Phone,
+        IsFiller: true);
 
     private const string CycMartPhone = "0712653502";
     private static readonly System.Text.RegularExpressions.Regex LabelReferencePattern = new(
@@ -274,17 +276,25 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
             });
 
             if (label.MrpCode is not null || label.CostCode is not null)
-                col.Item().PaddingTop(0.2f, mm).Height(4.3f, mm)
-                    .Background(PdfBrand.NavyDeep).CornerRadius(0.9f, mm)
-                    .PaddingHorizontal(0.3f, mm).AlignMiddle().Column(prices =>
+            {
+                var priceFields = col.Item().PaddingTop(0.2f, mm).Height(4.3f, mm);
+                if (!label.IsFiller)
+                    priceFields = priceFields.Background(PdfBrand.NavyDeep).CornerRadius(0.9f, mm)
+                        .PaddingHorizontal(0.3f, mm).AlignMiddle();
+                else
+                    priceFields = priceFields.AlignMiddle();
+                priceFields.Column(prices =>
                     {
                         if (label.MrpCode is not null)
-                            prices.Item().AlignCenter().Text($"M: {label.MrpCode}")
-                                .FontSize(4.8f).Bold().FontColor(Colors.White).LineHeight(1.0f);
+                            (label.IsFiller ? prices.Item().AlignLeft() : prices.Item().AlignCenter())
+                                .Text($"M: {label.MrpCode}")
+                                .FontSize(4.8f).Bold().FontColor(label.IsFiller ? PdfBrand.NavyDeep : Colors.White).LineHeight(1.0f);
                         if (label.CostCode is not null)
-                            prices.Item().AlignCenter().Text($"C: {label.CostCode}")
-                                .FontSize(4.8f).Bold().FontColor(Colors.White).LineHeight(1.0f);
+                            (label.IsFiller ? prices.Item().AlignLeft() : prices.Item().AlignCenter())
+                                .Text($"C: {label.CostCode}")
+                                .FontSize(4.8f).Bold().FontColor(label.IsFiller ? PdfBrand.NavyDeep : Colors.White).LineHeight(1.0f);
                     });
+            }
         });
 
     // A4 portrait: 3 x 3 cm labels, 6 across and 9 down (54 per page), 1 mm cutting gap
@@ -357,17 +367,25 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
             });
 
             if (label.MrpCode is not null || label.CostCode is not null)
-                col.Item().PaddingTop(0.2f, mm).Height(4.8f, mm)
-                    .Background(PdfBrand.NavyDeep).CornerRadius(0.9f, mm)
-                    .PaddingHorizontal(0.4f, mm).AlignMiddle().Column(prices =>
+            {
+                var priceFields = col.Item().PaddingTop(0.2f, mm).Height(4.8f, mm);
+                if (!label.IsFiller)
+                    priceFields = priceFields.Background(PdfBrand.NavyDeep).CornerRadius(0.9f, mm)
+                        .PaddingHorizontal(0.4f, mm).AlignMiddle();
+                else
+                    priceFields = priceFields.AlignMiddle();
+                priceFields.Column(prices =>
                     {
                         if (label.MrpCode is not null)
-                            prices.Item().AlignCenter().Text($"M: {label.MrpCode}")
-                                .FontSize(6.2f).Bold().FontColor(Colors.White).LineHeight(1.0f);
+                            (label.IsFiller ? prices.Item().AlignLeft() : prices.Item().AlignCenter())
+                                .Text($"M: {label.MrpCode}")
+                                .FontSize(6.2f).Bold().FontColor(label.IsFiller ? PdfBrand.NavyDeep : Colors.White).LineHeight(1.0f);
                         if (label.CostCode is not null)
-                            prices.Item().AlignCenter().Text($"C: {label.CostCode}")
-                                .FontSize(6.2f).Bold().FontColor(Colors.White).LineHeight(1.0f);
+                            (label.IsFiller ? prices.Item().AlignLeft() : prices.Item().AlignCenter())
+                                .Text($"C: {label.CostCode}")
+                                .FontSize(6.2f).Bold().FontColor(label.IsFiller ? PdfBrand.NavyDeep : Colors.White).LineHeight(1.0f);
                     });
+            }
         });
 
     private static byte[] A4SquareSheet(List<Label> labels)
@@ -420,17 +438,22 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
             });
             col.Item().ExtendVertical();
             if (label.MrpCode is not null || label.CostCode is not null)
-                col.Item().PaddingTop(0.25f, QuestPDF.Infrastructure.Unit.Millimetre)
-                    .Border(0.4f).BorderColor(PdfBrand.Amber).Background(PdfBrand.NavyDeep)
-                    .PaddingHorizontal(0.3f, QuestPDF.Infrastructure.Unit.Millimetre)
-                    .PaddingVertical(0.2f, QuestPDF.Infrastructure.Unit.Millimetre)
-                    .Column(prices =>
+            {
+                var priceFields = col.Item().PaddingTop(0.25f, QuestPDF.Infrastructure.Unit.Millimetre);
+                if (!label.IsFiller)
+                    priceFields = priceFields.Border(0.4f).BorderColor(PdfBrand.Amber).Background(PdfBrand.NavyDeep)
+                        .PaddingHorizontal(0.3f, QuestPDF.Infrastructure.Unit.Millimetre)
+                        .PaddingVertical(0.2f, QuestPDF.Infrastructure.Unit.Millimetre);
+                priceFields.Column(prices =>
                     {
                         if (label.MrpCode is not null)
-                            prices.Item().Text($"M: {label.MrpCode}").FontSize(2.6f).Bold().FontColor(Colors.White);
+                            prices.Item().AlignLeft().Text($"M: {label.MrpCode}").FontSize(2.6f).Bold()
+                                .FontColor(label.IsFiller ? PdfBrand.NavyDeep : Colors.White);
                         if (label.CostCode is not null)
-                            prices.Item().Text($"C: {label.CostCode}").FontSize(2.6f).Bold().FontColor(Colors.White);
+                            prices.Item().AlignLeft().Text($"C: {label.CostCode}").FontSize(2.6f).Bold()
+                                .FontColor(label.IsFiller ? PdfBrand.NavyDeep : Colors.White);
                     });
+            }
         });
 
     // Logo and price across the top, then the name, the description (e.g. the vehicles a spare part fits) and the SKU
@@ -444,13 +467,13 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                 if (label.MrpCode is not null || label.CostCode is not null)
                 {
                     var price = row.RelativeItem().AlignMiddle();
-                    (compact ? price.AlignLeft() : price.AlignRight()).Column(prices =>
+                    (label.IsFiller || compact ? price.AlignLeft() : price.AlignRight()).Column(prices =>
                     {
                         var fontSize = small ? 4f : compact ? 6.2f : 6.6f;
                         if (label.MrpCode is not null)
-                            prices.Item().Text($"M: {label.MrpCode}").FontSize(fontSize).Bold().FontColor(PdfBrand.NavyDeep);
+                            prices.Item().AlignLeft().Text($"M: {label.MrpCode}").FontSize(fontSize).Bold().FontColor(PdfBrand.NavyDeep);
                         if (label.CostCode is not null)
-                            prices.Item().Text($"C: {label.CostCode}").FontSize(fontSize).Bold().FontColor(PdfBrand.NavyDeep);
+                            prices.Item().AlignLeft().Text($"C: {label.CostCode}").FontSize(fontSize).Bold().FontColor(PdfBrand.NavyDeep);
                     });
                 }
             });
