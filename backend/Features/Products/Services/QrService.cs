@@ -101,8 +101,9 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
         return request.Size switch
         {
             "38x25" => ThermalLabels(labels, 38, 25, small: true),
-            // 10 x 10 per page, different products together, using the copies sent by the page
-            "a4" or "a4grid100" => RenderA4Grid100Pdf(labels.Select(l =>
+            // A4 pages are completed with write-in labels after the requested product copies.
+            "a4" => A4Sheet(labels),
+            "a4grid100" => RenderA4Grid100Pdf(labels.Select(l =>
                 new A4Grid100Label(l.Name, l.Description, l.Attributes, l.MrpCode, l.CostCode, l.Phone))),
             "a4square3cm" => RenderA4Square30Pdf(labels.Select(l =>
                 new A4Grid100Label(l.Name, l.Description, l.Attributes, l.MrpCode, l.CostCode, l.Phone))),
@@ -125,6 +126,24 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
 
     public record A4Grid100Label(string Dimensions, string? ProductName, string? Attributes,
         string? MrpCode, string? CostCode, string? Phone = null);
+
+    private static void FillLastA4Page<T>(List<T> labels, int labelsPerPage, Func<T> blankLabel)
+    {
+        if (labels.Count == 0) return;
+        var remainder = labels.Count % labelsPerPage;
+        if (remainder > 0)
+            labels.AddRange(Enumerable.Repeat(blankLabel(), labelsPerPage - remainder));
+    }
+
+    private static Label BlankLabel(List<Label> labels) => new(
+        "", "", "", "Description: __________________", "",
+        labels.Any(label => label.CostCode is not null) ? "" : null,
+        labels[0].Phone);
+
+    private static A4Grid100Label BlankGridLabel(List<A4Grid100Label> labels) => new(
+        "", "Description: __________________", null, "",
+        labels.Any(label => label.CostCode is not null) ? "" : null,
+        labels[0].Phone);
 
     private const string CycMartPhone = "0712653502";
     private static readonly System.Text.RegularExpressions.Regex LabelReferencePattern = new(
@@ -149,8 +168,12 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                 });
         }).GeneratePdf();
 
-    private static byte[] A4Sheet(List<Label> labels, bool compact = false) =>
-        Document.Create(doc => doc.Page(page =>
+    private static byte[] A4Sheet(List<Label> labels, bool compact = false)
+    {
+        var pageLabels = labels.ToList();
+        FillLastA4Page(pageLabels, compact ? 33 : 24, () => BlankLabel(pageLabels));
+
+        return Document.Create(doc => doc.Page(page =>
         {
             page.Size(PageSizes.A4);
             page.Margin(compact ? 6 : 8, QuestPDF.Infrastructure.Unit.Millimetre);
@@ -158,21 +181,26 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
             page.Content().Table(table =>
             {
                 table.ColumnsDefinition(c => { c.RelativeColumn(); c.RelativeColumn(); c.RelativeColumn(); });
-                foreach (var label in labels)
+                foreach (var label in pageLabels)
                 {
                     if (compact)
                         table.Cell().Border(0.3f).BorderColor(Colors.Grey.Lighten1).Padding(1, QuestPDF.Infrastructure.Unit.Millimetre)
                             .Height(23.5f, QuestPDF.Infrastructure.Unit.Millimetre).Element(c => LabelContent(c, label, small: false, compact: true));
                     else
                         table.Cell().Border(0.3f).BorderColor(Colors.Grey.Lighten1).Padding(2, QuestPDF.Infrastructure.Unit.Millimetre)
-                            .Height(31, QuestPDF.Infrastructure.Unit.Millimetre).Element(c => LabelContent(c, label, small: false));
+                            .Height(30.8f, QuestPDF.Infrastructure.Unit.Millimetre).Element(c => LabelContent(c, label, small: false));
                 }
             });
         })).GeneratePdf();
+    }
 
     // A4 portrait: 10 x 10 labels, each 19.3 x 28 mm
-    public static byte[] RenderA4Grid100Pdf(IEnumerable<A4Grid100Label> labels) =>
-        Document.Create(doc => doc.Page(page =>
+    public static byte[] RenderA4Grid100Pdf(IEnumerable<A4Grid100Label> labels)
+    {
+        var pageLabels = labels.ToList();
+        FillLastA4Page(pageLabels, 100, () => BlankGridLabel(pageLabels));
+
+        return Document.Create(doc => doc.Page(page =>
         {
             page.Size(PageSizes.A4);
             page.MarginHorizontal(8.5f, QuestPDF.Infrastructure.Unit.Millimetre);
@@ -184,7 +212,7 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                 {
                     for (var column = 0; column < 10; column++) c.RelativeColumn();
                 });
-                foreach (var label in labels)
+                foreach (var label in pageLabels)
                     table.Cell().ShowEntire() // a label is never split over two pages
                         .Height(28, QuestPDF.Infrastructure.Unit.Millimetre)
                         .Padding(0.15f, QuestPDF.Infrastructure.Unit.Millimetre)
@@ -194,6 +222,7 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                         .Element(c => A4Grid100LabelContent(c, label));
             });
         })).GeneratePdf();
+    }
 
     // Every part has a fixed height (26.5 mm in total), so the phone and price stay on the same label
     private static void A4Grid100LabelContent(IContainer container, A4Grid100Label label) =>
@@ -259,8 +288,12 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
         });
 
     // A4 portrait: 3 x 3 cm labels, 6 across and 9 down (54 per page), 1 mm cutting gap
-    public static byte[] RenderA4Square30Pdf(IEnumerable<A4Grid100Label> labels) =>
-        Document.Create(doc => doc.Page(page =>
+    public static byte[] RenderA4Square30Pdf(IEnumerable<A4Grid100Label> labels)
+    {
+        var pageLabels = labels.ToList();
+        FillLastA4Page(pageLabels, 54, () => BlankGridLabel(pageLabels));
+
+        return Document.Create(doc => doc.Page(page =>
         {
             const QuestPDF.Infrastructure.Unit mm = QuestPDF.Infrastructure.Unit.Millimetre;
             page.Size(PageSizes.A4);
@@ -273,13 +306,14 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                 {
                     for (var column = 0; column < 6; column++) c.ConstantColumn(31, mm);
                 });
-                foreach (var label in labels)
+                foreach (var label in pageLabels)
                     table.Cell().ShowEntire().Height(31, mm).Padding(0.5f, mm)
                         .Border(0.3f).BorderColor("#999999")
                         .PaddingHorizontal(1, mm).PaddingVertical(0.5f, mm)
                         .Element(c => A4Square30LabelContent(c, label));
             });
         })).GeneratePdf();
+    }
 
     private static void A4Square30LabelContent(IContainer container, A4Grid100Label label) =>
         container.Column(col =>
@@ -336,8 +370,12 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                     });
         });
 
-    private static byte[] A4SquareSheet(List<Label> labels) =>
-        Document.Create(doc => doc.Page(page =>
+    private static byte[] A4SquareSheet(List<Label> labels)
+    {
+        var pageLabels = labels.ToList();
+        FillLastA4Page(pageLabels, 110, () => BlankLabel(pageLabels));
+
+        return Document.Create(doc => doc.Page(page =>
         {
             page.Size(PageSizes.A4);
             page.Margin(5, QuestPDF.Infrastructure.Unit.Millimetre);
@@ -348,13 +386,14 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                 {
                     for (var column = 0; column < 10; column++) c.RelativeColumn();
                 });
-                foreach (var label in labels)
+                foreach (var label in pageLabels)
                     table.Cell().Border(0.35f).BorderColor(Colors.Grey.Lighten1)
                         .Padding(0.5f, QuestPDF.Infrastructure.Unit.Millimetre)
-                        .Height(19, QuestPDF.Infrastructure.Unit.Millimetre)
+                        .Height(18.5f, QuestPDF.Infrastructure.Unit.Millimetre)
                         .Element(c => TinySquareLabelContent(c, label));
             });
         })).GeneratePdf();
+    }
 
     private static void TinySquareLabelContent(IContainer container, Label label) =>
         container.Column(col =>
