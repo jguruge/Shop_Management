@@ -291,7 +291,7 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                                 .FontSize(4.8f).Bold().FontColor(label.IsFiller ? PdfBrand.NavyDeep : Colors.White).LineHeight(1.0f);
                         if (label.CostCode is not null)
                             (label.IsFiller ? prices.Item().AlignLeft() : prices.Item().AlignCenter())
-                                .Text($"C: {label.CostCode}")
+                                .Text($"Code: {label.CostCode}")
                                 .FontSize(4.8f).Bold().FontColor(label.IsFiller ? PdfBrand.NavyDeep : Colors.White).LineHeight(1.0f);
                     });
             }
@@ -382,7 +382,7 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                                 .FontSize(6.2f).Bold().FontColor(label.IsFiller ? PdfBrand.NavyDeep : Colors.White).LineHeight(1.0f);
                         if (label.CostCode is not null)
                             (label.IsFiller ? prices.Item().AlignLeft() : prices.Item().AlignCenter())
-                                .Text($"C: {label.CostCode}")
+                                .Text($"Code: {label.CostCode}")
                                 .FontSize(6.2f).Bold().FontColor(label.IsFiller ? PdfBrand.NavyDeep : Colors.White).LineHeight(1.0f);
                     });
             }
@@ -450,7 +450,7 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                             prices.Item().AlignLeft().Text($"MRP: {label.MrpCode}").FontSize(2.6f).Bold()
                                 .FontColor(label.IsFiller ? PdfBrand.NavyDeep : Colors.White);
                         if (label.CostCode is not null)
-                            prices.Item().AlignLeft().Text($"C: {label.CostCode}").FontSize(2.6f).Bold()
+                            prices.Item().AlignLeft().Text($"Code: {label.CostCode}").FontSize(2.6f).Bold()
                                 .FontColor(label.IsFiller ? PdfBrand.NavyDeep : Colors.White);
                     });
             }
@@ -473,7 +473,7 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                         if (label.MrpCode is not null)
                             prices.Item().AlignLeft().Text($"MRP: {label.MrpCode}").FontSize(fontSize).Bold().FontColor(PdfBrand.NavyDeep);
                         if (label.CostCode is not null)
-                            prices.Item().AlignLeft().Text($"C: {label.CostCode}").FontSize(fontSize).Bold().FontColor(PdfBrand.NavyDeep);
+                            prices.Item().AlignLeft().Text($"Code: {label.CostCode}").FontSize(fontSize).Bold().FontColor(PdfBrand.NavyDeep);
                     });
                 }
             });
