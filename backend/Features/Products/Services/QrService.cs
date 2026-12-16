@@ -93,7 +93,7 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
             .SelectMany(i => Enumerable.Repeat(byId[i.ProductId], Math.Clamp(i.Copies, 1, 500)))
             .Select(r => new Label(r.Name, r.Sku, string.Join(" · ", r.Attributes),
                 showDescription && !string.IsNullOrWhiteSpace(r.Description) ? Squash(r.Description) : null,
-                showPrice ? EncodePrice(r.SellingPrice) + (r.Unit is "L" ? " / L" : "") : null,
+                showPrice ? r.SellingPrice.ToString("N2", CultureInfo.InvariantCulture) + (r.Unit is "L" ? " / L" : "") : null,
                 showPrice && r.CostPrice.HasValue ? EncodePrice(r.CostPrice.Value) : null,
                 string.IsNullOrWhiteSpace(app.Shop.Phone) ? null : $"Tel: {app.Shop.Phone.Trim()}"))
             .ToList();
@@ -287,7 +287,7 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                     {
                         if (label.MrpCode is not null)
                             (label.IsFiller ? prices.Item().AlignLeft() : prices.Item().AlignCenter())
-                                .Text($"M: {label.MrpCode}")
+                                .Text($"MRP: {label.MrpCode}")
                                 .FontSize(4.8f).Bold().FontColor(label.IsFiller ? PdfBrand.NavyDeep : Colors.White).LineHeight(1.0f);
                         if (label.CostCode is not null)
                             (label.IsFiller ? prices.Item().AlignLeft() : prices.Item().AlignCenter())
@@ -378,7 +378,7 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                     {
                         if (label.MrpCode is not null)
                             (label.IsFiller ? prices.Item().AlignLeft() : prices.Item().AlignCenter())
-                                .Text($"M: {label.MrpCode}")
+                                .Text($"MRP: {label.MrpCode}")
                                 .FontSize(6.2f).Bold().FontColor(label.IsFiller ? PdfBrand.NavyDeep : Colors.White).LineHeight(1.0f);
                         if (label.CostCode is not null)
                             (label.IsFiller ? prices.Item().AlignLeft() : prices.Item().AlignCenter())
@@ -447,7 +447,7 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                 priceFields.Column(prices =>
                     {
                         if (label.MrpCode is not null)
-                            prices.Item().AlignLeft().Text($"M: {label.MrpCode}").FontSize(2.6f).Bold()
+                            prices.Item().AlignLeft().Text($"MRP: {label.MrpCode}").FontSize(2.6f).Bold()
                                 .FontColor(label.IsFiller ? PdfBrand.NavyDeep : Colors.White);
                         if (label.CostCode is not null)
                             prices.Item().AlignLeft().Text($"C: {label.CostCode}").FontSize(2.6f).Bold()
@@ -471,7 +471,7 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                     {
                         var fontSize = small ? 4f : compact ? 6.2f : 6.6f;
                         if (label.MrpCode is not null)
-                            prices.Item().AlignLeft().Text($"M: {label.MrpCode}").FontSize(fontSize).Bold().FontColor(PdfBrand.NavyDeep);
+                            prices.Item().AlignLeft().Text($"MRP: {label.MrpCode}").FontSize(fontSize).Bold().FontColor(PdfBrand.NavyDeep);
                         if (label.CostCode is not null)
                             prices.Item().AlignLeft().Text($"C: {label.CostCode}").FontSize(fontSize).Bold().FontColor(PdfBrand.NavyDeep);
                     });

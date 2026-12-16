@@ -127,7 +127,7 @@ export default function LabelsPage() {
               <SelectItem value="a4compact" text="A4 compact sheet (3 × 11, mixed products)" />
               <SelectItem value="a4" text="A4 standard sheet (3 × 8, mixed products)" />
             </Select>
-            <Checkbox id="price" labelText="Show encoded MRP and cost prices" checked={showPrice} onChange={(_e, { checked }) => setShowPrice(checked)} />
+            <Checkbox id="price" labelText="Show MRP price and encoded cost price" checked={showPrice} onChange={(_e, { checked }) => setShowPrice(checked)} />
             <Checkbox id="description" labelText="Show description (vehicles it fits)" checked={showDescription} onChange={(_e, { checked }) => setShowDescription(checked)} />
           </div>
           <div className="button-row">
