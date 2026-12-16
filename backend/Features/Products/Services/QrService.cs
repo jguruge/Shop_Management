@@ -136,13 +136,13 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
     }
 
     private static Label BlankLabel(List<Label> labels) => new(
-        "", "", "", null, "",
+        "", "", "", null, null,
         labels.Any(label => label.CostCode is not null) ? "" : null,
         labels[0].Phone,
         IsFiller: true);
 
     private static A4Grid100Label BlankGridLabel(List<A4Grid100Label> labels) => new(
-        "", null, null, "",
+        "", null, null, null,
         labels.Any(label => label.CostCode is not null) ? "" : null,
         labels[0].Phone,
         IsFiller: true);
@@ -270,13 +270,14 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                         .FontSize(4).FontColor(PdfBrand.Navy).LineHeight(1.0f).ClampLines(1);
             });
 
-            col.Item().Height(1.9f, mm).ScaleToFit().AlignCenter().Row(row =>
-            {
-                row.AutoItem().AlignMiddle().Width(1.4f, mm).Height(1.4f, mm).Svg(PhoneIconSvg);
-                row.AutoItem().PaddingLeft(0.3f, mm).AlignMiddle()
-                    .Text(label.Phone?.Replace("Tel: ", "") ?? CycMartPhone)
-                    .FontSize(4.8f).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
-            });
+            if (!label.IsFiller)
+                col.Item().Height(1.9f, mm).ScaleToFit().AlignCenter().Row(row =>
+                {
+                    row.AutoItem().AlignMiddle().Width(1.4f, mm).Height(1.4f, mm).Svg(PhoneIconSvg);
+                    row.AutoItem().PaddingLeft(0.3f, mm).AlignMiddle()
+                        .Text(label.Phone?.Replace("Tel: ", "") ?? CycMartPhone)
+                        .FontSize(4.8f).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
+                });
 
             if (label.MrpCode is not null || label.CostCode is not null)
             {
@@ -298,6 +299,15 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                                 .FontSize(4.8f).Bold().FontColor(label.IsFiller ? PdfBrand.NavyDeep : Colors.White).LineHeight(1.0f);
                     });
             }
+
+            if (label.IsFiller)
+                col.Item().Height(1.9f, mm).ScaleToFit().AlignCenter().Row(row =>
+                {
+                    row.AutoItem().AlignMiddle().Width(1.4f, mm).Height(1.4f, mm).Svg(PhoneIconSvg);
+                    row.AutoItem().PaddingLeft(0.3f, mm).AlignMiddle()
+                        .Text(label.Phone?.Replace("Tel: ", "") ?? CycMartPhone)
+                        .FontSize(4.8f).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
+                });
         });
 
     // A4 portrait: 3 x 3 cm labels, 6 across and 9 down (54 per page), 1 mm cutting gap
@@ -364,13 +374,14 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                         .FontSize(5).FontColor(PdfBrand.Navy).LineHeight(1.0f).ClampLines(1);
             });
 
-            col.Item().Height(2.2f, mm).ScaleToFit().AlignCenter().Row(row =>
-            {
-                row.AutoItem().AlignMiddle().Width(1.7f, mm).Height(1.7f, mm).Svg(PhoneIconSvg);
-                row.AutoItem().PaddingLeft(0.4f, mm).AlignMiddle()
-                    .Text(label.Phone?.Replace("Tel: ", "") ?? CycMartPhone)
-                    .FontSize(6).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
-            });
+            if (!label.IsFiller)
+                col.Item().Height(2.2f, mm).ScaleToFit().AlignCenter().Row(row =>
+                {
+                    row.AutoItem().AlignMiddle().Width(1.7f, mm).Height(1.7f, mm).Svg(PhoneIconSvg);
+                    row.AutoItem().PaddingLeft(0.4f, mm).AlignMiddle()
+                        .Text(label.Phone?.Replace("Tel: ", "") ?? CycMartPhone)
+                        .FontSize(6).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
+                });
 
             if (label.MrpCode is not null || label.CostCode is not null)
             {
@@ -392,6 +403,15 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                                 .FontSize(6.2f).Bold().FontColor(label.IsFiller ? PdfBrand.NavyDeep : Colors.White).LineHeight(1.0f);
                     });
             }
+
+            if (label.IsFiller)
+                col.Item().Height(2.2f, mm).ScaleToFit().AlignCenter().Row(row =>
+                {
+                    row.AutoItem().AlignMiddle().Width(1.7f, mm).Height(1.7f, mm).Svg(PhoneIconSvg);
+                    row.AutoItem().PaddingLeft(0.4f, mm).AlignMiddle()
+                        .Text(label.Phone?.Replace("Tel: ", "") ?? CycMartPhone)
+                        .FontSize(6).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
+                });
         });
 
     private static byte[] A4SquareSheet(List<Label> labels)
@@ -440,11 +460,12 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
             if (label.IsFiller)
                 col.Item().PaddingTop(0.35f, QuestPDF.Infrastructure.Unit.Millimetre).AlignCenter()
                     .Text("Our Discounted Price").FontSize(2.1f).Bold().FontColor(PdfBrand.NavyDeep).ClampLines(1);
-            col.Item().PaddingTop(0.25f, QuestPDF.Infrastructure.Unit.Millimetre).AlignCenter().Row(row =>
-            {
-                if (label.Phone is not null)
-                    row.AutoItem().Text(label.Phone).FontSize(2.8f).Bold().FontColor(PdfBrand.Navy);
-            });
+            if (!label.IsFiller)
+                col.Item().PaddingTop(0.25f, QuestPDF.Infrastructure.Unit.Millimetre).AlignCenter().Row(row =>
+                {
+                    if (label.Phone is not null)
+                        row.AutoItem().Text(label.Phone).FontSize(2.8f).Bold().FontColor(PdfBrand.Navy);
+                });
             col.Item().ExtendVertical();
             if (label.MrpCode is not null || label.CostCode is not null)
             {
@@ -463,6 +484,13 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                                 .FontColor(label.IsFiller ? PdfBrand.NavyDeep : Colors.White);
                     });
             }
+
+            if (label.IsFiller)
+                col.Item().PaddingTop(0.25f, QuestPDF.Infrastructure.Unit.Millimetre).AlignCenter().Row(row =>
+                {
+                    if (label.Phone is not null)
+                        row.AutoItem().Text(label.Phone).FontSize(2.8f).Bold().FontColor(PdfBrand.Navy);
+                });
         });
 
     // Logo and price across the top, then the name, the description (e.g. the vehicles a spare part fits) and the SKU
