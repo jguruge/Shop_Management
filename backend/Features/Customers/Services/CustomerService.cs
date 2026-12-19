@@ -128,7 +128,7 @@ public class CustomerService(
     public async Task<IReadOnlyList<PurchaseHistoryItem>> PurchasesAsync(int id, CancellationToken ct) =>
         await db.Sales.AsNoTracking().Where(s => s.CustomerId == id).OrderByDescending(s => s.SaleDate).Take(200)
             .Select(s => new PurchaseHistoryItem(s.Id, s.SaleNo, s.SaleDate, s.VehicleNo, s.Total, s.BalanceAmount, s.Status,
-                string.Join(", ", s.Items.Select(i => i.Product.Name + " × " + i.Quantity + (i.UnitLabel != null ? " " + i.UnitLabel : "")))))
+                string.Join(", ", s.Items.Select(i => (i.Product != null ? i.Product.Name : i.ManualName ?? "Manual item") + " × " + i.Quantity + (i.UnitLabel != null ? " " + i.UnitLabel : "")))))
             .ToListAsync(ct);
 
     public async Task<IReadOnlyList<NoteDto>> NotesAsync(int id, CancellationToken ct) =>

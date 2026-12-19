@@ -120,7 +120,7 @@ public class WeeklyAlertService(AppDbContext db, SettingsService settings, Notif
         var ids = lines.Select(l => l.CustomerId).ToList();
         var openCredits = await db.CreditSales.AsNoTracking()
             .Where(c => ids.Contains(c.CustomerId) && Open.Contains(c.Status) && c.Balance > 0)
-            .Select(c => new { c.CustomerId, c.Balance, Products = c.Sale.Items.Select(i => i.Product.Name + " × " + i.Quantity).ToList() })
+            .Select(c => new { c.CustomerId, c.Balance, Products = c.Sale.Items.Select(i => (i.Product != null ? i.Product.Name : i.ManualName ?? "Manual item") + " × " + i.Quantity).ToList() })
             .ToListAsync(ct);
 
         var result = lines.Select(l =>

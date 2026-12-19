@@ -84,7 +84,9 @@ public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(op
         foreach (var fk in modelBuilder.Model.GetEntityTypes().SelectMany(e => e.GetForeignKeys()))
         {
             // A child goes with its parent; its optional links (a listed product's Sakura entry, a request line's product) are only cleared
-            fk.DeleteBehavior = CascadeFromParent.Contains(fk.DeclaringEntityType.ClrType) && (fk.IsRequired || !OptionalLinksOnly.Contains(fk.DeclaringEntityType.ClrType))
+            fk.DeleteBehavior = fk.DeclaringEntityType.ClrType == typeof(SaleItem) && fk.PrincipalEntityType.ClrType == typeof(Product)
+                ? DeleteBehavior.Restrict
+                : CascadeFromParent.Contains(fk.DeclaringEntityType.ClrType) && (fk.IsRequired || !OptionalLinksOnly.Contains(fk.DeclaringEntityType.ClrType))
                 ? DeleteBehavior.Cascade
                 : fk.IsRequired ? DeleteBehavior.Restrict : DeleteBehavior.SetNull;
         }

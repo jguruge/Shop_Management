@@ -2219,7 +2219,11 @@ namespace ShopManagement.Api.Migrations
                         .HasPrecision(18, 2)
                         .HasColumnType("numeric(18,2)");
 
-                    b.Property<int>("ProductId")
+                    b.Property<string>("ManualName")
+                        .HasMaxLength(200)
+                        .HasColumnType("character varying(200)");
+
+                    b.Property<int?>("ProductId")
                         .HasColumnType("integer");
 
                     b.Property<decimal>("Quantity")
@@ -2372,7 +2376,7 @@ namespace ShopManagement.Api.Migrations
                         .HasPrecision(18, 2)
                         .HasColumnType("numeric(18,2)");
 
-                    b.Property<int>("ProductId")
+                    b.Property<int?>("ProductId")
                         .HasColumnType("integer");
 
                     b.Property<decimal>("Quantity")
@@ -3482,8 +3486,7 @@ namespace ShopManagement.Api.Migrations
                     b.HasOne("ShopManagement.Api.Domain.Product", "Product")
                         .WithMany()
                         .HasForeignKey("ProductId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
+                        .OnDelete(DeleteBehavior.Restrict);
 
                     b.HasOne("ShopManagement.Api.Domain.Sale", "Sale")
                         .WithMany("Items")

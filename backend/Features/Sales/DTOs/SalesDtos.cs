@@ -4,7 +4,8 @@ using ShopManagement.Api.Features.Shared.Paging;
 
 namespace ShopManagement.Api.Features.Sales.DTOs;
 
-public record SaleItemInput([Range(1, int.MaxValue)] int ProductId, decimal Quantity, decimal? UnitPrice, decimal Discount = 0, int? SellUnitId = null);
+public record SaleItemInput(int? ProductId, decimal Quantity, decimal? UnitPrice, decimal Discount = 0, int? SellUnitId = null,
+    [StringLength(200)] string? ManualName = null, [StringLength(30)] string? ManualUnit = null);
 
 public record SalePaymentInput(PaymentMethod Method, decimal Amount, string? Reference = null, string? ChequeNo = null, DateOnly? ChequeDate = null);
 
@@ -35,7 +36,7 @@ public class SaleQuery : PageQuery
 public record SaleListItem(int Id, string SaleNo, DateTime SaleDate, string? CustomerName, int? CustomerId, string Seller,
     decimal Total, decimal PaidAmount, decimal BalanceAmount, decimal ReturnedAmount, SaleStatus Status, int ItemCount, string PaymentMethods, bool IsFreeOfCharge);
 
-public record SaleItemDto(int Id, int ProductId, string ProductName, string Sku, string? UnitSymbol, string? UnitLabel, decimal Quantity, decimal UnitPrice,
+public record SaleItemDto(int Id, int? ProductId, string ProductName, string Sku, string? UnitSymbol, string? UnitLabel, decimal Quantity, decimal UnitPrice,
     decimal Discount, decimal LineTotal, decimal ReturnedQuantity, decimal? UnitCost, string? ApprovedBy);
 
 public record SalePaymentDto(PaymentMethod Method, decimal Amount, string? Reference, string? ChequeNo, DateOnly? ChequeDate);

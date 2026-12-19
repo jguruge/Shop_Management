@@ -102,7 +102,7 @@ export default function SaleDetailPage() {
         <SimpleTable rows={s.items} rowKey={(i) => i.id}
           columns={[
             { key: 'n', header: '#', width: '3rem', render: (i) => s.items.indexOf(i) + 1 },
-            { key: 'p', header: 'Description', render: (i) => <><Link to={`/products/${i.productId}`}>{i.productName}</Link><div className="cell-sub">{i.sku}{i.approvedBy && ` · below minimum, approved by ${i.approvedBy}`}</div></> },
+            { key: 'p', header: 'Description', render: (i) => <>{i.productId !== null ? <Link to={`/products/${i.productId}`}>{i.productName}</Link> : i.productName}<div className="cell-sub">{i.sku || 'Manual item'}{i.approvedBy && ` · below minimum, approved by ${i.approvedBy}`}</div></> },
             { key: 'q', header: 'Qty', align: 'end', render: (i) => `${formatNumber(i.quantity)} ${i.unitLabel ?? i.unitSymbol ?? ''}` },
             { key: 'u', header: 'Unit price', align: 'end', render: (i) => formatAmount(i.unitPrice) },
             { key: 'd', header: 'Disc.', align: 'end', render: (i) => (i.discount ? formatAmount(i.discount) : '—') },

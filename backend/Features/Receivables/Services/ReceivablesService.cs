@@ -217,7 +217,7 @@ public class ReceivablesService(AppDbContext db, NumberSequenceService numbers, 
                 Open.Contains(c.Status) && c.DueDate < today ? "Overdue" : c.Status.ToString(),
                 Open.Contains(c.Status) && c.DueDate < today ? today.DayNumber - c.DueDate.DayNumber : 0,
                 c.PromiseToPayDate, c.Sale.Seller.FullName,
-                string.Join(", ", c.Sale.Items.Select(i => i.Product.Name))))
+                string.Join(", ", c.Sale.Items.Select(i => i.Product != null ? i.Product.Name : i.ManualName ?? "Manual item"))))
             .ToPagedAsync(query, ct);
     }
 
@@ -329,7 +329,7 @@ public class ReceivablesService(AppDbContext db, NumberSequenceService numbers, 
         var entries = new List<(DateTime Date, string Type, string Ref, string? Desc, decimal Debit, decimal Credit)>();
         var credits = await db.CreditSales.AsNoTracking().Where(c => c.CustomerId == customerId)
             .Select(c => new { c.Sale.SaleDate, c.Sale.SaleNo, c.CreditAmount, c.WrittenOffAmount, c.UpdatedAt, c.Status,
-                Items = string.Join(", ", c.Sale.Items.Select(i => i.Product.Name)) }).ToListAsync(ct);
+                Items = string.Join(", ", c.Sale.Items.Select(i => i.Product != null ? i.Product.Name : i.ManualName ?? "Manual item")) }).ToListAsync(ct);
         entries.AddRange(credits.Select(c => (c.SaleDate, "Credit sale", c.SaleNo, (string?)c.Items, c.CreditAmount, 0m)));
         entries.AddRange(credits.Where(c => c.WrittenOffAmount > 0)
             .Select(c => (c.UpdatedAt ?? c.SaleDate, "Written off", c.SaleNo, (string?)null, 0m, c.WrittenOffAmount)));

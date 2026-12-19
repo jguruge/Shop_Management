@@ -17,7 +17,7 @@ import { CustomerSelect } from '../customers/CustomerSelect'
 import { customersApi } from '../customers/api'
 import { productsApi, type ProductDetail, type ProductListItem } from '../products/api'
 import { ProductSearch } from './ProductSearch'
-import { addToCart, changeLineUnit, clearCart, discardHeld, holdCart, resumeHeld, setCart, useCart, useHeldBills, type CartLine } from './cart'
+import { addManualLine, addToCart, changeLineUnit, clearCart, discardHeld, holdCart, resumeHeld, setCart, useCart, useHeldBills, type CartLine } from './cart'
 import { salesApi, type PaymentInput, type SaleDetail } from './api'
 import { isFullyPaid } from './paid'
 import { sendSlipOnWhatsApp } from './slip'
@@ -47,6 +47,7 @@ export default function PosPage() {
   const [slipMobile, setSlipMobile] = useState('')
   const [slipStatus, setSlipStatus] = useState<string | null>(null)
   const [unitChoiceProduct, setUnitChoiceProduct] = useState<ProductDetail | null>(null)
+  const [manual, setManual] = useState<{ name: string; unit: string; quantity: number; price: number } | null>(null)
   // How many of each selling unit are picked in the unit window, keyed by sell unit id ('main' = the main unit)
   const [unitQty, setUnitQty] = useState<Record<string, number>>({})
   // Bumped to put the cursor back in the product search (after a dialog closes)
@@ -70,7 +71,7 @@ export default function PosPage() {
   useEffect(() => {
     const level = customer.data?.priceLevel
     if (!level) return
-    setCart((c) => ({ ...c, lines: c.lines.map((l) => ({ ...l, unitPrice: level === 'Garage' && l.garagePrice && l.sellUnitId === null ? l.garagePrice : l.sellingPrice })) }))
+    setCart((c) => ({ ...c, lines: c.lines.map((l) => l.productId === null ? l : ({ ...l, unitPrice: level === 'Garage' && l.garagePrice && l.sellUnitId === null ? l.garagePrice : l.sellingPrice })) }))
   }, [customer.data?.priceLevel])
 
   // Full payment: a single payment follows the total; split payments are edited by hand
@@ -152,7 +153,8 @@ export default function PosPage() {
     mutationFn: (approvalPin?: string) => salesApi.create({
       customerId: cart.customerId, vehicleNo: cart.vehicleNo || null, billDiscount: mode === 'free' ? 0 : cart.billDiscount,
       approvalPin: approvalPin || null, notes: note.trim() || null, freeOfCharge: mode === 'free',
-      items: cart.lines.map((l) => ({ productId: l.productId, quantity: l.quantity, unitPrice: l.unitPrice, discount: l.discount, sellUnitId: l.sellUnitId })),
+      items: cart.lines.map((l) => ({ productId: l.productId, quantity: l.quantity, unitPrice: l.unitPrice, discount: l.discount, sellUnitId: l.sellUnitId,
+        ...(l.productId === null ? { manualName: l.name, manualUnit: l.unitLabel } : {}) })),
       payments: mode === 'full' ? payments.filter((p) => p.amount > 0) : mode === 'part' && partAmount > 0 ? [{ method: partMethod, amount: partAmount }] : [],
     }),
     onSuccess: (s) => {
@@ -195,7 +197,7 @@ export default function PosPage() {
   }
 
   const inBill = new Map<number, number>()
-  for (const l of cart.lines) inBill.set(l.productId, (inBill.get(l.productId) ?? 0) + l.quantity)
+  for (const l of cart.lines) if (l.productId !== null) inBill.set(l.productId, (inBill.get(l.productId) ?? 0) + l.quantity)
   const belowMin = mode !== 'free' && cart.lines.some((l) => l.unitPrice - l.discount / Math.max(l.quantity, 1) < l.minPrice)
   const cashPaid = mode === 'full' ? payments.filter((p) => p.method === 'Cash').reduce((s, p) => s + p.amount, 0) : mode === 'part' && partMethod === 'Cash' ? partAmount : 0
 
@@ -205,6 +207,7 @@ export default function PosPage() {
         <Tile className="pos__entry">
           <ProductSearch onPick={(id) => chooseProductUnit(id).catch((e) => setError(errorMessage(e)))} onCode={addByCode} onCamera={() => setScanning(true)}
             inBill={inBill} focusSignal={focusSignal} />
+          <Button kind="tertiary" size="sm" renderIcon={Add} onClick={() => setManual({ name: '', unit: 'pcs', quantity: 1, price: 0 })}>Add manual item</Button>
         </Tile>
 
         {error && <InlineNotification kind="error" title={error} lowContrast onClose={() => setError(null)} />}
@@ -229,8 +232,8 @@ export default function PosPage() {
                 <TableRow key={l.key}>
                   <TableCell>
                     <strong>{l.name}</strong>
-                    <div className="cell-sub">{l.sku} · range {formatAmount(l.minPrice)} – {formatAmount(l.sellingPrice)} / {l.unitLabel}
-                      {l.quantity * l.factor > l.stock && <> <Tag type="red" size="sm">Only {l.stock} {l.unitSymbol} in stock</Tag></>}</div>
+                    <div className="cell-sub">{l.productId === null ? `Manual item / ${l.unitLabel}` : <>{l.sku} · range {formatAmount(l.minPrice)} – {formatAmount(l.sellingPrice)} / {l.unitLabel}
+                      {l.quantity * l.factor > l.stock && <> <Tag type="red" size="sm">Only {l.stock} {l.unitSymbol} in stock</Tag></>}</>}</div>
                     {l.units.length > 1 && (
                       <Select id={`u-${l.key}`} labelText="" hideLabel size="sm" className="pos__unit" value={l.sellUnitId ?? ''}
                         onChange={(e) => changeLineUnit(l.key, e.target.value ? Number(e.target.value) : null)}>
@@ -378,6 +381,24 @@ export default function PosPage() {
           </Stack>
         </Tile>
       </aside>
+
+      <Modal open={!!manual} modalHeading="Add manual item" primaryButtonText="Add to bill" secondaryButtonText="Cancel"
+        primaryButtonDisabled={!manual?.name.trim() || !manual.unit.trim() || manual.quantity <= 0 || (mode !== 'free' && manual.price <= 0)}
+        onRequestClose={() => { setManual(null); refocus() }} onRequestSubmit={() => {
+          if (!manual) return
+          addManualLine(manual.name.trim(), manual.unit.trim(), manual.quantity, manual.price)
+          setManual(null)
+          refocus()
+        }}>
+        {manual && <Stack gap={4}>
+          <TextInput id="manual-name" labelText="Product name" maxLength={200} value={manual.name} onChange={(e) => setManual({ ...manual, name: e.target.value })} />
+          <TextInput id="manual-unit" labelText="Unit" maxLength={30} value={manual.unit} onChange={(e) => setManual({ ...manual, unit: e.target.value })} />
+          <NumberInput id="manual-qty" label="Quantity" min={0.001} step={1} hideSteppers value={manual.quantity} onChange={(_e, { value }) => setManual({ ...manual, quantity: Number(value) || 0 })} />
+          <NumberInput id="manual-price" label="Unit price (LKR)" min={0} hideSteppers value={manual.price} disabled={mode === 'free'} onChange={(_e, { value }) => setManual({ ...manual, price: Number(value) || 0 })} />
+          <strong>Amount: {formatMoney(mode === 'free' ? 0 : manual.quantity * manual.price)}</strong>
+          <p className="form-hint">Manual items are recorded on the sale without changing inventory stock.</p>
+        </Stack>}
+      </Modal>
 
       <Modal open={scanning} passiveModal modalHeading="Scan product" onRequestClose={() => { setScanning(false); refocus() }}>
         {scanning && <QrScanner onScan={(t) => addByCode(t)} />}

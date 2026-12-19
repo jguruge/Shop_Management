@@ -37,7 +37,7 @@ public class SalesService(
             customer = await db.Customers.FirstOrDefaultAsync(c => c.Id == r.CustomerId, ct) ?? throw new BusinessRuleException("Customer not found.");
         }
 
-        var productIds = r.Items.Select(i => i.ProductId).Distinct().ToList();
+        var productIds = r.Items.Where(i => i.ProductId.HasValue).Select(i => i.ProductId!.Value).Distinct().ToList();
         var products = await db.Products.AsNoTracking().Include(p => p.Unit).Include(p => p.SellUnits)
             .Where(p => productIds.Contains(p.Id)).ToDictionaryAsync(p => p.Id, ct);
         var minPrices = new Dictionary<SaleItem, decimal>();
@@ -69,7 +69,27 @@ public class SalesService(
         };
         foreach (var input in r.Items)
         {
-            var product = products.GetValueOrDefault(input.ProductId) ?? throw new BusinessRuleException("A product in the bill was not found.");
+            if (input.ProductId is null)
+            {
+                var name = input.ManualName?.Trim();
+                var unit = string.IsNullOrWhiteSpace(input.ManualUnit) ? "pcs" : input.ManualUnit.Trim();
+                if (string.IsNullOrWhiteSpace(name) || name.Length > 200 || unit.Length > 30)
+                    throw new BusinessRuleException("Enter a valid name and unit for the manual item.");
+                if (input.Quantity <= 0 || input.UnitPrice is null or < 0 || input.Discount < 0 ||
+                    (!r.FreeOfCharge && input.Discount > input.Quantity * input.UnitPrice.Value))
+                    throw new BusinessRuleException($"{name}: enter a positive quantity and a valid unit price and discount.");
+                if (input.SellUnitId is not null) throw new BusinessRuleException("Manual items cannot use inventory selling units.");
+                var price = r.FreeOfCharge ? 0 : input.UnitPrice.Value;
+                var discount = r.FreeOfCharge ? 0 : input.Discount;
+                sale.Items.Add(new SaleItem
+                {
+                    ManualName = name, UnitLabel = unit, Quantity = input.Quantity, UnitPrice = price,
+                    UnitCost = 0, Discount = discount, LineTotal = Math.Round(input.Quantity * price - discount, 2),
+                    BelowMinApprovedById = r.FreeOfCharge ? sale.ApprovedById : null
+                });
+                continue;
+            }
+            var product = products.GetValueOrDefault(input.ProductId.Value) ?? throw new BusinessRuleException("A product in the bill was not found.");
             if (product.Status != ProductStatus.Active) throw new BusinessRuleException($"{product.Name} is {product.Status.ToString().ToLower()} and cannot be sold.");
             if (input.Quantity <= 0) throw new BusinessRuleException($"{product.Name}: quantity must be greater than zero.");
             if (input.Discount < 0) throw new BusinessRuleException("Discount cannot be negative.");
@@ -118,9 +138,9 @@ public class SalesService(
         sale.Total = sale.Subtotal - sale.Discount;
 
         // Minimum price check after spreading the bill discount over lines by value
-        foreach (var item in sale.Items.Where(_ => !r.FreeOfCharge))
+        foreach (var item in sale.Items.Where(i => !r.FreeOfCharge && i.ProductId.HasValue))
         {
-            var product = products[item.ProductId];
+            var product = products[item.ProductId!.Value];
             var share = sale.Subtotal == 0 ? 0 : sale.Discount * item.LineTotal / sale.Subtotal;
             var effective = (item.LineTotal - share) / item.Quantity;
             var min = minPrices[item];
@@ -165,7 +185,7 @@ public class SalesService(
         db.Sales.Add(sale);
         await db.SaveChangesAsync(ct);
 
-        foreach (var group in sale.Items.GroupBy(i => i.ProductId))
+        foreach (var group in sale.Items.Where(i => i.ProductId.HasValue).GroupBy(i => i.ProductId!.Value))
             await stock.ApplyAsync(new StockChange(group.Key, StockMovementType.Sale, -group.Sum(i => i.Quantity * i.UnitFactor),
                 products[group.Key].CostPrice, "Sale", sale.Id, sale.SaleNo), ct);
 
@@ -181,7 +201,7 @@ public class SalesService(
                 $"{sale.Items.Count} item(s), cost LKR {sale.Items.Sum(i => i.Quantity * i.UnitCost):N2}. Reason: {sale.Notes}", $"/sales/{sale.Id}", ct);
         else if (belowMin.Count > 0)
             await notifications.NotifyRolesAsync([Role.Admin], NotificationTypes.BelowMinimum, $"Below-minimum price on {sale.SaleNo}",
-                string.Join(", ", belowMin.Select(i => $"{products[i.ProductId].Name} @ LKR {i.UnitPrice:N2}")), $"/sales/{sale.Id}", ct);
+                string.Join(", ", belowMin.Select(i => $"{products[i.ProductId!.Value].Name} @ LKR {i.UnitPrice:N2}")), $"/sales/{sale.Id}", ct);
         if (creditOverride is not null)
             await notifications.NotifyRolesAsync([Role.Admin], NotificationTypes.CreditOverride, $"Credit override on {sale.SaleNo}",
                 $"{customer!.Name}: {creditOverride}", $"/sales/{sale.Id}", ct);
@@ -193,7 +213,7 @@ public class SalesService(
     {
         var s = await db.Sales.AsNoTracking()
             .Include(x => x.Customer).Include(x => x.Seller).Include(x => x.Credit)
-            .Include(x => x.Items).ThenInclude(i => i.Product).ThenInclude(p => p.Unit)
+            .Include(x => x.Items).ThenInclude(i => i.Product).ThenInclude(p => p!.Unit)
             .Include(x => x.Payments)
             .AsSplitQuery()
             .FirstOrDefaultAsync(x => x.Id == id, ct) ?? throw new NotFoundException(nameof(Sale), id);
@@ -210,7 +230,7 @@ public class SalesService(
             s.Credit?.DueDate, s.IsFreeOfCharge,
             s.ApprovedById is null ? null : await db.Users.Where(u => u.Id == s.ApprovedById).Select(u => u.FullName).FirstOrDefaultAsync(ct),
             outstanding, canSeeCost && s.Status != SaleStatus.Voided ? Math.Round(net - cost, 2) : null,
-            s.Items.Select(i => new SaleItemDto(i.Id, i.ProductId, i.Product.Name, i.Product.Sku, i.Product.Unit?.Symbol, i.UnitLabel, i.Quantity,
+            s.Items.Select(i => new SaleItemDto(i.Id, i.ProductId, i.Product?.Name ?? i.ManualName ?? "Manual item", i.Product?.Sku ?? "", i.Product?.Unit?.Symbol, i.UnitLabel, i.Quantity,
                 i.UnitPrice, i.Discount, i.LineTotal, i.ReturnedQuantity, canSeeCost ? i.UnitCost : null,
                 i.BelowMinApprovedById is { } a ? approvers.GetValueOrDefault(a) : null)).ToList(),
             s.Payments.Select(p => new SalePaymentDto(p.Method, p.Amount, p.Reference, p.ChequeNo, p.ChequeDate)).ToList());
@@ -256,7 +276,7 @@ public class SalesService(
             db.CreditSales.Remove(sale.Credit);
         }
 
-        foreach (var group in sale.Items.GroupBy(i => i.ProductId))
+        foreach (var group in sale.Items.Where(i => i.ProductId.HasValue).GroupBy(i => i.ProductId!.Value))
             await stock.ApplyAsync(new StockChange(group.Key, StockMovementType.SaleVoid, group.Sum(i => i.Quantity * i.UnitFactor),
                 group.First().UnitCost / group.First().UnitFactor, "Sale", sale.Id, sale.SaleNo, Note: "Void: " + reason), ct);
 
@@ -290,8 +310,8 @@ public class SalesService(
             var share = sale.Subtotal == 0 ? 0 : sale.Discount * item.LineTotal / sale.Subtotal;
             var amount = Math.Round((item.LineTotal - share) / item.Quantity * input.Quantity, 2);
             item.ReturnedQuantity += input.Quantity;
-            ret.Items.Add(new SalesReturnItem { SaleItemId = item.Id, ProductId = item.ProductId, Quantity = input.Quantity, Amount = amount, Restock = input.Restock });
-            if (input.Restock) restock[item.ProductId] = restock.GetValueOrDefault(item.ProductId) + input.Quantity * item.UnitFactor;
+            ret.Items.Add(new SalesReturnItem { SaleItemId = item.Id, ProductId = item.ProductId, Quantity = input.Quantity, Amount = amount, Restock = input.Restock && item.ProductId.HasValue });
+            if (input.Restock && item.ProductId is int productId) restock[productId] = restock.GetValueOrDefault(productId) + input.Quantity * item.UnitFactor;
             ret.Amount += amount;
         }
 

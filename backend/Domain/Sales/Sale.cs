@@ -34,8 +34,10 @@ public class SaleItem
     public int Id { get; set; }
     public int SaleId { get; set; }
     public Sale Sale { get; set; } = null!;
-    public int ProductId { get; set; }
-    public Product Product { get; set; } = null!;
+    public int? ProductId { get; set; }
+    public Product? Product { get; set; }
+    // Snapshot for a manually entered item that is not tracked in inventory.
+    public string? ManualName { get; set; }
     public decimal Quantity { get; set; }
     public decimal UnitPrice { get; set; }
     public decimal UnitCost { get; set; }
@@ -81,7 +83,7 @@ public class SalesReturnItem
     public int SalesReturnId { get; set; }
     public SalesReturn SalesReturn { get; set; } = null!;
     public int SaleItemId { get; set; }
-    public int ProductId { get; set; }
+    public int? ProductId { get; set; }
     public decimal Quantity { get; set; }
     public decimal Amount { get; set; }
     public bool Restock { get; set; } = true;

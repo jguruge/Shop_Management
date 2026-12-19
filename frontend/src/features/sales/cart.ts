@@ -11,7 +11,7 @@ export interface CartUnit {
 
 export interface CartLine {
   key: string
-  productId: number
+  productId: number | null
   name: string
   sku: string
   unitSymbol: string | null
@@ -123,12 +123,20 @@ export function addToCart(p: ProductLike, quantity = 1, sellUnitId: number | nul
   })
 }
 
+export function addManualLine(name: string, unit: string, quantity: number, unitPrice: number) {
+  setCart((c) => ({ ...c, lines: [...c.lines, {
+    key: `manual:${crypto.randomUUID()}`, productId: null, name, sku: '', unitSymbol: unit, allowsDecimal: true,
+    stock: 0, garagePrice: null, units: [], sellUnitId: null, unitLabel: unit, factor: 1,
+    sellingPrice: unitPrice, minPrice: 0, quantity, unitPrice, discount: 0,
+  }] }))
+}
+
 // Switch a cart line to another selling unit (e.g. 1 L → 100 ml); its price follows the unit
 export function changeLineUnit(key: string, sellUnitId: number | null) {
   setCart((c) => {
     const line = c.lines.find((l) => l.key === key)
     const unit = line?.units.find((u) => u.sellUnitId === sellUnitId)
-    if (!line || !unit) return c
+    if (!line || line.productId === null || !unit) return c
     const newKey = `${line.productId}:${unit.sellUnitId ?? 'main'}`
     const others = c.lines.filter((l) => l.key !== key)
     const merge = others.find((l) => l.key === newKey)

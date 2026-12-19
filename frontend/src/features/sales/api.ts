@@ -2,7 +2,7 @@ import { get, post } from '../../lib/api'
 import type { Paged, PaymentMethod } from '../../lib/types'
 
 export type SaleStatus = 'Completed' | 'Voided' | 'PartiallyReturned' | 'Returned'
-export interface SaleItemInput { productId: number; quantity: number; unitPrice?: number | null; discount: number; sellUnitId?: number | null }
+export interface SaleItemInput { productId: number | null; quantity: number; unitPrice?: number | null; discount: number; sellUnitId?: number | null; manualName?: string; manualUnit?: string }
 export interface PaymentInput { method: PaymentMethod; amount: number; reference?: string | null; chequeNo?: string | null; chequeDate?: string | null }
 export interface CreateSale {
   customerId?: number | null; vehicleNo?: string | null; items: SaleItemInput[]; billDiscount: number; payments: PaymentInput[]
@@ -13,7 +13,7 @@ export interface SaleListItem {
   paidAmount: number; balanceAmount: number; returnedAmount: number; status: SaleStatus; itemCount: number; paymentMethods: string; isFreeOfCharge: boolean
 }
 export interface SaleItem {
-  id: number; productId: number; productName: string; sku: string; unitSymbol: string | null; unitLabel: string | null; quantity: number; unitPrice: number
+  id: number; productId: number | null; productName: string; sku: string; unitSymbol: string | null; unitLabel: string | null; quantity: number; unitPrice: number
   discount: number; lineTotal: number; returnedQuantity: number; unitCost: number | null; approvedBy: string | null
 }
 export interface SaleDetail {

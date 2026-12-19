@@ -28,9 +28,9 @@ public class DashboardService(AppDbContext db, InventoryService inventory, Recei
 
     private async Task<List<ItemRow>> ItemsAsync(DateTime start, DateTime end, CancellationToken ct) =>
         await db.SaleItems.AsNoTracking().Where(i => i.Sale.SaleDate >= start && i.Sale.SaleDate < end && i.Sale.Status != SaleStatus.Voided)
-            .Select(i => new ItemRow(i.SaleId, i.Sale.SaleDate, i.ProductId, i.Product.Name, i.Product.CategoryId,
-                i.Product.Brand != null ? i.Product.Brand.Name : null, i.Product.Unit != null ? i.Product.Unit.Symbol : null,
-                i.Quantity * i.UnitFactor, i.ReturnedQuantity * i.UnitFactor, i.LineTotal, i.UnitCost / i.UnitFactor, i.Sale.Subtotal, i.Sale.Discount, i.BelowMinApprovedById != null, i.Product.Sku))
+            .Select(i => new ItemRow(i.SaleId, i.Sale.SaleDate, i.ProductId ?? 0, i.Product != null ? i.Product.Name : i.ManualName ?? "Manual item", i.Product != null ? i.Product.CategoryId : null,
+                i.Product != null && i.Product.Brand != null ? i.Product.Brand.Name : null, i.Product != null && i.Product.Unit != null ? i.Product.Unit.Symbol : i.UnitLabel,
+                i.Quantity * i.UnitFactor, i.ReturnedQuantity * i.UnitFactor, i.LineTotal, i.UnitCost / i.UnitFactor, i.Sale.Subtotal, i.Sale.Discount, i.BelowMinApprovedById != null, i.Product != null ? i.Product.Sku : ""))
             .ToListAsync(ct);
 
     // Net revenue of a line after its share of the bill discount and returns
@@ -137,12 +137,12 @@ public class DashboardService(AppDbContext db, InventoryService inventory, Recei
             .Select(x => new NamedValue(x.Key, Math.Round(x.Sum(Revenue), 2), Math.Round(x.Sum(Profit), 2)))
             .OrderByDescending(x => x.Value).ToList();
 
-        var top = curItems.GroupBy(i => new { i.ProductId, i.Name })
+        var top = curItems.Where(i => i.ProductId != 0).GroupBy(i => new { i.ProductId, i.Name })
             .Select(x => new TopProduct(x.Key.ProductId, x.Key.Name, x.Sum(i => i.Qty - i.Returned), Math.Round(x.Sum(Revenue), 2), Math.Round(x.Sum(Profit), 2)))
             .OrderByDescending(x => x.Revenue).Take(10).ToList();
 
-        var lastSold = await db.SaleItems.AsNoTracking().Where(i => i.Sale.Status != SaleStatus.Voided)
-            .GroupBy(i => i.ProductId).Select(x => new { x.Key, Last = x.Max(i => i.Sale.SaleDate) }).ToDictionaryAsync(x => x.Key, x => x.Last, ct);
+        var lastSold = await db.SaleItems.AsNoTracking().Where(i => i.Sale.Status != SaleStatus.Voided && i.ProductId != null)
+            .GroupBy(i => i.ProductId!.Value).Select(x => new { x.Key, Last = x.Max(i => i.Sale.SaleDate) }).ToDictionaryAsync(x => x.Key, x => x.Last, ct);
         var slowCutoff = DateTime.UtcNow.AddDays(-60);
         var slow = stockRows.Where(p => p.StockQuantity > 0 && (!lastSold.TryGetValue(p.Id, out var last) || last < slowCutoff))
             .Select(p => new SlowItem(p.Id, p.Name, p.StockQuantity, Math.Round(p.StockQuantity * p.CostPrice, 2), lastSold.TryGetValue(p.Id, out var l) ? l : null))
@@ -287,7 +287,7 @@ public class DashboardService(AppDbContext db, InventoryService inventory, Recei
         }).ToList();
 
         string CategoryName(int? id) => categories.FirstOrDefault(x => x.Id == id)?.Name ?? "Uncategorised";
-        var products = cur.GroupBy(i => i.ProductId).Select(x =>
+        var products = cur.Where(i => i.ProductId != 0).GroupBy(i => i.ProductId).Select(x =>
         {
             var f = x.First();
             var (r, p) = (x.Sum(Revenue), x.Sum(Profit));

@@ -112,6 +112,7 @@ public class SaleItemConfiguration : IEntityTypeConfiguration<SaleItem>
         builder.Property(i => i.UnitCost).HasPrecision(18, 4);
         builder.Property(i => i.UnitFactor).HasPrecision(18, 6).HasDefaultValue(1m);
         builder.Property(i => i.UnitLabel).HasMaxLength(30);
+        builder.Property(i => i.ManualName).HasMaxLength(200);
         builder.HasOne<ProductSellUnit>().WithMany().HasForeignKey(i => i.SellUnitId);
     }
 }

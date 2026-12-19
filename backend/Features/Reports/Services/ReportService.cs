@@ -247,9 +247,9 @@ public class ReportService(
     private async Task<List<Line>> LinesAsync(DateTime start, DateTime end, CancellationToken ct)
     {
         var raw = await db.SaleItems.AsNoTracking().Where(i => i.Sale.SaleDate >= start && i.Sale.SaleDate < end && i.Sale.Status != SaleStatus.Voided)
-            .Select(i => new { i.ProductId, i.Product.Name, i.Product.CategoryId, Category = i.Product.Category != null ? i.Product.Category.Name : null, i.Sale.SellerId,
+            .Select(i => new { ProductId = i.ProductId ?? 0, Name = i.Product != null ? i.Product.Name : i.ManualName ?? "Manual item", CategoryId = i.Product != null ? i.Product.CategoryId : null, Category = i.Product != null && i.Product.Category != null ? i.Product.Category.Name : null, i.Sale.SellerId,
                 Quantity = i.Quantity * i.UnitFactor, ReturnedQuantity = i.ReturnedQuantity * i.UnitFactor, i.LineTotal, UnitCost = i.UnitCost / i.UnitFactor,
-                i.Sale.Subtotal, i.Sale.Discount, Unit = i.Product.Unit != null ? i.Product.Unit.Symbol : null })
+                i.Sale.Subtotal, i.Sale.Discount, Unit = i.Product != null && i.Product.Unit != null ? i.Product.Unit.Symbol : i.UnitLabel })
             .ToListAsync(ct);
         return raw.Select(i =>
         {
@@ -375,8 +375,8 @@ public class ReportService(
     {
         var days = f.Days;
         var cutoff = DateTime.UtcNow.AddDays(-Math.Max(days, 1));
-        var lastSold = await db.SaleItems.AsNoTracking().Where(i => i.Sale.Status != SaleStatus.Voided)
-            .GroupBy(i => i.ProductId).Select(g => new { g.Key, Last = g.Max(i => i.Sale.SaleDate) }).ToDictionaryAsync(x => x.Key, x => x.Last, ct);
+        var lastSold = await db.SaleItems.AsNoTracking().Where(i => i.Sale.Status != SaleStatus.Voided && i.ProductId != null)
+            .GroupBy(i => i.ProductId!.Value).Select(g => new { g.Key, Last = g.Max(i => i.Sale.SaleDate) }).ToDictionaryAsync(x => x.Key, x => x.Last, ct);
         var products = await db.Products.AsNoTracking().Where(p => p.StockQuantity > 0 && (f.CategoryId == null || p.CategoryId == f.CategoryId))
             .Select(p => new { p.Id, p.Sku, p.Name, p.StockQuantity, p.CostPrice, p.CreatedAt }).ToListAsync(ct);
         var rows = products.Where(p => (lastSold.TryGetValue(p.Id, out var l) ? l : p.CreatedAt) < cutoff)
@@ -520,9 +520,9 @@ public class ReportService(
     private async Task<ReportResult> BelowMinimumAsync(ReportInfo info, ReportParams p, DateTime start, DateTime end, string period, CancellationToken ct)
     {
         var rows = await db.SaleItems.AsNoTracking()
-            .Where(i => i.BelowMinApprovedById != null && i.Sale.SaleDate >= start && i.Sale.SaleDate < end && (p.SellerId == null || i.Sale.SellerId == p.SellerId))
+            .Where(i => i.ProductId != null && i.BelowMinApprovedById != null && i.Sale.SaleDate >= start && i.Sale.SaleDate < end && (p.SellerId == null || i.Sale.SellerId == p.SellerId))
             .OrderByDescending(i => i.Sale.SaleDate)
-            .Select(i => new { i.Sale.SaleNo, i.Sale.SaleDate, i.Product.Name, i.Product.MinSellingPrice, i.Product.SellingPrice, i.UnitPrice, i.Quantity,
+            .Select(i => new { i.Sale.SaleNo, i.Sale.SaleDate, i.Product!.Name, i.Product.MinSellingPrice, i.Product.SellingPrice, i.UnitPrice, i.Quantity,
                 Seller = i.Sale.Seller.FullName, Approver = db.Users.Where(u => u.Id == i.BelowMinApprovedById).Select(u => u.FullName).FirstOrDefault() })
             .ToListAsync(ct);
         return Result(info, period, [new("sale", "Sale"), new("date", "Date", "datetime"), new("product", "Product"), new("min", "Minimum", "money"),
@@ -574,8 +574,8 @@ public class ReportService(
         var litresPerPack = packs.ToDictionary(p => p.ProductId,
             p => decimal.TryParse(new string(p.Value.TakeWhile(ch => char.IsDigit(ch) || ch == '.').ToArray()), NumberStyles.Number, CultureInfo.InvariantCulture, out var l) ? l : 0);
         var items = await db.SaleItems.AsNoTracking()
-            .Where(i => i.Sale.SaleDate >= start && i.Sale.SaleDate < end && i.Sale.Status != SaleStatus.Voided && (p.ProductId == null || i.ProductId == p.ProductId))
-            .Select(i => new { i.ProductId, i.Product.Name, i.Product.CategoryId, Unit = i.Product.Unit != null ? i.Product.Unit.Symbol : null,
+            .Where(i => i.ProductId != null && i.Sale.SaleDate >= start && i.Sale.SaleDate < end && i.Sale.Status != SaleStatus.Voided && (p.ProductId == null || i.ProductId == p.ProductId))
+            .Select(i => new { ProductId = i.ProductId!.Value, i.Product!.Name, i.Product.CategoryId, Unit = i.Product.Unit != null ? i.Product.Unit.Symbol : null,
                 i.Sale.SaleDate, Qty = (i.Quantity - i.ReturnedQuantity) * i.UnitFactor, i.LineTotal, Quantity = i.Quantity * i.UnitFactor })
             .ToListAsync(ct);
         var rows = items.Where(i => IsLubricant(i.CategoryId))
