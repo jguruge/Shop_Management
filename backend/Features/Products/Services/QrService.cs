@@ -437,10 +437,10 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                 priceFields.Column(prices =>
                     {
                         if (label.MrpCode is not null)
-                            prices.Item().AlignLeft().Text($"MRP: {label.MrpCode}").FontSize(2.6f).Bold()
+                            prices.Item().AlignLeft().Text($"MRP: {label.MrpCode}").FontSize(4.8f).Bold().LineHeight(1.0f)
                                 .FontColor(label.IsFiller ? PdfBrand.NavyDeep : Colors.White);
                         if (label.CostCode is not null)
-                            prices.Item().AlignLeft().Text(label.CostCode).FontSize(2.6f).Bold()
+                            prices.Item().AlignLeft().Text(label.CostCode).FontSize(4.8f).Bold().LineHeight(1.0f)
                                 .FontColor(label.IsFiller ? PdfBrand.NavyDeep : Colors.White);
                     });
             }

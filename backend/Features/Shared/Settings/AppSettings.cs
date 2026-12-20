@@ -15,7 +15,7 @@ public record AppSettings
 
 public record ShopProfile
 {
-    public string Name { get; init; } = "Jayashan Oil Mart";
+    public string Name { get; init; } = "Jayashan Motors & Oil Mart";
     public string? Address { get; init; } = "Sampath, Batagoda, Galpatha, Kalutara";
     public string? Phone { get; init; } = "034 225 1358";
     public string? Email { get; init; }
