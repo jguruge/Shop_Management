@@ -244,12 +244,12 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                 .Text("MOTORS & OIL MART").FontSize(4.3f).Bold().FontColor(PdfBrand.Amber).LineHeight(1.0f);
             col.Item().PaddingTop(0.4f, mm).Height(0.25f, mm).Background(PdfBrand.Amber);
 
-            col.Item().Height(label.IsFiller ? 5.8f : 8, mm).AlignMiddle().ScaleToFit().Column(mid =>
+            col.Item().Height(label.IsFiller ? 7.2f : 8, mm).AlignMiddle().ScaleToFit().Column(mid =>
             {
                 if (label.IsFiller)
                 {
-                    mid.Item().AlignCenter().Text("Our Special Discounted Price")
-                        .FontSize(6).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
+                    mid.Item().AlignCenter().Text("Our Special\nDiscounted Price")
+                        .FontSize(7.5f).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
                     return;
                 }
                 // Longer sizes get a smaller font, so they stay on one line
@@ -338,12 +338,12 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                 .Text("MOTORS & OIL MART").FontSize(5.4f).Bold().FontColor(PdfBrand.Amber).LineHeight(1.0f);
             col.Item().PaddingTop(0.35f, mm).Height(0.25f, mm).Background(PdfBrand.Amber);
 
-            col.Item().Height(label.IsFiller ? 6.7f : 9.2f, mm).AlignMiddle().ScaleToFit().Column(mid =>
+            col.Item().Height(label.IsFiller ? 8.5f : 9.2f, mm).AlignMiddle().ScaleToFit().Column(mid =>
             {
                 if (label.IsFiller)
                 {
-                    mid.Item().AlignCenter().Text("Our Special Discounted Price")
-                        .FontSize(8).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
+                    mid.Item().AlignCenter().Text("Our Special\nDiscounted Price")
+                        .FontSize(10.5f).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
                     return;
                 }
                 mid.Item().AlignCenter().Text(headline)
@@ -425,7 +425,7 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
             col.Item().PaddingTop(0.2f, QuestPDF.Infrastructure.Unit.Millimetre).Height(0.25f).Background(PdfBrand.Amber);
             if (label.IsFiller)
                 col.Item().PaddingTop(0.35f, QuestPDF.Infrastructure.Unit.Millimetre).AlignCenter()
-                    .Text("Our Special Discounted Price").FontSize(3.4f).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
+                    .Text("Our Special\nDiscounted Price").FontSize(4.5f).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
             col.Item().ExtendVertical();
             if (label.MrpCode is not null || label.CostCode is not null)
             {
@@ -472,7 +472,7 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
                 col.Item().PaddingTop(0.6f, QuestPDF.Infrastructure.Unit.Millimetre).Height(0.5f).Background(PdfBrand.Amber);
             if (label.IsFiller)
                 col.Item().PaddingTop(0.35f, QuestPDF.Infrastructure.Unit.Millimetre).AlignCenter()
-                    .Text("Our Special Discounted Price").FontSize(compact ? 7 : 9).Bold()
+                    .Text("Our Special\nDiscounted Price").FontSize(compact ? 10 : 12).Bold()
                     .FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
             col.Item().PaddingTop(0.8f, QuestPDF.Infrastructure.Unit.Millimetre).Text(label.Name).FontSize(small ? 6 : 7).Bold().FontColor(PdfBrand.Ink).ClampLines(small ? 1 : 2);
             if (!string.IsNullOrEmpty(label.Attributes))
