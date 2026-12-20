@@ -151,18 +151,25 @@ public class ReceiptService(SalesService sales, ReceivablesService receivables, 
 
     // ---------- A5 invoice ----------
 
-    private static byte[] Invoice(ShopProfile shop, SaleDetail s) =>
+    private static byte[] Invoice(ShopProfile shop, SaleDetail s)
+    {
+        // Keep the existing page size and tighten the layout as the item count grows.
+        var compact = s.Items.Count > 12;
+        var dense = s.Items.Count > 22;
+        var itemFont = dense ? 6.5f : compact ? 7.2f : 8f;
+        var rowPadding = dense ? 1f : compact ? 2f : 4f;
+        return
         Document.Create(doc => doc.Page(page =>
         {
             page.Size(PageSizes.A5);
             page.Margin(10, Unit.Millimetre);
             page.PageColor(Colors.White);
-            page.DefaultTextStyle(t => t.FontSize(8).FontColor(PdfBrand.Ink));
+            page.DefaultTextStyle(t => t.FontSize(itemFont).FontColor(PdfBrand.Ink));
 
             page.Header().Element(c => PdfStyles.LetterHead(c, shop, compact: true));
             if (FullyPaid(s)) page.Background().AlignCenter().AlignMiddle().Width(80, Unit.Millimetre).Image(PdfBrand.PaidStamp).FitWidth();
 
-            page.Content().PaddingTop(10).Column(col =>
+            page.Content().PaddingTop(compact ? 5 : 10).Column(col =>
             {
                 // Title and invoice facts
                 col.Item().Row(row =>
@@ -194,7 +201,7 @@ public class ReceiptService(SalesService sales, ReceivablesService receivables, 
                 });
 
                 // Bill to
-                col.Item().PaddingTop(10).Background(PdfBrand.Zebra).BorderLeft(3).BorderColor(PdfBrand.Navy).Padding(7).Row(row =>
+                col.Item().PaddingTop(compact ? 4 : 10).Background(PdfBrand.Zebra).BorderLeft(3).BorderColor(PdfBrand.Navy).Padding(compact ? 4 : 7).Row(row =>
                 {
                     row.RelativeItem().Column(c =>
                     {
@@ -211,7 +218,7 @@ public class ReceiptService(SalesService sales, ReceivablesService receivables, 
                 });
 
                 // Items
-                col.Item().PaddingTop(10).Table(table =>
+                col.Item().PaddingTop(compact ? 4 : 10).Table(table =>
                 {
                     table.ColumnsDefinition(c =>
                     {
@@ -230,12 +237,15 @@ public class ReceiptService(SalesService sales, ReceivablesService receivables, 
                     {
                         var i = s.Items[n];
                         var bg = n % 2 == 1 ? PdfBrand.Zebra : "#FFFFFF";
-                        IContainer Cell() => table.Cell().Background(bg).BorderBottom(0.4f).BorderColor(PdfBrand.Line).PaddingVertical(4).PaddingHorizontal(3);
+                        IContainer Cell() => table.Cell().Background(bg).BorderBottom(0.4f).BorderColor(PdfBrand.Line).PaddingVertical(rowPadding).PaddingHorizontal(3);
                         Cell().Text((n + 1).ToString()).FontColor(PdfBrand.Muted);
                         Cell().Column(c =>
                         {
                             c.Item().Text(i.ProductName).SemiBold();
-                            c.Item().Text(i.Sku).FontSize(6.5f).FontColor(PdfBrand.Muted);
+                            if (compact)
+                                c.Item().Text(i.Sku).FontSize(dense ? 5.5f : 6f).FontColor(PdfBrand.Muted);
+                            else
+                                c.Item().Text(i.Sku).FontSize(6.5f).FontColor(PdfBrand.Muted);
                         });
                         Cell().AlignRight().Text(Qty(i));
                         Cell().AlignRight().Text(PdfStyles.Money(i.UnitPrice));
@@ -245,7 +255,7 @@ public class ReceiptService(SalesService sales, ReceivablesService receivables, 
                 });
 
                 // Notes and payments on the left, totals on the right
-                col.Item().PaddingTop(10).Row(row =>
+                col.Item().PaddingTop(compact ? 5 : 10).Row(row =>
                 {
                     row.RelativeItem().PaddingRight(10).Column(c =>
                     {
@@ -301,7 +311,7 @@ public class ReceiptService(SalesService sales, ReceivablesService receivables, 
                 });
 
                 // Signatures
-                col.Item().PaddingTop(26).Row(row =>
+                col.Item().PaddingTop(compact ? 12 : 26).Row(row =>
                 {
                     void Sign(string label) => row.RelativeItem().PaddingHorizontal(10).Column(c =>
                     {
@@ -324,6 +334,7 @@ public class ReceiptService(SalesService sales, ReceivablesService receivables, 
                 col.Item().Height(2).Background(PdfBrand.Amber);
             });
         })).GeneratePdf();
+    }
 
     // ---------- Customer payment receipt (80 mm) ----------
 
