@@ -243,9 +243,11 @@ public class QrService(AppDbContext db, ProductService products, SettingsService
             col.Item().Height(2.1f, mm).Background(PdfBrand.NavyDeep).AlignMiddle().ScaleToFit().AlignCenter()
                 .Text("MOTORS & OIL MART").FontSize(4.3f).Bold().FontColor(PdfBrand.Amber).LineHeight(1.0f);
             col.Item().PaddingTop(0.4f, mm).Height(0.25f, mm).Background(PdfBrand.Amber);
-            col.Item().AlignCenter().Text("Batagoda").FontSize(6.5f).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
+            col.Item().Height(2.8f, mm).ScaleToFit().AlignCenter()
+                .Text("Batagoda").FontSize(6.5f).Bold().FontColor(PdfBrand.NavyDeep).LineHeight(1.0f);
 
-            col.Item().Height(label.IsFiller ? 7.2f : 8, mm).AlignMiddle().ScaleToFit().Column(mid =>
+            // Reserve room for the location and price fields inside the 28 mm label.
+            col.Item().Height(7, mm).AlignMiddle().ScaleToFit().Column(mid =>
             {
                 if (label.IsFiller)
                 {
